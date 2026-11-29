@@ -4,62 +4,18 @@ PRODID:-//Kathmandu Cultural Events//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Kathmandu Cultural Events
 BEGIN:VEVENT
-UID:70033853fcc03858736a571c1c11c21728301dfe@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261023T131500Z
-DTEND:20261023T141500Z
-SUMMARY:shades of sound ft. orthodox
-DESCRIPTION:ease into the weekend with a live mix of jazz\, funk\, and reggae\, bringing groove-driven rhythms and good energy to your friday night.\nhttps://spottedbysattya.substack.com/p/october-23-october-29#2026-10-23-0
-URL:https://spottedbysattya.substack.com/p/october-23-october-29#2026-10-23-0
-END:VEVENT
-BEGIN:VEVENT
-UID:a0078b4d5718ba7739cedb6f6ca70f7e56db02fe@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261024T051500Z
-DTEND:20261024T061500Z
-SUMMARY:tahaja hills sketch meet
-DESCRIPTION:spend the morning sketching outdoors alongside fellow artists\, surrounded by the hills of bhaktapur.\nhttps://spottedbysattya.substack.com/p/october-23-october-29#2026-10-24-0
-URL:https://spottedbysattya.substack.com/p/october-23-october-29#2026-10-24-0
-END:VEVENT
-BEGIN:VEVENT
-UID:d543385154a4c0a329786bedb003de7de470bd06@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261025T001500Z
-DTEND:20261025T011500Z
-SUMMARY:kathmandu heritage run
-DESCRIPTION:explore the city’s historic neighborhoods on a 10 km community run\, open to both regular runners and beginners.\nhttps://spottedbysattya.substack.com/p/october-23-october-29#2026-10-25-0
-URL:https://spottedbysattya.substack.com/p/october-23-october-29#2026-10-25-0
-END:VEVENT
-BEGIN:VEVENT
-UID:412a10f1450623065ebe074ac4e0b72c0ee2b450@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261027T181500Z
-DTEND:20261106T181500Z
+UID:10664bba7f7978cf1b8c60fd51c6dedb406d6251@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261028T113000Z
+DTEND:20261107T181459Z
 SUMMARY:Bhag Bheda Bhag
-DESCRIPTION:https://www.mandalatheatre.com/events/bhag-bheda-bhag/
-URL:https://www.mandalatheatre.com/events/bhag-bheda-bhag/
-END:VEVENT
-BEGIN:VEVENT
-UID:b01ea4dede102b248a93e852be271509e9ef6ce7@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261028T011500Z
-DTEND:20261028T021500Z
-SUMMARY:nepa-quest 10k run 2026
-DESCRIPTION:join runners of different ages and experience levels\, with separate categories for elite\, youth\, and masters. registration includes an event t-shirt and finisher medal\, with prizes for winners.\nhttps://spottedbysattya.substack.com/p/october-23-october-29#2026-10-28-0
-URL:https://spottedbysattya.substack.com/p/october-23-october-29#2026-10-28-0
-END:VEVENT
-BEGIN:VEVENT
-UID:d7cb3d3da1176b769db65fb579099edbbc7814db@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261029T021500Z
-DTEND:20261029T031500Z
-SUMMARY:hike for a change
-DESCRIPTION:spend a morning outdoors hiking toward tarebhir while giving back to nature through trail clean-up\, tree planting\, and shared activities. the hike takes around 4–5 hours\, including breaks.\nhttps://spottedbysattya.substack.com/p/october-23-october-29#2026-10-29-0
-URL:https://spottedbysattya.substack.com/p/october-23-october-29#2026-10-29-0
+DESCRIPTION:https://www.mandalatheatre.com/shows/bhag-bheda-bhag
+URL:https://www.mandalatheatre.com/shows/bhag-bheda-bhag
+LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
 END:VEVENT
 BEGIN:VEVENT
 UID:5173e526f4690684161f78bca7ddfa12b12924c5@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261030T114500Z
 DTEND:20261030T124500Z
 SUMMARY:Film Screening + Q&A with the Filmmakers | Newar Buddhism in Nepal: The Baha Bahis
@@ -68,7 +24,7 @@ URL:https://taragaonnext.com/events/film-screening-qa-with-the-filmmakers-newar-
 END:VEVENT
 BEGIN:VEVENT
 UID:99ab6a4d029a72f3698b952e2a78f3c03d4d20dd@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261030T114500Z
 DTEND:20261030T124500Z
 SUMMARY:newar buddhism in nepal: the baha bahis
@@ -77,7 +33,7 @@ URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-10-30-0
 END:VEVENT
 BEGIN:VEVENT
 UID:e07016b46e8a3be3f7414ec48308aedf9057706a@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261031T071500Z
 DTEND:20261031T081500Z
 SUMMARY:what’s on your plate?
@@ -86,7 +42,7 @@ URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-10-31-0
 END:VEVENT
 BEGIN:VEVENT
 UID:4858c3705a2f1bfba5889076f5b2b6f9377d252e@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261103T121500Z
 DTEND:20261103T131500Z
 SUMMARY:what remains unseen
@@ -95,7 +51,7 @@ URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-11-03-0
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ffe1a2a8ee493c3a8ee87815d2e9aec7d4876f@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261104T134500Z
 DTEND:20261104T144500Z
 SUMMARY:Solar Cyborg by Amble Skuse\, in conversation with Nirvik Maskey
@@ -104,7 +60,7 @@ URL:https://taragaonnext.com/events/solar-cyborg-by-amble-skuse-in-conversation-
 END:VEVENT
 BEGIN:VEVENT
 UID:285040114970695d5f77042265dcc83969d3f610@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261104T134500Z
 DTEND:20261104T144500Z
 SUMMARY:solar cyborg: amble skuse in conversation with nirvik maskey
@@ -113,7 +69,7 @@ URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-11-04-0
 END:VEVENT
 BEGIN:VEVENT
 UID:74d06dc28cb5b2b3b2bb99f1f24b20a523da54ed@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261106T051500Z
 DTEND:20261106T061500Z
 SUMMARY:tihar mela
@@ -122,7 +78,7 @@ URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-06-0
 END:VEVENT
 BEGIN:VEVENT
 UID:3bd7530f3c0ac49c4f441f8afcf773cfb7920e40@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261106T101500Z
 DTEND:20261106T111500Z
 SUMMARY:Deusi Bhailo Fundraiser by Maitrī Music Therapy Nepal
@@ -131,7 +87,7 @@ URL:https://taragaonnext.com/events/deusi-bhailo-fundraiser-by-maitri-music-ther
 END:VEVENT
 BEGIN:VEVENT
 UID:9d24154538cb213e8818b83fd21b382d002402a7@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261107T003000Z
 DTEND:20261107T013000Z
 SUMMARY:पही run
@@ -140,7 +96,7 @@ URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-07-0
 END:VEVENT
 BEGIN:VEVENT
 UID:86174f7b9be02dbcc10c88e9ff4fa0d52aa57fe0@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261108T004500Z
 DTEND:20261108T014500Z
 SUMMARY:lalitpur metropolis-wide running competition
@@ -149,7 +105,7 @@ URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-08-0
 END:VEVENT
 BEGIN:VEVENT
 UID:58b3677e0d277c2982b245207b8eec4d14765793@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261110T091500Z
 DTEND:20261110T101500Z
 SUMMARY:13th maitidevi street festival
@@ -158,7 +114,7 @@ URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-10-0
 END:VEVENT
 BEGIN:VEVENT
 UID:f3059d0ad49966fbebce69e21338724cd2ff8337@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261113T111500Z
 DTEND:20261113T121500Z
 SUMMARY:conversation with srijan thapa and prawin adhikari
@@ -167,7 +123,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-13-0
 END:VEVENT
 BEGIN:VEVENT
 UID:87bc9b04dc86f7e6d64f05811386e2812cc85c87@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261114T014500Z
 DTEND:20261114T024500Z
 SUMMARY:astra temple quest 2083
@@ -176,7 +132,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-14-0
 END:VEVENT
 BEGIN:VEVENT
 UID:d73c4527033c720d98bcd26e4fec5337d01ee786@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261115T041500Z
 DTEND:20261115T051500Z
 SUMMARY:abhyāsa: tradition in the making
@@ -185,7 +141,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-15-0
 END:VEVENT
 BEGIN:VEVENT
 UID:c16e50b01e40251aaaa122afbd3faceb0ca0fca6@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261118T071500Z
 DTEND:20261118T081500Z
 SUMMARY:astitwa
@@ -194,7 +150,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-18-0
 END:VEVENT
 BEGIN:VEVENT
 UID:bd9502238e647ba9b38676e643f7ad0437b0a723@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261119T091500Z
 DTEND:20261119T101500Z
 SUMMARY:Writing Circle – A Space for Writing Enthusiasts to Find a Community
@@ -203,7 +159,7 @@ URL:https://taragaonnext.com/events/5471/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff8e783b0cd78014052db228b220d98993d2d035@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261119T091500Z
 DTEND:20261119T101500Z
 SUMMARY:writing circle at taragaon next
@@ -212,7 +168,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-19-0
 END:VEVENT
 BEGIN:VEVENT
 UID:10093adc6be1dad54a50a2bc4294d6a747604bc5@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261120T051500Z
 DTEND:20261120T061500Z
 SUMMARY:the confluence
@@ -221,7 +177,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-20-0
 END:VEVENT
 BEGIN:VEVENT
 UID:fa65fdf025c786b77fe8435577216cd14b64153b@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261121T001500Z
 DTEND:20261121T011500Z
 SUMMARY:baddies run 2026
@@ -229,18 +185,8 @@ DESCRIPTION:kick off your morning with a 5 km women’s run celebrating fitness\
 URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-21-0
 END:VEVENT
 BEGIN:VEVENT
-UID:5e0fad1faab3d8b2f16cb5af1c01d64153b4555c@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261121T051500Z
-DTEND:20261121T061500Z
-SUMMARY:Banepa Heritage Walk
-DESCRIPTION:https://katajaam.com/events/w3CDkcHxUuIRJbnLH0vk
-URL:https://katajaam.com/events/w3CDkcHxUuIRJbnLH0vk
-LOCATION:Banepa
-END:VEVENT
-BEGIN:VEVENT
 UID:7d140e253f625601f3e0af2a39ecf1489f45cda8@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261121T234500Z
 DTEND:20261122T004500Z
 SUMMARY:pacelab volume 01.12
@@ -248,27 +194,8 @@ DESCRIPTION:kickstart your sunday with a free 5 km community run\, meet fellow r
 URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-22-0
 END:VEVENT
 BEGIN:VEVENT
-UID:2f17162e03d5c5d42182b8d04536390e002c1d29@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261122T091500Z
-DTEND:20261122T101500Z
-SUMMARY:फेरिँदो नेपाली भात-भान्सा
-DESCRIPTION:22 November 2026/६ मङ्सिर २०८३ (आइतबार\, दिउँसो ३ बजे)\nफेरिँदो नेपाली भात-भान्सा\nकेदार शर्मा\, लेखक/सम्पादक\nhttps://martinchautari.org.np/events/Changing-Nepali-cuisine
-URL:https://martinchautari.org.np/events/Changing-Nepali-cuisine
-END:VEVENT
-BEGIN:VEVENT
-UID:9ef53067375d34803a58a15ef00408bd75ee713c@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261122T101500Z
-DTEND:20261122T111500Z
-SUMMARY:Introduction to Śaiva Iconography — Sampada Shikshya EP4
-DESCRIPTION:https://katajaam.com/events/KGYoA2PP7CpapnF8jwNa
-URL:https://katajaam.com/events/KGYoA2PP7CpapnF8jwNa
-LOCATION:Venue TBA
-END:VEVENT
-BEGIN:VEVENT
 UID:eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261123T101500Z
 DTEND:20261123T111500Z
 SUMMARY:a measure of civilisation: the making of Newar Architecture History
@@ -278,7 +205,7 @@ LOCATION:YalaMal\, Patan Dhoka\, Kathmandu
 END:VEVENT
 BEGIN:VEVENT
 UID:bf2a16706a35eaae7b5c421ad189a61850da8e28@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261124T051500Z
 DTEND:20261124T061500Z
 SUMMARY:kangchenjunga through the lens
@@ -286,26 +213,8 @@ DESCRIPTION:explore over a century of photographs capturing the landscapes\, bio
 URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-24-0
 END:VEVENT
 BEGIN:VEVENT
-UID:71c94bf9057528a3aa593447586413007f95c921@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261124T091500Z
-DTEND:20261124T101500Z
-SUMMARY:No Discussion due to the Chautari Annual Conference - 2026
-DESCRIPTION:&amp\;nbsp\;\n\n24 November 2026/८ मङ्सिर २०८३ (मङ्गलबार\, दिउँसो ३ बजे)\n\nऊर्जा नीति संवाद – ३२\n(ऊर्जा खबर र मार्टिन चौतारीको संयुक्त आयोजना)\n\nNo Discussion due to the Chautari Annual Conference - 2026\nhttps://martinchautari.org.np/events/no-discussion-due-to-the-chautari-annual-conference-2026
-URL:https://martinchautari.org.np/events/no-discussion-due-to-the-chautari-annual-conference-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:6d457de5bfb41e11acb5830e27d3633c8e7b9834@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261125T031500Z
-DTEND:20261127T111500Z
-SUMMARY:Chautari Annual Conference – 2026
-DESCRIPTION:Program Schedule\n\nचौतारी वार्षिक सम्मेलन - २०२६ का लागि स्वयंसेवक आवश्यकता सम्बन्धी सूचना\n\nRegistration Open for Chautari Annual Conference – 2026\n\nList of Selected Abstracts\n\nCall for Papers/Panels\nChautari Annual Conference – 2026\n&amp\;nbsp\;\n\nMartin Chautari (MC) is organizing the Chautari Annual Conference in Kathmandu\, Nepal on&amp\;nbsp\;November 25–27\, 2026. The aim of this conference is to promote research culture in the humanities and social sciences in Nepal. MC invites submission of abstracts of research papers or abstracts of theme-based panels from eligible researchers who will have completed their research by the abstract submission deadline. Interested researchers should fill this&amp\;nbsp\;google form.\n\n\nPreferences\n\n\n	The theme of the research should be related to Nepal\; comparative work is also welcome provided that Nepal-related content is substantial.\n	Young/women researchers are highly encouraged to submit the abstracts.\n	&amp\;nbsp\;\n\n\nAbstract guidelines\n\n\n	Abstracts can be in English or Nepali and should be between 400 and 500 words in length. The title of the proposed paper\, a short description of the research base\, and the paper’s main arguments/findings must be clearly stated.\n	Abstracts for panels should consist of its title and a brief description\, and the abstracts of each paper in the panel should also be included. There can be a maximum of four papers in a panel.\n	Researchers can send abstracts of up to two papers as long as they are written by multiple-author teams and two separate individuals plan to present them at the conference. At the time of submission\, please indicate the names of the (separate) persons who will be presenting each of the two papers.\n	&amp\;nbsp\;\n\n\nPlease note\n\n\n	This is an in-person only conference. All participants\, including paper presenters and panelists\, are required to register to attend the conference. The registration fee is NRs. 1000/- per person.\n	Participants are expected to make their own arrangements for travel and accommodation.\n\n\nImportant dates\n\nCall for abstracts: February&amp\;nbsp\;18\, 2026\nAbstract submission extended deadline:&amp\;nbsp\;June 15\, 2026&amp\;nbsp\;\nAnnouncement of accepted abstracts: June 30\, 2026\nExtended deadline for the submission of full papers (length 4000–5000 words):&amp\;nbsp\;October 30\, 2026\nAnnouncement of accepted papers:&amp\;nbsp\;November 6\, 2026\nConference days:&amp\;nbsp\;November 25–27\, 2026\n\n\nQueries should be sent to\nconference@martinchautari.org.np&amp\;nbsp\;and&amp\;nbsp\;mcannualconf@gmail.com&amp\;nbsp\;\n\nFurther information can be obtained from\nConference Organizing Committee\n\nMartin Chautari\n27 Jeet Jung Marg\, Thapathali\, Kathmandu\, Nepal\nPhone: (+977 1) 5338050/4102027/4102243\nUrl:&amp\;nbsp\;www.martinchautari.org.np\n\n&amp\;nbsp\;\nhttps://martinchautari.org.np/events/chautari-annual-conference-2026
-URL:https://martinchautari.org.np/events/chautari-annual-conference-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:6b5bb79a9aecd18fde7f7a3cc4820367f6e5fd31@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261125T081500Z
 DTEND:20261125T091500Z
 SUMMARY:tintin in nepal
@@ -313,26 +222,8 @@ DESCRIPTION:explore paintings\, sculptures\, and installations by bhutanese arti
 URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-25-0
 END:VEVENT
 BEGIN:VEVENT
-UID:837176c6d170c1e913ea05e4c99d163f1c09d2c2@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261126T181500Z
-DTEND:20261212T181500Z
-SUMMARY:निलो सिन्दुर
-DESCRIPTION:https://www.mandalatheatre.com/events/%e0%a4%a8%e0%a4%bf%e0%a4%b2%e0%a5%8b-%e0%a4%b8%e0%a4%bf%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%81%e0%a4%b0/
-URL:https://www.mandalatheatre.com/events/%e0%a4%a8%e0%a4%bf%e0%a4%b2%e0%a5%8b-%e0%a4%b8%e0%a4%bf%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%81%e0%a4%b0/
-END:VEVENT
-BEGIN:VEVENT
-UID:cb87e3da23aff417b36303b73428e3ec221fdd36@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261127T091500Z
-DTEND:20261127T101500Z
-SUMMARY:What Has Become Available Recently (Past 15-25 Years) in Various Old and New Archives That Will Enable Us to Write New Histories of Modern South Asia?
-DESCRIPTION:27 November 2026/११ मङ्सिर २०८३ (शुक्रबार\, दिउँसो ४ बजे)\nOpen Panel: Public Session\n\nWhat Has Become Available Recently (Past 15-25 Years) in Various Old and New Archives That Will Enable Us to Write New Histories of Modern South Asia?\n&amp\;nbsp\;\nPanelists:\nProjit Bihari Mukharji\, Dean and Professor\, TCG-CREST\, Kolkata and Professor in History\, Ashoka University\, India\nAjapa Sharma\, Historian\, Martin Chautari\nGaurav C. Garg\, Assistant Professor in History\, Ashoka University\, India\n\n\nModerator:\nPratyoush Onta\, Historian\, Martin Chautari\n\n&amp\;nbsp\;\n\nThis is a public event and participation is open to all.\nhttps://martinchautari.org.np/events/what-has-become-available-recently-past-15-25-years-in-various-old-and-new-archives-that-will-enable-us-to-write-new-histories-of-modern-south-asia
-URL:https://martinchautari.org.np/events/what-has-become-available-recently-past-15-25-years-in-various-old-and-new-archives-that-will-enable-us-to-write-new-histories-of-modern-south-asia
-END:VEVENT
-BEGIN:VEVENT
 UID:b07b975351cda9637e94fdd535a95db18b802058@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261127T111500Z
 DTEND:20261127T121500Z
 SUMMARY:Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers
@@ -340,8 +231,27 @@ DESCRIPTION:https://taragaonnext.com/events/free-film-screening-himalayan-dreams
 URL:https://taragaonnext.com/events/free-film-screening-himalayan-dreams-tales-of-lhasa-newar-traders-qa-with-the-filmmakers/
 END:VEVENT
 BEGIN:VEVENT
+UID:9cb59bc8be074322dd641718ab55a4c4d1634ff4@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261127T111500Z
+DTEND:20261213T181459Z
+SUMMARY:Nilo Sindur
+DESCRIPTION:Nilo Sindur is a powerful social drama portraying the devastating consequences of poverty\, greed\, social inequality\, and moral decline on family relationsh...\nhttps://www.mandalatheatre.com/shows/nilo-sindur
+URL:https://www.mandalatheatre.com/shows/nilo-sindur
+LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
+END:VEVENT
+BEGIN:VEVENT
+UID:932cee60cdb7a51447f1a6e669deafb95455a339@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261128T021500Z
+DTEND:20261128T031500Z
+SUMMARY:book swap
+DESCRIPTION:bring up to five pre-loved books and exchange them for new reads\, from fiction and children’s stories to spirituality and nonfiction. part of the boudha farmers market\, with book donations also welcome.\nhttps://spottedbysattya.substack.com/p/november-27-december-3#2026-11-28-0
+URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-11-28-0
+END:VEVENT
+BEGIN:VEVENT
 UID:3c789b22af893d15028d8e0e696660a219851115@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261129T041500Z
 DTEND:20261129T051500Z
 SUMMARY:Doodling at Taragaon
@@ -350,7 +260,7 @@ URL:https://taragaonnext.com/events/doodling-at-taragaon-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1115e4fbde1b6fa1998cc4192f0c322c68e6fa@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261129T091500Z
 DTEND:20261129T101500Z
 SUMMARY:There is no seminar scheduled
@@ -358,32 +268,96 @@ DESCRIPTION:29 November 2026/१३ मङ्सिर २०८३ (आइत�
 URL:https://martinchautari.org.np/events/there-is-no-seminar-scheduled
 END:VEVENT
 BEGIN:VEVENT
-UID:90cc40821a7a5c9a505d4d0a16d6a122871d6b70@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261203T181500Z
-DTEND:20261203T191500Z
-SUMMARY:Kirtipur Street Fest 2083 at Nagaun Dobato
-DESCRIPTION:https://katajaam.com/events/TKjmZn6JFYpDBq5ebTN9
-URL:https://katajaam.com/events/TKjmZn6JFYpDBq5ebTN9
-LOCATION:Nagaun Dobato
+UID:2d5326c52567523e7d7c8a9166ddef90432fbf38@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261129T091500Z
+DTEND:20261129T101500Z
+SUMMARY:galli run 2026
+DESCRIPTION:run approximately 8.5 km through patan’s historic streets and alleys\, then enjoy newari food\, art\, live music\, and community activities. registration includes a finisher medal\, t-shirt\, and refreshments\, with food and music packages also available.\nhttps://spottedbysattya.substack.com/p/november-27-december-3#2026-11-29-0
+URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-11-29-0
 END:VEVENT
 BEGIN:VEVENT
-UID:d6ad1e297918d6663aa8cf01b873824e38774d31@ktm-events
-DTSTAMP:20261121T032407Z
-DTSTART:20261210T181500Z
-DTEND:20261212T181500Z
-SUMMARY:Naurangi Danphe)
-DESCRIPTION:https://www.mandalatheatre.com/events/naurangi-danphe/
-URL:https://www.mandalatheatre.com/events/naurangi-danphe/
+UID:e2fad9549fdcf5147945cfafc9b66352c3de75a0@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261201T041500Z
+DTEND:20261201T051500Z
+SUMMARY:black & white 1.0
+DESCRIPTION:explore the creative possibilities of working in black and white with guidance from a professional artist. learn new techniques\, make your own artwork\, and add your finished piece to a shared gallery. all materials provided.\nhttps://spottedbysattya.substack.com/p/november-27-december-3#2026-12-01-0
+URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-01-0
+END:VEVENT
+BEGIN:VEVENT
+UID:e93fda8b62e734bade2bb101c8f3c25a425de822@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261201T091500Z
+DTEND:20261201T101500Z
+SUMMARY:Teaching the Younger Generation: Experiences and Reflections
+DESCRIPTION:1 December 2026/१५ मङ्सिर २०८३ (मङ्गलबार\, दिउँसो ३ बजे)\nA Panel Discussion Facilitated by Ajapa Sharma\nTeaching the Younger Generation: Experiences and Reflections\nDinesh Kafle\, an academic\, writer and journalist\, faculty at Kathmandu University School of Arts\; Aastha Guragain\, an educator\, writer and economic researcher\, MSc from London School of Economics\; Birsana Shrestha\, Research Assistant at Martin Chautari and an educator under CTL fellowship at Thames International College\n\nAbout the discussion\nIn this discussion\, educators working with younger learners will share their experiences and reflections on the challenges and opportunities in their work. They will share what they find challenging about working with digital natives and whether\, and how\, AI has affected their work. The discussion will raise questions about effective teaching strategies and building more interest in the younger generation in the humanities and interpretive social sciences. The discussion also gives panelists an opportunity to reflect on how academics and educators can structure classes and discussions to encourage younger learners to engage with academic research and writing.&amp\;nbsp\;\n\nAbout the Speakers\nDinesh Kafle is an academic\, journalist\, and writer from Nepal. He teaches Media and English at Kathmandu University’s School of Arts and oversees the university’s global engagement. Dr. Kafle has held several editorial positions over the past decade\, including at Routledge Books\, The Wire in New Delhi\, and the Kathmandu Post. He also translates between Nepali and English.&amp\;nbsp\;\n\nAstha Guragain is an educator\, writer\, and economics researcher with over five years of experience mentoring and teaching younger learners. She is a researcher for Photo.Circle’s international research project\, “Strengthening Solidarities and Decolonizing Collaboration\,” and is on the organization’s strategic planning team for the Common Futures Forum to be held in December 2027. Astha holds an MSc in Local Economic Development from the London School of Economics and teaches courses in economic development and technology at British- and American-affiliated universities in Kathmandu. She serves as a mentor and judge for the Nepal Economics Olympiad and has re-convened the Rethinking Economics chapter in Kathmandu. Astha writes broadly on subjects ranging from socioeconomics and power structures to art and literature.\n\nBirsana Shrestha is an early career researcher at Martin Chautari. She is also engaged as an educator for the first year undergraduate student at Thames International College. She has published a book review in Samaj Adhyayan Journal and a reflective article in The Commons. Her area of work is focused on social science.&amp\;nbsp\;\n&amp\;nbsp\;\nhttps://martinchautari.org.np/events/teaching-the-younger-generation-experiences-and-reflections
+URL:https://martinchautari.org.np/events/teaching-the-younger-generation-experiences-and-reflections
+END:VEVENT
+BEGIN:VEVENT
+UID:c8a5edc106ced7dcfe5dd5ef9f84dcfc918f42fe@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261202T071500Z
+DTEND:20261202T081500Z
+SUMMARY:dhoka kholnus
+DESCRIPTION:explore music\, writing\, movement\, and self-expression through hip hop in a beginner-friendly workshop on music appreciation and lyric writing. no prior experience needed. sessions take place on december 2\, 3\, 4\, and 6.\nhttps://spottedbysattya.substack.com/p/november-27-december-3#2026-12-02-0
+URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-02-0
+END:VEVENT
+BEGIN:VEVENT
+UID:2b91764f96256a5397f1c2042719fbcbce4b2d8e@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261203T071500Z
+DTEND:20261203T081500Z
+SUMMARY:dhoka kholnus
+DESCRIPTION:explore music\, writing\, movement\, and self-expression through hip hop in a beginner-friendly workshop on music appreciation and lyric writing. no prior experience needed.\nhttps://spottedbysattya.substack.com/p/november-27-december-3#2026-12-03-0
+URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-03-0
+END:VEVENT
+BEGIN:VEVENT
+UID:d28d180b340465de246b4ec59296f257667032c7@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261204T124500Z
+DTEND:20261204T134500Z
+SUMMARY:Gipsy Jazz Music
+DESCRIPTION:Gipsy jazz live music inside yalamul garden. from 18:30\nhttps://maps.app.goo.gl/hqnP5vbRruUNPVDT9
+URL:https://maps.app.goo.gl/hqnP5vbRruUNPVDT9
+LOCATION:Yalamul Garden\, Patan
+END:VEVENT
+BEGIN:VEVENT
+UID:97245b8b9326d409a591dc724e30195af71742dc@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261206T091500Z
+DTEND:20261206T101500Z
+SUMMARY:ग्रामीण अस्पताल सेवाको गुणस्तरमा अस्पतालको अभिशासन र व्यवस्थापनका ढाँचाको प्रभाव: नेपालभित्रको एक तुलनात्मक अध्ययन
+DESCRIPTION:6 December 2026/२० मङ्सिर २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nग्रामीण अस्पताल सेवाको गुणस्तरमा अस्पतालको अभिशासन र व्यवस्थापनका ढाँचाको प्रभाव: नेपालभित्रको एक तुलनात्मक अध्ययन\nडा अनूप सुवेदी\, सिनियर कन्सल्ट्यान्ट\, कीर्तिपुर अस्पताल र मेधर्म क्लिनिक\n\n\n\nसारांश\nस्रोतहरू सीमित रहेका नेपालका जस्ता परिवेशहरूमा ग्रामीण अस्पताल सेवाको गुणस्तर सुधार गर्नका निम्ति अस्पतालको व्यवस्थापन र अभिशासन (गभर्नेन्स) संरचनाहरू र अस्पालभित्रका कामकारवाहीका प्रक्रिया र सेवा वितरणका नतीजाहरूका बिचको सम्बन्ध बुझ्नु महत्त्वपूर्ण छ। यस अध्ययनमा एउटै भौगोलिक क्षेत्र र समान सामाजिक-सांस्कृतिक परिवेशमा अवस्थित तर फरक अभिशासन र व्यवस्थापनका ढाँचा भएका दुई दुईवटा अस्पतालका दुईवटा जोडीहरूभित्र तुलनात्मक मूल्याङ्कन गरिएको थियो। प्रत्येक जोडीमा सरकारी स्वामित्व र सञ्चालन भएका अस्पताल र गैर-सरकारी संस्थाको स्वामित्व र सञ्चालन भएका अस्पताल समावेश थिए। यो मिश्रित-विधि (मिक्स्ड-मेथड्स) अध्ययनमा बिरामीका सर्वेक्षणहरू\, प्रत्येक अस्पतालको संरचना\, प्रक्रियाहरू र परिणामहरूको मूल्याङ्कन गर्ने मानकीकृत प्रश्नावलीहरू\, अस्पतालका संरचना र सञ्चालनलाई निर्देशित गर्ने कानुनी कागजातहरू\, अस्पतालका लेखा परीक्षण प्रतिवेदनहरू र विशेष जानकार व्यक्तिसँगका अन्तरवार्ताहरुको प्रयोग गरेर साङ्ख्यिक र गुणात्मक आँकडा र सूचना सङ्कलन गरिएको थियो।\n\nतुलनात्मक अध्ययनमा गैरसरकारी संस्थाका अस्पतालहरूले सरकारी अस्पतालले भन्दा धेरै बढी संख्यामा ग्राहकहरूलाई सेवा प्रदान गर्ने\, र सरकारी अस्पतालको तुलनामा धेरै उच्च वित्तीय दक्षताका साथ बढी विविधतापूर्ण र विशेषज्ञतापूर्ण आपतकालीन र गैर-आपतकालीन सेवाहरू प्रदान गरेको देखियो। दुई थरी अस्पतालका अभिशासन र व्यवस्थापन संरचनाहरूमा भिन्नता र अस्पताल सेवाका नतीजाहरूमा देखिएका भिन्नताहरू बिच अन्योन्याश्रयी सम्बन्ध (कोरिलेशन) हुन सक्ने देखियो। ग्रामीण अस्पतालहरूका सेवा प्रवाहका परिणामहरुको ती अस्पतालका प्रशासन र व्यवस्थापनका संरचनाहरू र प्रक्रियाहरूसँग गहिरो सम्बन्ध हुन सक्छ। त्यस्ता अस्पतालका अभिशासनका ढाँचाले तिनीहरूका सेवाप्रवाहका परिणामहरूलाई कसरी प्रभावित गरेका छन्\, र अभिशासन र व्यवस्थापनको ढाँचामा कस्तो पुनर्गठन गर्दा अस्पतालसेवालाई बढी गुणस्तरीय बनाउन सकिन्छ भनेर राम्रोसँग स्पष्ट पार्न थप अध्ययनहरू आवश्यक छन्।\n&amp\;nbsp\;\n\n\nवक्ता परिचय\nडा अनूप सुवेदीले संयुक्त राज्य अमेरिकामा रेडिङ अस्पतालको रेजिडेन्सी कार्यक्रमबाट इन्टर्नल मेडिसिनमा रेजिडेन्सी\, टुलेन विश्वविद्यालयको फेलोशिप कार्यक्रमबाट सङ्क्रमणरोगमा फेलोशिप र टुलेन विश्वविद्यालयकै वैश्विक स्वास्थ्य कार्यक्रमबाट जनस्वास्थ्य र ट्रपिकल चिकित्सामा स्नातकोत्तर तहको अध्ययन पुरा गर्नुभएको छ। उहाँ हाल कीर्तिपुर अस्पताल र मेधर्म क्लिनिक्स मा कार्यरत् हुनुहुन्छ। चिकित्सकीय काम बाहेक उहाँका प्राज्ञिक र अनुसन्धानमूलक काम नवोदीयमान रोग\, प्रतिजैविक-प्रतिरोध\, अस्पतालमा सङ्क्रमण नियन्त्रण र विपन्न राष्ट्रको स्वास्थ्य प्रणालीको सुधारमा केन्द्रित छन्।&amp\;nbsp\;\nhttps://martinchautari.org.np/events/The-impact-of-hospital-governance-and-management-structures-on-the-quality-of-rural-hospital-services
+URL:https://martinchautari.org.np/events/The-impact-of-hospital-governance-and-management-structures-on-the-quality-of-rural-hospital-services
+END:VEVENT
+BEGIN:VEVENT
+UID:db720fb6277113696d17620cda033da3a3a34b5d@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261211T101500Z
+DTEND:20261213T181459Z
+SUMMARY:Naurangi Danphe
+DESCRIPTION:https://www.mandalatheatre.com/shows/naurangi-danphe
+URL:https://www.mandalatheatre.com/shows/naurangi-danphe
+LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
 END:VEVENT
 BEGIN:VEVENT
 UID:cea627510f4cc114e4d3ae8e6024020be2ceb5ff@ktm-events
-DTSTAMP:20261121T032407Z
+DTSTAMP:20261129T102957Z
 DTSTART:20261212T081500Z
 DTEND:20261212T091500Z
 SUMMARY:HunterHood
 DESCRIPTION:https://katajaam.com/events/khalti_ET26FYHVHNBK
 URL:https://katajaam.com/events/khalti_ET26FYHVHNBK
 LOCATION:Bhrikuti Mandap
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3a8a77a2f4a75c90e096029f7edc2fdaa8b1c9@ktm-events
+DTSTAMP:20261129T102957Z
+DTSTART:20261220T091500Z
+DTEND:20261220T101500Z
+SUMMARY:Mitho Lekhai: Writing Tips in The Age of AI
+DESCRIPTION:20 December 2026/५ पुस २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nMitho Lekhai: Writing Tips in The Age of AI\nTom Robertson\, Environmental Historian\n\nAbout the Talk\nThe editor of the Mitho Lekhai youtube series and the Writing Journeys series in&amp\;nbsp\;The Record Nepal\, Professor Tom Robertson will discuss his own writing journey\, his favorite writing tips for general nonfiction\, common flaws in academic writing\, and writing in the age of AI.\n\nAbout the Speaker\nProf Tom Robertson\, former director of Fulbright/Nepal\, is an environmental historian who focuses on the environmental dimensions of U.S. expansion\, particularly international development in South Asia during the Cold War. He currently teaches environmental history at Macalester College\, Minnesota USA. His recent writings include “Backwards Development”: Malaria Control\, Land Reform\, and the Dangaura Tharu in Nepal&#039\;s Dang Valley in the 1960s\, Studies in Nepali History and Society 30:1\, June 2025\; Environmental Justice in Nepal: Origins\, Struggles and Prospects (2024)\; and “DDT and the Cold War Jungle: American Environmental and Social Engineering in the Rapti Valley of Nepal\,” Journal of American History\, 2018. He often published in Nepali Times and The Kathmandu Post.\nhttps://martinchautari.org.np/events/mitho-lekhai-writing-tips-in-the-age-of-ai
+URL:https://martinchautari.org.np/events/mitho-lekhai-writing-tips-in-the-age-of-ai
 END:VEVENT
 END:VCALENDAR
