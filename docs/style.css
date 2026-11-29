@@ -66,10 +66,14 @@ body {
   to { background-position: -40px 140px; }
 }
 
+/* The header shares main's 900px column so the title, subscribe
+   links and filters align with the event cards below. */
 header {
   position: relative;
+  max-width: 900px;
+  margin: 0 auto;
   padding: 2rem 1.5rem 1rem;
-  text-align: center;
+  text-align: left;
   color: var(--weather-header-fg);
 }
 
@@ -164,7 +168,7 @@ h1 { margin: 0 0 0.25rem; font-size: 1.8rem; font-weight: 600; letter-spacing: -
 
 .filters {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.5rem;
 }
 
