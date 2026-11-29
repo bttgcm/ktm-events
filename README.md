@@ -49,6 +49,7 @@ Tests run against saved HTML/XML fixtures in `tests/fixtures/` and never hit the
 | Kata Jaam | `scrapers/katajaam.py` | A general Kathmandu event-discovery app; scoped to its own `/events/category/cultural` listing to keep nightlife/food events out. |
 | Nepal Art Council | `scrapers/nepal_art_council.py` | Exhibition dates are free-form prose in the post excerpt, not a labeled field - the most likely of the bunch to break if they reword it. |
 | Spotted by Sattya | `scrapers/spotted_by_sattya.py` | A Substack weekly digest, not a per-event listing - parses the RSS feed's body text (day headings + `<strong>` event blocks) rather than a page of event cards. |
+| Nepali Cinematheque | `scrapers/nepali_cinematheque.py` | A Substack monthly "Events & Screenings" digest - parses each post's `<li>` entries and their 📅/⏱️/📍 emoji metadata lines; nested film-programme lists are ignored. Also fetched via the r.jina.ai proxy (same Substack CDN block as Sattya). |
 | SIHP | `scrapers/sihp.py` | `/category/news/` is a general news feed, not an events page - only posts with an embedded `Date:` field are kept. |
 | Kathmandu Institute | `scrapers/kathmandu_institute.py` | `/monthly-events/` is mostly a retrospective photo gallery with no links - only months that link to a detail page are followed. |
 

@@ -10,6 +10,7 @@ from .katajaam import KataJaamAdapter
 from .mandala_theatre import MandalaTheatreAdapter
 from .martin_chautari import MartinChautariAdapter
 from .nepal_art_council import NepalArtCouncilAdapter
+from .nepali_cinematheque import NepaliCinemathequeAdapter
 from .sihp import SihpAdapter
 from .spotted_by_sattya import SpottedBySattyaAdapter
 from .suggested_events import SuggestedEventsAdapter
@@ -21,6 +22,7 @@ ADAPTERS: dict[str, type[EventSourceAdapter]] = {
     "mandala_theatre": MandalaTheatreAdapter,
     "katajaam": KataJaamAdapter,
     "nepal_art_council": NepalArtCouncilAdapter,
+    "nepali_cinematheque": NepaliCinemathequeAdapter,
     "spotted_by_sattya": SpottedBySattyaAdapter,
     "sihp": SihpAdapter,
     "kathmandu_institute": KathmanduInstituteAdapter,
