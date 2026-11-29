@@ -45,7 +45,7 @@ Tests run against saved HTML/XML fixtures in `tests/fixtures/` and never hit the
 |---|---|---|
 | Martin Chautari | `scrapers/martin_chautari.py` | Clean, machine-readable `<time>` dates. |
 | Taragaon Next | `scrapers/taragaon_next.py` | `/whats-on/` mixes years of history with current events - relies on the 30-day cutoff above. |
-| Mandala Theatre | `scrapers/mandala_theatre.py` | Listing page only gives event URLs; all real fields come from each detail page. |
+| Mandala Theatre | `scrapers/mandala_theatre.py` | Redesigned site (late 2026): shows are collected from `/whats-on` links to `/shows/<slug>`, all fields come from each page's schema.org `TheaterEvent` JSON-LD. |
 | Kata Jaam | `scrapers/katajaam.py` | A general Kathmandu event-discovery app; scoped to its own `/events/category/cultural` listing to keep nightlife/food events out. |
 | Nepal Art Council | `scrapers/nepal_art_council.py` | Exhibition dates are free-form prose in the post excerpt, not a labeled field - the most likely of the bunch to break if they reword it. |
 | Spotted by Sattya | `scrapers/spotted_by_sattya.py` | A Substack weekly digest, not a per-event listing - parses the RSS feed's body text (day headings + `<strong>` event blocks) rather than a page of event cards. |
