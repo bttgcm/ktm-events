@@ -29,16 +29,39 @@ body {
   margin: 0;
   font-family: "Inter", -apple-system, "Segoe UI", "Noto Sans", "Noto Sans Devanagari", sans-serif;
   background-color: #ffffff;
-  background-image: linear-gradient(180deg, var(--weather-top, var(--tikka)) 0%, #ffffff 100%);
-  background-repeat: no-repeat;
   color: var(--fg);
 }
 
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #000000;
-    background-image: linear-gradient(180deg, var(--weather-top, var(--tikka)) 0%, #000000 100%);
   }
+}
+
+/* Full-page three-color gradient: three blurred SVG blobs pinned at
+   the corners of a triangle (top-left, right, bottom-center), fixed to
+   the viewport so the gradient crosses the whole page while scrolling.
+   The top-left blob takes its color from --weather-top (set by app.js
+   from weather.json), so the daily weather still tints the background;
+   it falls back to the tikka red. */
+.bg-gradient {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.bg-blob {
+  opacity: 0.55;
+}
+
+.bg-blob-top-left { fill: var(--weather-top, var(--tikka)); }
+.bg-blob-right { fill: #2f5da8; }
+.bg-blob-bottom { fill: #f4b400; }
+
+@media (prefers-color-scheme: dark) {
+  .bg-blob { opacity: 0.4; }
 }
 
 /* Rain effect: added to the DOM only when weather.json reports rain. */

@@ -10,6 +10,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- Full-page background: three blurred color blobs at the corners of a
+     triangle. The top-left blob uses --weather-top so the daily weather
+     still tints the background (app.js). Kept as an inline SVG rather
+     than an external image file so the fill can read CSS variables. -->
+<svg class="bg-gradient" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="bg-blob-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"></feGaussianBlur>
+    </filter>
+  </defs>
+  <circle class="bg-blob bg-blob-top-left" cx="12%" cy="8%" r="45%" filter="url(#bg-blob-blur)"></circle>
+  <circle class="bg-blob bg-blob-right" cx="95%" cy="38%" r="42%" filter="url(#bg-blob-blur)"></circle>
+  <circle class="bg-blob bg-blob-bottom" cx="40%" cy="100%" r="48%" filter="url(#bg-blob-blur)"></circle>
+</svg>
 <header>
   <img class="qr-code" src="qr-code.svg" alt="QR code with this page's address (https://bttgcm.github.io/ktm-events/)" title="https://bttgcm.github.io/ktm-events/">
   <h1>Kathmandu Cultural Events</h1>
