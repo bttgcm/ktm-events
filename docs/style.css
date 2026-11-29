@@ -179,8 +179,9 @@ h1 {
 
 .filters {
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 0.5rem;
+  margin: 2rem 0 1rem;
 }
 
 .filters button {
