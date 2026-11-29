@@ -118,7 +118,17 @@ header .suggest-line a {
   color: var(--weather-header-fg);
 }
 
-h1 { margin: 0 0 0.25rem; font-size: 1.8rem; font-weight: 600; letter-spacing: -0.02em; }
+/* Main title in Sofia Sans Extra Condensed 900, the display face used
+   by lovelyfriendly.com. Condensed + heavy, so it runs larger than
+   the Inter body text. */
+h1 {
+  margin: 0 0 0.25rem;
+  font-family: "Sofia Sans Extra Condensed", "Inter", -apple-system, "Segoe UI", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: 0;
+}
 
 .subtitle {
   margin: 0 0 1rem;
