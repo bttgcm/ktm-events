@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:14:19.113195+00:00",
+  "generated_at": "2026-11-29T11:31:37.250332+00:00",
   "events": [
     {
       "title": "Bhag Bheda Bhag",
@@ -56,6 +56,42 @@
       "id": "e07016b46e8a3be3f7414ec48308aedf9057706a"
     },
     {
+      "title": "‘Palestine Cinema Days Around the World’ will take place",
+      "start": "2026-11-01T00:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#1",
+      "description": "→ Please DM @aajacafe on Instagram to register for seats!",
+      "end": "2026-11-03T23:59:59+05:45",
+      "location": "Aaja Cafe, Chabahil",
+      "categories": [],
+      "image": null,
+      "id": "3ad75931f5d6828cc5315bf121a6e15b24d6b732"
+    },
+    {
+      "title": "Airavat Picture House will be screening In the Bedroom (2001) by Todd Field",
+      "start": "2026-11-01T15:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#0",
+      "description": "☎️ RSVP at 9818966569 to book your seats",
+      "end": null,
+      "location": "Thapathali",
+      "categories": [],
+      "image": null,
+      "id": "1eab01e8ab5b8aa9aab1c138f3a53030f284a1d1"
+    },
+    {
+      "title": "AMPM Pub is hosting a free double header screening of the final episode of Bleach Thousand- Year Blood War (2022) and Akira (1988) by Katsuhiro Otomo on",
+      "start": "2026-11-02T17:15:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#2",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "79a81ea67a1b9701e90ef2cf0095f1d460598a5d"
+    },
+    {
       "title": "what remains unseen",
       "start": "2026-11-03T18:00:00+05:45",
       "source_name": "Spotted by Sattya",
@@ -68,6 +104,18 @@
       ],
       "image": null,
       "id": "4858c3705a2f1bfba5889076f5b2b6f9377d252e"
+    },
+    {
+      "title": "The European Union Film Festival is putting on a screening of student films at KCAL, Kupondole on",
+      "start": "2026-11-04T16:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#3",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "148e81aafd55d831f8fc79fbf802b76c4eab958b"
     },
     {
       "title": "Solar Cyborg by Amble Skuse, in conversation with Nirvik Maskey",
@@ -126,6 +174,18 @@
       "id": "3bd7530f3c0ac49c4f441f8afcf773cfb7920e40"
     },
     {
+      "title": "AMPM Pub is hosting a free Nosfertatu (2024) by Robert Eggers on",
+      "start": "2026-11-06T17:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#7",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "8620e992fbf0118ae3f15e9ce1bc4a6e4f6073db"
+    },
+    {
       "title": "पही run",
       "start": "2026-11-07T06:15:00+05:45",
       "source_name": "Spotted by Sattya",
@@ -152,6 +212,18 @@
       ],
       "image": null,
       "id": "86174f7b9be02dbcc10c88e9ff4fa0d52aa57fe0"
+    },
+    {
+      "title": "AMPM Pub is hosting a free Princess Mononoke by Robert Eggers on",
+      "start": "2026-11-09T17:15:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#6",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "78192b2fb26e2e9df7f91cdde75dbd0eedd05f78"
     },
     {
       "title": "13th maitidevi street festival",
@@ -264,6 +336,18 @@
       ],
       "image": null,
       "id": "10093adc6be1dad54a50a2bc4294d6a747604bc5"
+    },
+    {
+      "title": "The European Union Film Festival -Kathmandu will take place",
+      "start": "2026-11-21T00:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#4",
+      "description": null,
+      "end": "2026-11-22T23:59:59+05:45",
+      "location": "QFX Chhaya Center, Thamel",
+      "categories": [],
+      "image": null,
+      "id": "d433aa7f42f7b737ca38eae6ad0219774c8204fe"
     },
     {
       "title": "baddies run 2026",
