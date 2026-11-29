@@ -67,9 +67,37 @@ body {
 }
 
 header {
+  position: relative;
   padding: 2rem 1.5rem 1rem;
   text-align: center;
   color: var(--weather-header-fg);
+}
+
+/* QR code with the page address, pinned to the header's top right.
+   Sits on a white chip so it stays scannable in dark mode and over
+   the weather gradient. */
+.qr-code {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 96px;
+  height: 96px;
+  padding: 8px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 640px) {
+  header {
+    padding-top: 6.5rem; /* clear the QR chip above the title */
+  }
+
+  .qr-code {
+    width: 64px;
+    height: 64px;
+    padding: 5px;
+  }
 }
 
 header .subtitle,
