@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import json
 import logging
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -28,6 +29,12 @@ WEATHER_OUTPUT_PATH = ROOT / "docs" / "weather.json"
 # subscription forever - drop anything that ended more than this long ago.
 MAX_PAST_AGE = timedelta(days=30)
 
+# A transient network hiccup (timeout, 5xx) on a source's listing page
+# used to silently empty that source for the whole day, so each adapter
+# fetch is retried with a growing delay before giving up on the source.
+MAX_FETCH_ATTEMPTS = 3
+RETRY_DELAY_SECONDS = 10
+
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)
 
@@ -35,6 +42,31 @@ logger = logging.getLogger(__name__)
 def load_enabled_sources() -> list[str]:
     config = yaml.safe_load(SOURCES_CONFIG.read_text(encoding="utf-8"))
     return [s["name"] for s in config.get("sources", []) if s.get("enabled", False)]
+
+
+def fetch_with_retries(adapter) -> list[Event]:
+    """Call adapter.fetch_events(), retrying on failure.
+
+    Only the final failure propagates to the caller (which then skips
+    the whole source for this run) - earlier attempts are logged.
+    """
+    for attempt in range(1, MAX_FETCH_ATTEMPTS + 1):
+        try:
+            return adapter.fetch_events()
+        except Exception as exc:  # noqa: BLE001 - same rationale as collect_events
+            if attempt == MAX_FETCH_ATTEMPTS:
+                raise
+            delay = RETRY_DELAY_SECONDS * attempt
+            logger.warning(
+                "Source %r failed (attempt %d/%d): %s - retrying in %ds",
+                adapter.name,
+                attempt,
+                MAX_FETCH_ATTEMPTS,
+                exc,
+                delay,
+            )
+            time.sleep(delay)
+    raise AssertionError("unreachable")  # pragma: no cover
 
 
 def collect_events(source_names: list[str]) -> list[Event]:
@@ -46,7 +78,7 @@ def collect_events(source_names: list[str]) -> list[Event]:
             continue
         adapter = adapter_cls()
         try:
-            fetched = adapter.fetch_events()
+            fetched = fetch_with_retries(adapter)
         except Exception as exc:  # noqa: BLE001 - one bad source must not stop the run
             logger.warning("Source %r failed: %s", name, exc)
             continue

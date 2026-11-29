@@ -81,8 +81,53 @@ class WorkingAdapter(EventSourceAdapter):
 def test_one_failing_adapter_does_not_block_others(monkeypatch):
     monkeypatch.setitem(pipeline.ADAPTERS, "failing", FailingAdapter)
     monkeypatch.setitem(pipeline.ADAPTERS, "working", WorkingAdapter)
+    monkeypatch.setattr(pipeline.time, "sleep", lambda seconds: None)
 
     events = pipeline.collect_events(["failing", "working"])
 
     assert len(events) == 1
     assert events[0].source_url == "https://example.com/ok"
+
+
+class FlakyAdapter(EventSourceAdapter):
+    """Fails the first two attempts, succeeds on the third."""
+
+    name = "flaky"
+    attempts = 0
+
+    def fetch_events(self) -> list[Event]:
+        FlakyAdapter.attempts += 1
+        if FlakyAdapter.attempts < 3:
+            raise RuntimeError("simulated transient failure")
+        return [make_event("https://example.com/flaky", "2026-01-01T00:00:00+05:45")]
+
+
+def test_transient_failure_is_retried_and_recovers(monkeypatch):
+    FlakyAdapter.attempts = 0
+    monkeypatch.setitem(pipeline.ADAPTERS, "flaky", FlakyAdapter)
+    monkeypatch.setattr(pipeline.time, "sleep", lambda seconds: None)
+
+    events = pipeline.collect_events(["flaky"])
+
+    assert FlakyAdapter.attempts == 3
+    assert len(events) == 1
+    assert events[0].source_url == "https://example.com/flaky"
+
+
+def test_permanent_failure_gives_up_after_max_attempts(monkeypatch):
+    attempts = {"n": 0}
+
+    class AlwaysFailingAdapter(EventSourceAdapter):
+        name = "always_failing"
+
+        def fetch_events(self) -> list[Event]:
+            attempts["n"] += 1
+            raise RuntimeError("simulated permanent failure")
+
+    monkeypatch.setitem(pipeline.ADAPTERS, "always_failing", AlwaysFailingAdapter)
+    monkeypatch.setattr(pipeline.time, "sleep", lambda seconds: None)
+
+    events = pipeline.collect_events(["always_failing"])
+
+    assert attempts["n"] == pipeline.MAX_FETCH_ATTEMPTS
+    assert events == []
