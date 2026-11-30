@@ -8,7 +8,7 @@
   --accent-fg: #ffffff;
   --tikka: #c8102e;
   --weather-header-fg: #ffffff;
-  --weather-header-muted: rgba(255, 255, 255, 0.75);
+  --weather-header-muted: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -93,11 +93,22 @@ body {
    links and filters align with the event cards below. */
 header {
   position: relative;
+  z-index: 1; /* keep header text above the fixed gradient background */
   max-width: 900px;
   margin: 0 auto;
   padding: 2rem 1.5rem 1rem;
   text-align: left;
   color: var(--weather-header-fg);
+}
+
+/* Soft dark halo behind the header text so bright white text stays
+   readable even when the weather tints the top blob a light color
+   (e.g. sunny #F4B400). */
+header h1,
+header .subtitle,
+header .subscribe-line,
+header .suggest-line {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55), 0 0 8px rgba(0, 0, 0, 0.25);
 }
 
 /* QR code with the page address, pinned to the header's top right.
