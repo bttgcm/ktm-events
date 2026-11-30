@@ -12,6 +12,14 @@
   // Apple/Google/Outlook all treat a webcal:// link as "subscribe to this
   // feed" (auto-refreshing) rather than "download once" - swap the scheme
   // on the same absolute URL so clicking the link offers a subscription.
+  //
+  // Android Chrome has no default handler for webcal://, so tapping the
+  // link there does nothing. On Android we instead fire a Chrome intent
+  // targeting the Google Calendar app (which registers for webcal://);
+  // if Calendar is not installed Chrome falls back to downloading the
+  // .ics file, which Android then offers to add to a calendar.
+  // iOS Safari and desktop browsers handle webcal:// natively, so the
+  // plain link is left untouched there.
   (function setupSubscribeLink() {
     var subscribeLink = document.getElementById("subscribe-link");
     var subscribeUrlEl = document.getElementById("subscribe-url");
@@ -19,6 +27,19 @@
     var absoluteUrl = new URL("events.ics", window.location.href).href;
     subscribeLink.href = absoluteUrl.replace(/^https?:/, "webcal:");
     if (subscribeUrlEl) subscribeUrlEl.textContent = absoluteUrl;
+
+    subscribeLink.addEventListener("click", function (e) {
+      if (!/android/i.test(navigator.userAgent || "")) return;
+      e.preventDefault();
+      // Canonical Chrome intent-URI form: intent://<host/path>#Intent;
+      // scheme=webcal makes Chrome resolve "webcal://<host/path>" through
+      // the Google Calendar app.
+      window.location.href =
+        "intent://" + absoluteUrl.replace(/^https?:\/\//, "") +
+        "#Intent;scheme=webcal;package=com.google.android.calendar" +
+        ";S.browser_fallback_url=" + encodeURIComponent(absoluteUrl) +
+        ";end";
+    });
   })();
 
   var dateFormatter = new Intl.DateTimeFormat(undefined, {
@@ -240,11 +261,9 @@
       statusEl.textContent = "Could not load events: " + err.message;
     });
 
-  // Conditions whose gradient top color is light enough that header text
-  // needs to switch from white to black to stay readable (checked against
-  // WCAG contrast ratios - sunny/cloudy/snow are all too light for white text).
-  var LIGHT_TOP_CONDITIONS = { sunny: true, cloudy: true, snow: true };
-
+  // Header text stays bright white at full opacity in every weather
+  // condition; a CSS text-shadow on the header keeps it readable over
+  // light gradient colors (see style.css).
   // Best-effort: if weather.json is missing or fails to load, the
   // background gradient just falls back to the default tikka red
   // defined in CSS - no error state needed for this.
@@ -255,12 +274,7 @@
     })
     .then(function (weather) {
       if (!weather || !weather.gradient_top) return;
-      var root = document.documentElement.style;
-      root.setProperty("--weather-top", weather.gradient_top);
-      if (LIGHT_TOP_CONDITIONS[weather.condition]) {
-        root.setProperty("--weather-header-fg", "#000000");
-        root.setProperty("--weather-header-muted", "rgba(0, 0, 0, 0.65)");
-      }
+      document.documentElement.style.setProperty("--weather-top", weather.gradient_top);
       if (weather.condition === "rain") {
         var overlay = document.createElement("div");
         overlay.className = "rain-overlay";
