@@ -33,10 +33,14 @@
       e.preventDefault();
       // Canonical Chrome intent-URI form: intent://<host/path>#Intent;
       // scheme=webcal makes Chrome resolve "webcal://<host/path>" through
-      // the Google Calendar app.
+      // any app registered for the scheme (Google Calendar, Samsung
+      // Calendar, Outlook, ...), so the feed is added directly as a live
+      // subscription. No package= is pinned so the user's own calendar
+      // app handles it; Chrome shows a chooser if several are installed
+      // and falls back to an .ics download only if none is.
       window.location.href =
         "intent://" + absoluteUrl.replace(/^https?:\/\//, "") +
-        "#Intent;scheme=webcal;package=com.google.android.calendar" +
+        "#Intent;scheme=webcal" +
         ";S.browser_fallback_url=" + encodeURIComponent(absoluteUrl) +
         ";end";
     });
