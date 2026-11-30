@@ -41,9 +41,8 @@ body {
 /* Full-page three-color gradient: three blurred SVG blobs pinned at
    the corners of a triangle (top-left, right, bottom-center), fixed to
    the viewport so the gradient crosses the whole page while scrolling.
-   The top-left blob takes its color from --weather-top (set by app.js
-   from weather.json), so the daily weather still tints the background;
-   it falls back to the tikka red. */
+   The blob colors are randomized on every page load (app.js sets
+   --blob-1/2/3); the fixed palette below is only a fallback. */
 .bg-gradient {
   position: fixed;
   inset: 0;
@@ -56,9 +55,9 @@ body {
   opacity: 0.55;
 }
 
-.bg-blob-top-left { fill: var(--weather-top, var(--tikka)); }
-.bg-blob-right { fill: #2f5da8; }
-.bg-blob-bottom { fill: #f4b400; }
+.bg-blob-top-left { fill: var(--blob-1, var(--weather-top, var(--tikka))); }
+.bg-blob-right { fill: var(--blob-2, #2f5da8); }
+.bg-blob-bottom { fill: var(--blob-3, #f4b400); }
 
 @media (prefers-color-scheme: dark) {
   .bg-blob { opacity: 0.4; }

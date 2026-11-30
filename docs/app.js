@@ -9,6 +9,25 @@
   var allEvents = [];
   var currentFilter = "upcoming";
 
+  // Randomize the three background blob colors on every page load so the
+  // gradient wallpaper gets a fresh three-color combination each time.
+  // Fixed saturation/lightness ranges keep the colors vibrant enough to
+  // blend well once blurred; the CSS variables fall back to the previous
+  // fixed palette if this code somehow does not run.
+  function randomBlobColor() {
+    var hue = Math.floor(Math.random() * 360);
+    var sat = 60 + Math.floor(Math.random() * 30);   // 60-90%
+    var light = 50 + Math.floor(Math.random() * 20); // 50-70%
+    return "hsl(" + hue + ", " + sat + "%, " + light + "%)";
+  }
+
+  (function randomizeBlobs() {
+    var style = document.documentElement.style;
+    style.setProperty("--blob-1", randomBlobColor());
+    style.setProperty("--blob-2", randomBlobColor());
+    style.setProperty("--blob-3", randomBlobColor());
+  })();
+
   // Apple/Google/Outlook all treat a webcal:// link as "subscribe to this
   // feed" (auto-refreshing) rather than "download once" - swap the scheme
   // on the same absolute URL so clicking the link offers a subscription.
