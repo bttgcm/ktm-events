@@ -127,6 +127,11 @@ header .suggest-line {
 }
 
 @media (max-width: 640px) {
+  /* Phone layout: stack the title as "Kathmandu" / "Cultural Events" */
+  h1 .title-break {
+    display: block;
+  }
+
   header {
     padding-top: 6.5rem; /* clear the QR chip above the title */
   }
