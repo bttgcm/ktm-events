@@ -28,6 +28,15 @@
     style.setProperty("--blob-3", randomBlobColor());
   })();
 
+  // Register the service worker so the site can be installed as a
+  // home-screen app ("KTM events") and still open when offline.
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch(function () {
+      // Best-effort: without the SW the site still works, just without
+      // offline support / install prompt.
+    });
+  }
+
   // Apple/Google/Outlook all treat a webcal:// link as "subscribe to this
   // feed" (auto-refreshing) rather than "download once" - swap the scheme
   // on the same absolute URL so clicking the link offers a subscription.
