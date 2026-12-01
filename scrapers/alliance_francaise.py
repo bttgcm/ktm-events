@@ -26,6 +26,11 @@ Issue structure this relies on (prose convention, may change):
     with description lines, a time line (⌚/🕕 emoji or bare am/pm
     times), an optional "📍 location" line and a "🎫 entry" line.
 
+Only cultural events open to the public are kept: blocks that
+explicitly restrict access (members/students only, by invitation, ...)
+are dropped; a block with no accessibility info at all is kept, since
+the newsletter's cultural events are public by default.
+
 Events repeated across issues are deduplicated by (title, start),
 keeping the version from the newest issue (the file is newest-first).
 """
@@ -81,6 +86,29 @@ BLOCK_STOP_MARKERS = (
     "last weeks highlights",
     "this email was sent to",
     "unsubscribe",
+)
+
+# Only cultural events open to the public are wanted: drop a block that
+# explicitly restricts access. Blocks with no accessibility info at all
+# are kept - the newsletter's cultural events are public by default, and
+# dropping them on missing info would lose real events (an event saying
+# "free and open to all" or "free upon registration" is kept: those are
+# not restriction markers).
+RESTRICTED_ACCESS_MARKERS = (
+    "members only",
+    "for members",
+    "students only",
+    "for students",
+    "on invitation",
+    "by invitation",
+    "invitation only",
+    "sur invitation",
+    "reserved for",
+    "reserved to",
+    "réservé",
+    "closed to the public",
+    "private event",
+    "staff only",
 )
 
 TIMEZONE_SUFFIX = "+05:45"  # Nepal Time
@@ -280,6 +308,11 @@ class AllianceFrancaiseAdapter(EventSourceAdapter):
         day = int(heading.group(3))
         event_date = self._infer_date(day, month, heading.group(5), reference)
         if event_date is None:
+            return None
+
+        # Public cultural events only: skip explicitly restricted ones.
+        block_text = " ".join(line.lower() for line in lines)
+        if any(marker in block_text for marker in RESTRICTED_ACCESS_MARKERS):
             return None
 
         time_line_index = None

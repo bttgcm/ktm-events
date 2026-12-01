@@ -137,6 +137,40 @@ def test_fetch_events_dedupes_events_repeated_across_issues(monkeypatch, tmp_pat
     assert christmas[0].source_url == "https://example.test/newer"
 
 
+def test_restricted_access_events_are_dropped():
+    adapter = AllianceFrancaiseAdapter()
+    heading = af_module.DATE_HEADING_PATTERN.match("Friday, December 11")
+    event = adapter._parse_event_block(
+        heading,
+        ["Ciné-club: a film screening", "⌚ 5:00 PM", "🎫 For members only"],
+        af_module.datetime(2026, 11, 30),
+        "https://example.test/issue",
+    )
+    assert event is None
+
+
+def test_public_and_unspecified_access_events_are_kept():
+    adapter = AllianceFrancaiseAdapter()
+    heading = af_module.DATE_HEADING_PATTERN.match("Friday, December 11")
+
+    kept = adapter._parse_event_block(
+        heading,
+        ["An artist talk", "⌚ 5:00 PM", "🎫 Free upon registration"],
+        af_module.datetime(2026, 11, 30),
+        "https://example.test/issue",
+    )
+    assert kept is not None
+
+    # no accessibility info at all: kept by default
+    unspecified = adapter._parse_event_block(
+        heading,
+        ["An exhibition opening", "⌚ 5:00 PM"],
+        af_module.datetime(2026, 11, 30),
+        "https://example.test/issue",
+    )
+    assert unspecified is not None
+
+
 def test_empty_url_list_returns_no_events(tmp_path):
     adapter = AllianceFrancaiseAdapter(url_list_path=tmp_path / "missing.txt")
     assert adapter.fetch_events() == []
