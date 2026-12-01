@@ -4,6 +4,7 @@ To add a new source: write an adapter module implementing
 EventSourceAdapter, add it here, then enable it in sources.yaml.
 """
 
+from .alliance_francaise import AllianceFrancaiseAdapter
 from .base import EventSourceAdapter
 from .kathmandu_institute import KathmanduInstituteAdapter
 from .katajaam import KataJaamAdapter
@@ -17,6 +18,7 @@ from .suggested_events import SuggestedEventsAdapter
 from .taragaon_next import TaragaonNextAdapter
 
 ADAPTERS: dict[str, type[EventSourceAdapter]] = {
+    "alliance_francaise": AllianceFrancaiseAdapter,
     "martin_chautari": MartinChautariAdapter,
     "taragaon_next": TaragaonNextAdapter,
     "mandala_theatre": MandalaTheatreAdapter,

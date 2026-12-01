@@ -12,7 +12,18 @@
 # bypass service becomes worth the ongoing cost, or Social Science Baha
 # starts posting events somewhere else too.
 
+# Alliance Française de Katmandou: their own site is a dead end - the
+# WordPress side is an empty shell and the cultural-events page embeds
+# their AEC extranet app, whose public events API returns an empty
+# upcomingEvents list. Everything current is in their weekly Brevo
+# newsletter, which has no public archive; but each email carries a
+# "View in browser" link to a stable, fetchable HTML mirror of the
+# issue. Paste each new issue's link into afk_newsletter_urls.txt
+# (repo root, newest first) - see scrapers/alliance_francaise.py.
+
 sources:
+  - name: alliance_francaise
+    enabled: true
   - name: martin_chautari
     enabled: true
   - name: taragaon_next

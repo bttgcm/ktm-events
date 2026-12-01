@@ -1,0 +1,10 @@
+# Alliance Française de Katmandou - newsletter "View in browser" URLs.
+#
+# AFK's website is not updated (see scrapers/alliance_francaise.py);
+# their weekly Brevo newsletter is the only current source. Every issue's
+# email has a "View in browser" link near the bottom - paste that URL
+# here, one per line, NEWEST FIRST, and the next pipeline run turns it
+# into events. Old issues can stay in the file: events repeated across
+# issues are deduplicated, and the pipeline's 30-day cutoff drops stale
+# ones. Lines starting with # are ignored.
+https://edzdh.r.a.d.sendibm1.com/mk/mr/sh/SMJz09SDriOHTBr4znYRZktEKnCi/emgUToSNACmQ

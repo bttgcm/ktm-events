@@ -43,6 +43,7 @@ Tests run against saved HTML/XML fixtures in `tests/fixtures/` and never hit the
 
 | Source | Adapter | Notes |
 |---|---|---|
+| Alliance Française de Katmandou | `scrapers/alliance_francaise.py` | Their website is not updated (the embedded extranet API returns an empty events list); events come from their weekly Brevo newsletter via "View in browser" mirror links pasted into `afk_newsletter_urls.txt` (newest first). Parses dated headings + ⌚/📍/🎫 lines; recurring "Weekly happening" and undated "Coming soon" sections are skipped. |
 | Martin Chautari | `scrapers/martin_chautari.py` | Clean, machine-readable `<time>` dates. |
 | Taragaon Next | `scrapers/taragaon_next.py` | `/whats-on/` mixes years of history with current events - relies on the 30-day cutoff above. |
 | Mandala Theatre | `scrapers/mandala_theatre.py` | Redesigned site (late 2026): shows are collected from `/whats-on` links to `/shows/<slug>`, all fields come from each page's schema.org `TheaterEvent` JSON-LD. |
