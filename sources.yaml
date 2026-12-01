@@ -42,5 +42,7 @@ sources:
     enabled: true
   - name: kathmandu_institute
     enabled: true
+  - name: photo_circle
+    enabled: true
   - name: suggested_events
     enabled: true
