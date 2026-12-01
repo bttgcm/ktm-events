@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:43:54.756083+00:00",
+  "generated_at": "2026-12-01T20:08:15.480919+00:00",
   "events": [
     {
       "title": "Bhag Bheda Bhag",
@@ -446,21 +446,6 @@
       "id": "e2fad9549fdcf5147945cfafc9b66352c3de75a0"
     },
     {
-      "title": "Teaching the Younger Generation: Experiences and Reflections",
-      "start": "2026-12-01T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/teaching-the-younger-generation-experiences-and-reflections",
-      "description": "1 December 2026/१५ मङ्सिर २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nA Panel Discussion Facilitated by Ajapa Sharma\r\nTeaching the Younger Generation: Experiences and Reflections\r\nDinesh Kafle, Faculty, Kathmandu University School of Arts\r\nAstha Guragain, Researcher, photo.circle\r\nBirsana Shrestha, Research Assistant, Martin Chautari\r\n\r\nAbout the discussion\r\nIn this discussion, educators working with younger learners will share their experiences and reflections on the challenges and opportunities in their work. They will share what they find challenging about working with digital natives and whether, and how, AI has affected their work. The discussion will raise questions about effective teaching strategies and building more interest in the younger generation in the humanities and interpretive social sciences. The discussion also gives panelists an opportunity to reflect on how academics and educators can structure classes and discussions to encourage younger learners to engage with academic research and writing.&amp;nbsp;\r\n\r\nAbout the Speakers\r\nDinesh Kafle is an academic, journalist, and writer from Nepal. He teaches Media and English at Kathmandu University’s School of Arts and oversees the university’s global engagement. Kafle has held several editorial positions over the past decade, including at Routledge Books, The Wire in New Delhi, and the Kathmandu Post. He also translates between Nepali and English.&amp;nbsp;\r\n\r\nAstha Guragain is an educator, writer, and economics researcher with over five years of experience mentoring and teaching younger learners. She is a researcher for Photo.Circle’s international research project, “Strengthening Solidarities and Decolonizing Collaboration,” and is on the organization’s strategic planning team for the Common Futures Forum to be held in December 2027. Astha holds an MSc in Local Economic Development from the London School of Economics and teaches courses in economic development and technology at British- and American-affiliated universities in Kathmandu. She serves as a mentor and judge for the Nepal Economics Olympiad and has re-convened the Rethinking Economics chapter in Kathmandu. Astha writes broadly on subjects ranging from socioeconomics and power structures to art and literature.\r\n\r\nBirsana Shrestha is an early career researcher at Martin Chautari. She is also engaged as an educator for the first year undergraduate student at Thames International College. She has published a book review in Samaj Adhyayan Journal and a reflective article in The Commons. Her area of work is focused on social science.&amp;nbsp;\r\n&amp;nbsp;",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Mangalbaarey"
-      ],
-      "image": null,
-      "id": "e93fda8b62e734bade2bb101c8f3c25a425de822"
-    },
-    {
       "title": "As part of Digital November, discover",
       "start": "2026-12-01T16:00:00+05:45",
       "source_name": "Alliance Française de Katmandou",
@@ -586,6 +571,18 @@
       "categories": [],
       "image": null,
       "id": "be8798de2d2b958a7668460f61484e82a2459360"
+    },
+    {
+      "title": "WOW Nepal 2026: Women of the World Festival at Rastriya Sabha Griha",
+      "start": "2026-12-12T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/ki0UVFFxiuya7sKRh2gU",
+      "description": null,
+      "end": null,
+      "location": "Rastriya Sabha Griha (City Hall)",
+      "categories": [],
+      "image": null,
+      "id": "6c8d2c882981015324e559ebd34e4187fd7a0c8b"
     },
     {
       "title": "HunterHood",
