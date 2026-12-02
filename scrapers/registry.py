@@ -6,6 +6,7 @@ EventSourceAdapter, add it here, then enable it in sources.yaml.
 
 from .alliance_francaise import AllianceFrancaiseAdapter
 from .base import EventSourceAdapter
+from .gallery_mcube import GalleryMcubeAdapter
 from .kathmandu_institute import KathmanduInstituteAdapter
 from .katajaam import KataJaamAdapter
 from .mandala_theatre import MandalaTheatreAdapter
@@ -30,5 +31,6 @@ ADAPTERS: dict[str, type[EventSourceAdapter]] = {
     "sihp": SihpAdapter,
     "kathmandu_institute": KathmanduInstituteAdapter,
     "photo_circle": PhotoCircleAdapter,
+    "gallery_mcube": GalleryMcubeAdapter,
     "suggested_events": SuggestedEventsAdapter,
 }

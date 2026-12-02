@@ -44,5 +44,7 @@ sources:
     enabled: true
   - name: photo_circle
     enabled: true
+  - name: gallery_mcube
+    enabled: true
   - name: suggested_events
     enabled: true
