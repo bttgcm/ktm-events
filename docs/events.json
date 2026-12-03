@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:57:07.896272+00:00",
+  "generated_at": "2026-12-03T01:17:56.490570+00:00",
   "events": [
     {
       "title": "Bhag Bheda Bhag",
@@ -24,18 +24,6 @@
       "categories": [],
       "image": null,
       "id": "3ad75931f5d6828cc5315bf121a6e15b24d6b732"
-    },
-    {
-      "title": "AMPM Pub is hosting a free double header screening of the final episode of Bleach Thousand- Year Blood War (2022) and Akira (1988) by Katsuhiro Otomo on",
-      "start": "2026-11-02T17:15:00+05:45",
-      "source_name": "Nepali Cinematheque",
-      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#2",
-      "description": null,
-      "end": null,
-      "location": null,
-      "categories": [],
-      "image": null,
-      "id": "79a81ea67a1b9701e90ef2cf0095f1d460598a5d"
     },
     {
       "title": "what remains unseen",
@@ -510,6 +498,18 @@
       "id": "a75e99d17223a166755eeadac48290aecc2ac063"
     },
     {
+      "title": "Kirtipur Street Fest 2083 at Nagaun Dobato",
+      "start": "2026-12-04T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/TKjmZn6JFYpDBq5ebTN9",
+      "description": null,
+      "end": null,
+      "location": "Nagaun Dobato",
+      "categories": [],
+      "image": null,
+      "id": "90cc40821a7a5c9a505d4d0a16d6a122871d6b70"
+    },
+    {
       "title": "Gipsy Jazz Music",
       "start": "2026-12-04T18:30:00+05:45",
       "source_name": "Community Suggestions",
@@ -547,6 +547,35 @@
       ],
       "image": null,
       "id": "97245b8b9326d409a591dc724e30195af71742dc"
+    },
+    {
+      "title": "Real or Imagined: AI Data Centers and Nationalist Discourse in Nepal",
+      "start": "2026-12-08T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/real-or-imagined-ai-data-centers-and-nationalist-discourse-in-nepal",
+      "description": "8 December 2026/२२ मङ्सिर २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nTech and Society Discussion Series -5\r\nJointly Organized by Body &amp;amp; Data and Martin Chautari\r\nReal or Imagined: AI Data Centers and Nationalist Discourse in Nepal\r\nSarah Attyani, Digital Nationalism and Cultures Researcher, Body &amp;amp; Data and Alternatives Canada\r\n\r\nCommentator: Ajapa Sharma, Historian",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Mangalbaarey"
+      ],
+      "image": null,
+      "id": "96fc88764e6248fe64699614dee47178c8708ec2"
+    },
+    {
+      "title": "Wednesday Dec 9 | Crochet Circle",
+      "start": "2026-12-09T15:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/april-8-crochet-circle/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Recurring Events"
+      ],
+      "image": null,
+      "id": "72e2fe895d1c5c03bdaf34ecec3cad48fbdbb598"
     },
     {
       "title": "Naurangi Danphe",
@@ -601,7 +630,7 @@
       "start": "2026-12-13T15:00:00+05:45",
       "source_name": "Martin Chautari",
       "source_url": "https://martinchautari.org.np/events/indus-seals-as-proto-bills-of-lading-deciphering-personal-names-place-names-and-commodities-through-yajnadevam-s-script-in-the-context-of-bronze-age-trade-networks",
-      "description": "13 December 2026/२७ मङ्सिर २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nIndus Seals as Proto-Bills of Lading: Deciphering Personal Names, Place Names, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks\r\nRupa Bhaty, Assistant Professor, Institute of Advanced Sciences,&amp;nbsp;Massachusetts, USA\r\n\r\nAbstract\r\nThis study presents a contextual decipherment of Indus Valley Civilization seals and sealings by applying Yajnadevam’s phonetic reading of the Indus script. The resulting readings consistently yield personal names, place names, and commodity designations. These elements function together as a proto-bill of lading: a compact administrative record that identified the consignor or owner, the geographic origin or destination, and the nature of the goods being sealed for transport or storage.\r\n\r\nThe interpretation is strengthened by systematic comparison with more than sixty inventory lists and commercial documents preserved on Sumerian and Akkadian cuneiform tablets. Parallel formulae—naming parties, locations, and items—demonstrate that Indus seals operated within the same broader West-Asian administrative and mercantile culture of the third millennium BCE. Archaeological distribution of Indus seals at Mesopotamian sites, together with the well-attested presence of Indus goods in the Gulf and beyond, further supports this functional reading.\r\n\r\nPort cities of the Indus system emerge as classic entrepôts. They served as nodal points that collected commodities from the agricultural and craft-producing hinterland, consolidated them under sealed authority, and redistributed them along maritime and overland routes. By recovering both the linguistic content and the economic purpose of the seals, the present work clarifies the organizational sophistication of Indus trade networks and their integration into the wider Bronze-Age world system.",
+      "description": "13 December 2026/२७ मङ्सिर २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nIndus Seals as Proto-Bills of Lading: Deciphering Personal Names, Place Names, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks\r\nRupa Bhaty, Assistant Professor, Institute of Advanced Sciences,&amp;nbsp;Massachusetts, USA\r\n\r\nAbstract\r\nThis study presents a contextual decipherment of Indus Valley Civilization seals and sealings by applying Yajnadevam’s phonetic reading of the Indus script. The resulting readings consistently yield personal names, place names, and commodity designations. These elements function together as a proto-bill of lading: a compact administrative record that identified the consignor or owner, the geographic origin or destination, and the nature of the goods being sealed for transport or storage.\r\n\r\nThe interpretation is strengthened by systematic comparison with more than sixty inventory lists and commercial documents preserved on Sumerian and Akkadian cuneiform tablets. Parallel formulae—naming parties, locations, and items—demonstrate that Indus seals operated within the same broader West-Asian administrative and mercantile culture of the third millennium BCE. Archaeological distribution of Indus seals at Mesopotamian sites, together with the well-attested presence of Indus goods in the Gulf and beyond, further supports this functional reading.\r\n\r\nPort cities of the Indus system emerge as classic entrepôts. They served as nodal points that collected commodities from the agricultural and craft-producing hinterland, consolidated them under sealed authority, and redistributed them along maritime and overland routes. By recovering both the linguistic content and the economic purpose of the seals, the present work clarifies the organizational sophistication of Indus trade networks and their integration into the wider Bronze-Age world system.\r\n\r\nAbout the Speaker:\r\nRupa Bhaty is an independent researcher specializing in archaeoastronomy and the scientific interpretation of Indic scriptures. Her research explores the intersections of ancient texts, astronomy, archaeology, and other scientific disciplines. She is currently working on three scholarly books: Tale of Three Cities, The Agastya Code, and Archaeoastronomy in the Taittiriya Brahmana. Her 2026 publication, Indus Seals Deciphered: Following the Trails of a Bronze Age Civilization, advances a distinctive and testable interpretation of Indus seal inscriptions, proposing connections between Harappan names of places, people, commodities, and institutions and the trade networks and contact zones linking the Indus civilization with ancient Mesopotamian centres, particularly Sumerian and Akkadian societies. Her work contributes to ongoing interdisciplinary debates on the intellectual, cultural, and commercial connections of ancient civilizations.",
       "end": null,
       "location": null,
       "categories": [
@@ -610,6 +639,49 @@
       ],
       "image": null,
       "id": "be090be326ad789f7f4eeef23b7bbe216bfdcd5e"
+    },
+    {
+      "title": "Exploring Pathways to Community Participation in Biodiversity Conservation",
+      "start": "2026-12-17T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/exploring-pathways-to-community-participation-in-biodiversity-conservation",
+      "description": "17 December 2026/२ पुस २०८३ (बिहीबार, दिउँसो ३ बजे)\r\nAdditional Research Seminar Series\r\n(Jointly Organized by Association for Nepal and Himalayan Studies-Kathmandu Center (ANHS-KC) and Martin Chautari)\r\nExploring Pathways to Community Participation in Biodiversity Conservation\r\nTeri Allendorf, Executive Director, Community Conservation, Viroqua, USA\r\n\r\nAbstract:\r\nConservation works best when local communities lead, as in Nepal&#039;s community forests and Namibia&#039;s communal conservancies, where legal recognition of local authority helped restore forests and wildlife. But how do people come to participate in the first place? In this talk, I describe the origin stories of conservation projects and the pathways that bring people in using examples from around the world.\r\nI then use my &quot;theory of conservation,&quot; built on five categories of conservation activities, and show how it intersects with the theory of planned behavior and collective action to identify ways to maximize participation within a community. This is a work in progress, and the talk is designed as a brainstorm. I invite the audience to contribute their own examples of pathways into participation, including from other sectors, such as Nepal&#039;s Female Community Health Volunteers, so that together we can build on them to broaden and deepen people&#039;s involvement in conservation around the world.\r\n\r\nAbout the Speaker:\r\nDr Teri Allendorf is the Executive Director of Community Conservation in Viroqua, Wisconsin, and a fellow at UW-Madison’s Department of Forest and Wildlife Ecology. She is a conservation biologist who has worked on issues of local communities and conservation since 1994. She was a member of USAID’s Biodiversity Team, a Peace Corps Volunteer in Nepal, and has partnered with NGOs and communities on conservation issues in many countries, including Peru, Cameroon, Myanmar, Nepal, and Malaysia. She has published numerous peer-reviewed articles in journals and taught courses at the University of Minnesota, University of Wisconsin-Madison, and Future Generations University, as well as short courses in India and Namibia. She has also consulted on biodiversity and forestry projects for USAID in Tanzania, Mozambique, Uganda, Nepal, Indonesia, Bangladesh, Guatemala, and Guyana.\r\n&amp;nbsp;",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Additional Discussions"
+      ],
+      "image": null,
+      "id": "757a4b2e1f481b481702770e727a0fe51eb87ed1"
+    },
+    {
+      "title": "Writing Circle – A Space for Writing Enthusiasts to Find a Community",
+      "start": "2026-12-17T15:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/writing-circle-a-space-for-writing-enthusiasts-to-find-a-community-2/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Events"
+      ],
+      "image": null,
+      "id": "f3e99618cfab0854568a86d8728298642c66627e"
+    },
+    {
+      "title": "Shabdakiri Saajh #29",
+      "start": "2026-12-19T16:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/shabdakiri-saajh-29/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Events"
+      ],
+      "image": null,
+      "id": "299dfb8886094eb3fb71f1be068dde196bd30331"
     },
     {
       "title": "Mitho Lekhai: Writing Tips in The Age of AI",
@@ -625,6 +697,35 @@
       ],
       "image": null,
       "id": "0c3a8a77a2f4a75c90e096029f7edc2fdaa8b1c9"
+    },
+    {
+      "title": "Squirrels & Foxes V: Open Stage",
+      "start": "2026-12-26T15:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/squirrels-foxes-v-open-stage-2/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Events"
+      ],
+      "image": null,
+      "id": "c2b34a2c914fd5db5d61c73262fe67bbd2ef30e7"
+    },
+    {
+      "title": "Information Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhes Andolan",
+      "start": "2027-01-10T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/information-economies-and-peace-and-conflict-organizations-reporting-on-the-2015-16-madhes-andolan",
+      "description": "10 January 2027/२६ पुस २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nInformation Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhes Andolan&amp;nbsp;\r\nKristin Cain, Lecturer, the University of Amsterdam, Netherlands\r\n\r\nAbstract:\r\nParticularly in the years since the Comprehensive Peace Agreement, a plethora of organizations have produced reports that aim to inform policy and practice to constructively address conflict and promote peace in Nepal. These peace and conflict organizations, which are distinct from closely-related human rights organizations, focused on providing information and analysis about conflict and incidents of political violence. Yet this type of reporting is far from straightforward. Contexts of conflict and political violence function as political economies of information or ‘information economies’: ambiguities and unknowns surround incidents of violence and contention places information under pressure. In addition, organizational incentives mean that these organizations align their reporting with the needs of policy-makers who they aim to reach. This talk asks how the information economy in which these organizations reported, together with organizational incentives, shaped their reporting. It examines reporting on the 2015-16 Madhes Andolan, which peace and conflict organizations widely saw as one of the main ‘conflicts’ to arise in the aftermath of the Maoist insurgency. Uncertainties and ambiguities in information coming from the ground as well as organizational incentives to reach policy makers and navigate sensitivities shaped this reporting. Although both the peacebuilding era and this particular chapter of Madhesi contentious politics have largely closed, information economies and organizational incentives continue to shape reporting on events of violence, also outside of Nepal. The talk concludes with reflections on reporting that aims to constructively address conflict and promote peace.\r\n\r\nAbout the Speaker:\r\nDr&amp;nbsp;Kristin Cain is a Lecturer at the University of Amsterdam, The Netherlands. She holds a PhD in Political Science from the University of Amsterdam and a Masters in Conflict Studies and Human Rights from Utrecht University. Her research interests include understanding how conflict and political violence generate non-knowledge, NGO agency in responding to restrictions on civil society, and contentious politics in Nepal. From 2010 until 2017, she worked for human rights and peacebuilding organizations in Nepal.&amp;nbsp;",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Research Seminar Series"
+      ],
+      "image": null,
+      "id": "ad522fb2906bd9638993d67f768f6ea9190f86c9"
     }
   ]
 }
