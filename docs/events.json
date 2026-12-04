@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:17:56.490570+00:00",
+  "generated_at": "2026-12-04T03:43:39.542314+00:00",
   "events": [
     {
       "title": "Bhag Bheda Bhag",
@@ -12,32 +12,6 @@
       "categories": [],
       "image": "https://mandalatheatre.com/storage/shows/bhag-bheda-bhag-poster.jpg",
       "id": "10664bba7f7978cf1b8c60fd51c6dedb406d6251"
-    },
-    {
-      "title": "‘Palestine Cinema Days Around the World’ will take place",
-      "start": "2026-11-01T00:00:00+05:45",
-      "source_name": "Nepali Cinematheque",
-      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#1",
-      "description": "→ Please DM @aajacafe on Instagram to register for seats!",
-      "end": "2026-11-03T23:59:59+05:45",
-      "location": "Aaja Cafe, Chabahil",
-      "categories": [],
-      "image": null,
-      "id": "3ad75931f5d6828cc5315bf121a6e15b24d6b732"
-    },
-    {
-      "title": "what remains unseen",
-      "start": "2026-11-03T18:00:00+05:45",
-      "source_name": "Spotted by Sattya",
-      "source_url": "https://spottedbysattya.substack.com/p/october-30-november-5#2026-11-03-0",
-      "description": "a new exhibition presented by dot line space art foundation and gallery mcube, opening november 3 and on view until november 20.",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Exhibition"
-      ],
-      "image": null,
-      "id": "4858c3705a2f1bfba5889076f5b2b6f9377d252e"
     },
     {
       "title": "The European Union Film Festival is putting on a screening of student films at KCAL, Kupondole on",
@@ -510,6 +484,20 @@
       "id": "90cc40821a7a5c9a505d4d0a16d6a122871d6b70"
     },
     {
+      "title": "the second mini print art fair 2026",
+      "start": "2026-12-04T15:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-04-0",
+      "description": "discover printmaking works by emerging and established artists from across nepal, alongside the launch of a publication exploring the history and development of printmaking in nepali art.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Exhibition"
+      ],
+      "image": null,
+      "id": "711076865555a838dab01d6bb2ec35abeddac98b"
+    },
+    {
       "title": "Gipsy Jazz Music",
       "start": "2026-12-04T18:30:00+05:45",
       "source_name": "Community Suggestions",
@@ -520,6 +508,44 @@
       "categories": [],
       "image": null,
       "id": "d28d180b340465de246b4ec59296f257667032c7"
+    },
+    {
+      "title": "run for her",
+      "start": "2026-12-05T06:30:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-05-0",
+      "description": "join a 5k run or 3k walk to raise awareness and stand against violence toward women and girls. open to all ages and genders, with a t-shirt and finisher medal for registered participants.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Sport"
+      ],
+      "image": null,
+      "id": "4a091b5d7ffd8a26a40f663a0bbac038fdfda78a"
+    },
+    {
+      "title": "Heritage Walk: Exploring the Bahals of Patan with Hrishav Joshi",
+      "start": "2026-12-05T08:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/rxvD63aw6LWcReA6rUjB",
+      "description": null,
+      "end": null,
+      "location": "Patan Dhoka",
+      "categories": [],
+      "image": null,
+      "id": "1ec48311eb9650508883a37c8c333ed3937cd583"
+    },
+    {
+      "title": "Lubhu Heritage Walk by Red String",
+      "start": "2026-12-05T08:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/tt6Xb7KohmoDcBGxlavH",
+      "description": null,
+      "end": null,
+      "location": "Lubhu",
+      "categories": [],
+      "image": null,
+      "id": "66e4804e4c1455ab59d7ede0037a71a58a790715"
     },
     {
       "title": "EFiK & AFK’s Christmas Market 2026!",
@@ -549,6 +575,48 @@
       "id": "97245b8b9326d409a591dc724e30195af71742dc"
     },
     {
+      "title": "dhoka kholnus",
+      "start": "2026-12-06T18:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-06-0",
+      "description": "join an intimate evening of live music with suski, alongside a sharing session celebrating participants of the dhoka kholnus lyric writing workshop. presented as part of echoes in the valley.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Music"
+      ],
+      "image": null,
+      "id": "71755f1e81026f8aac6ff1c392969739ad8be2f2"
+    },
+    {
+      "title": "breaking barriers: film screening & dialogue on child marriage & gender equality",
+      "start": "2026-12-07T12:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-07-0",
+      "description": "join an afternoon of short films, poetry, personal stories, and conversations about child marriage and gender equality. part of the 16 days of activism against gender-based violence, the event explores how young people and communities can work toward meaningful change.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Talk"
+      ],
+      "image": null,
+      "id": "5666c94c466f905710f9d58a9531ef187871f660"
+    },
+    {
+      "title": "you don’t have to have your whole life figured out at 20",
+      "start": "2026-12-08T14:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-08-0",
+      "description": "feeling pressured to have everything figured out? join an open, non-judgmental conversation about the uncertainties of growing up, sharing experiences, and finding your own pace. part of manko chautari and the 16 days of activism.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Talk"
+      ],
+      "image": null,
+      "id": "4bef8911d4587f7e467f97e44f97d31708690891"
+    },
+    {
       "title": "Real or Imagined: AI Data Centers and Nationalist Discourse in Nepal",
       "start": "2026-12-08T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -562,6 +630,20 @@
       ],
       "image": null,
       "id": "96fc88764e6248fe64699614dee47178c8708ec2"
+    },
+    {
+      "title": "mantra: art for relief, hope & healing",
+      "start": "2026-12-09T11:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-09-0",
+      "description": "explore fine art prints by lok chitrakar, samundra man singh shrestha, and tenzing norbu at a fundraising exhibition bringing art and community together. the event also features a one-day paubha painting workshop with rabi shrestha, sujit maharjan, and narendra malla.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Exhibition"
+      ],
+      "image": null,
+      "id": "0b570a2725275eb36afbff98677bab96c882d652"
     },
     {
       "title": "Wednesday Dec 9 | Crochet Circle",
