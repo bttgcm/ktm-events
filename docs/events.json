@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-07T12:23:09.581416+00:00",
+  "generated_at": "2026-12-08T13:48:37.130812+00:00",
   "events": [
-    {
-      "title": "lalitpur metropolis-wide running competition",
-      "start": "2026-11-08T06:30:00+05:45",
-      "source_name": "Spotted by Sattya",
-      "source_url": "https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-08-0",
-      "description": "lace up and join runners from across lalitpur for a city-wide race, with a 10 km men’s run and 5 km women’s run. prizes, medals, and trophies await, with limited spots available.",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Sport"
-      ],
-      "image": null,
-      "id": "86174f7b9be02dbcc10c88e9ff4fa0d52aa57fe0"
-    },
     {
       "title": "AMPM Pub is hosting a free Princess Mononoke by Robert Eggers on",
       "start": "2026-11-09T17:15:00+05:45",
@@ -234,6 +220,18 @@
       "id": "b07b975351cda9637e94fdd535a95db18b802058"
     },
     {
+      "title": "Nilo Sindur",
+      "start": "2026-11-27T17:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/nilo-sindur",
+      "description": "Nilo Sindur is a powerful social drama portraying the devastating consequences of poverty, greed, social inequality, and moral decline on family relationsh...",
+      "end": "2026-12-13T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://mandalatheatre.com/storage/shows/nilo-sindur-poster.jpg",
+      "id": "9cb59bc8be074322dd641718ab55a4c4d1634ff4"
+    },
+    {
       "title": "book swap",
       "start": "2026-11-28T08:00:00+05:45",
       "source_name": "Spotted by Sattya",
@@ -434,6 +432,20 @@
       "id": "5666c94c466f905710f9d58a9531ef187871f660"
     },
     {
+      "title": "Jal, Jungle, Jameen – Common Futures Forum 2026",
+      "start": "2026-12-08T00:00:00+05:45",
+      "source_name": "photo.circle",
+      "source_url": "https://photocircle.com.np/presentations/jal-jungle-jameen-common-futures-forum-2026/",
+      "description": "Jal, Jungle, Jameen – Common Futures Forum 2026 December 17th – 20th, 2026Patan Multiple Campus | Yalamaya Kendra Patan Dhoka, Lalitpur  Concept Note From 17 to 20 December 2026, photo.circle, Indigenous Without Borders (IWB) and partners will host a four-day public forum anchored at Patan Multiple Campus. The forum will serve as a platform to",
+      "end": "2026-12-08T23:59:59+05:45",
+      "location": null,
+      "categories": [
+        "presentation"
+      ],
+      "image": null,
+      "id": "438f4f403e713d5d23b0752a10403d2cf8c14f1e"
+    },
+    {
       "title": "you don’t have to have your whole life figured out at 20",
       "start": "2026-12-08T14:00:00+05:45",
       "source_name": "Spotted by Sattya",
@@ -489,6 +501,18 @@
       ],
       "image": null,
       "id": "72e2fe895d1c5c03bdaf34ecec3cad48fbdbb598"
+    },
+    {
+      "title": "Naurangi Danphe",
+      "start": "2026-12-11T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/naurangi-danphe",
+      "description": null,
+      "end": "2026-12-13T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://mandalatheatre.com/storage/shows/naurangi-danphe-poster.jpg",
+      "id": "db720fb6277113696d17620cda033da3a3a34b5d"
     },
     {
       "title": "Dispatches from Asia Now Paris: In conversation with Priyanka Singh Maharjan and Shivangi Bansal.",
