@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:48:37.130812+00:00",
+  "generated_at": "2026-12-09T15:43:48.614785+00:00",
   "events": [
-    {
-      "title": "AMPM Pub is hosting a free Princess Mononoke by Robert Eggers on",
-      "start": "2026-11-09T17:15:00+05:45",
-      "source_name": "Nepali Cinematheque",
-      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#6",
-      "description": null,
-      "end": null,
-      "location": null,
-      "categories": [],
-      "image": null,
-      "id": "78192b2fb26e2e9df7f91cdde75dbd0eedd05f78"
-    },
     {
       "title": "13th maitidevi street festival",
       "start": "2026-11-10T15:00:00+05:45",
@@ -228,7 +216,7 @@
       "end": "2026-12-13T23:59:59+05:45",
       "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
       "categories": [],
-      "image": "https://mandalatheatre.com/storage/shows/nilo-sindur-poster.jpg",
+      "image": "https://www.mandalatheatre.com/storage/shows/nilo-sindur-poster.jpg",
       "id": "9cb59bc8be074322dd641718ab55a4c4d1634ff4"
     },
     {
@@ -436,7 +424,7 @@
       "start": "2026-12-08T00:00:00+05:45",
       "source_name": "photo.circle",
       "source_url": "https://photocircle.com.np/presentations/jal-jungle-jameen-common-futures-forum-2026/",
-      "description": "Jal, Jungle, Jameen – Common Futures Forum 2026 December 17th – 20th, 2026Patan Multiple Campus | Yalamaya Kendra Patan Dhoka, Lalitpur  Concept Note From 17 to 20 December 2026, photo.circle, Indigenous Without Borders (IWB) and partners will host a four-day public forum anchored at Patan Multiple Campus. The forum will serve as a platform to",
+      "description": "जल, जङ्गल, जमिन – साझा भविष्य फोरम २०८३ पुष २-५, २०८३पाटन बहुमुखी क्याम्पस, पाटन ढोका, ललितपुर पुष २ देखि ५ सम्म फोटो.सर्कल, इन्डिजिनस विदवाउट बोडर्स (आईडब्लुबी) र साझेदार संस्थाहरूले नेपालको ‘विकास’ र ‘समृद्धि’ सम्बन्धी अवधारणा पुनर्कल्पना गर्ने उद्देश्यका साथ चारदिने सार्वजनिक मञ्च आयोजना गर्दैछन्। पाटन बहुमुखी क्याम्पसमा आयोजना हुने यस मञ्चमा दृश्य कथाकथन र संवादलाई",
       "end": "2026-12-08T23:59:59+05:45",
       "location": null,
       "categories": [
@@ -458,21 +446,6 @@
       ],
       "image": null,
       "id": "4bef8911d4587f7e467f97e44f97d31708690891"
-    },
-    {
-      "title": "Real or Imagined: AI Data Centers and Nationalist Discourse in Nepal",
-      "start": "2026-12-08T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/real-or-imagined-ai-data-centers-and-nationalist-discourse-in-nepal",
-      "description": "8 December 2026/२२ मङ्सिर २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nTech and Society Discussion Series -5\r\nJointly Organized by Body &amp;amp; Data and Martin Chautari\r\nReal or Imagined: AI Data Centers and Nationalist Discourse in Nepal\r\nSarah Attyani, Digital Nationalism and Cultures Researcher, Body &amp;amp; Data and Alternatives Canada\r\n\r\nCommentator: Ajapa Sharma, Historian",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Mangalbaarey"
-      ],
-      "image": null,
-      "id": "96fc88764e6248fe64699614dee47178c8708ec2"
     },
     {
       "title": "mantra: art for relief, hope & healing",
@@ -511,7 +484,7 @@
       "end": "2026-12-13T23:59:59+05:45",
       "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
       "categories": [],
-      "image": "https://mandalatheatre.com/storage/shows/naurangi-danphe-poster.jpg",
+      "image": "https://www.mandalatheatre.com/storage/shows/naurangi-danphe-poster.jpg",
       "id": "db720fb6277113696d17620cda033da3a3a34b5d"
     },
     {
@@ -525,6 +498,54 @@
       "categories": [],
       "image": null,
       "id": "be8798de2d2b958a7668460f61484e82a2459360"
+    },
+    {
+      "title": "WalaWala is hosting a screening of ‘ Kabi Khusi Kabi Gam’",
+      "start": "2026-12-12T00:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#4",
+      "description": null,
+      "end": null,
+      "location": "Charlie’s Cafe Bar Restro, Durbarmarg",
+      "categories": [],
+      "image": null,
+      "id": "7e4319c780230897bdda8eedcc7990d1a0bacb4d"
+    },
+    {
+      "title": "SWARIT in collaboration with photo.circle is presenting ‘Frames of Palestine’, two days of film screenings that aims to raise proceeds that will go towards humanitarian aid for Palestine.",
+      "start": "2026-12-12T00:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#5",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "c49cf41295a52581bc0f35e9ab64e9f013c3bd83"
+    },
+    {
+      "title": "Yellow House Night Market",
+      "start": "2026-12-12T16:00:00+05:45",
+      "source_name": "Community Suggestions",
+      "source_url": "https://m.facebook.com/",
+      "description": null,
+      "end": null,
+      "location": "Yellow House",
+      "categories": [],
+      "image": null,
+      "id": "bfe4ff9931c16eccf024ba4b56836dbcf28af73a"
+    },
+    {
+      "title": "WOW – Women of the World Festival Nepal 2026",
+      "start": "2026-12-13T10:00:00+05:45",
+      "source_name": "Community Suggestions",
+      "source_url": "https://www.britishcouncil.org.np/wow-festival-nepal-2026",
+      "description": null,
+      "end": null,
+      "location": "Rastriya Sabha Griha (City Hall), Exhibition Road (Pradarshani Marg), Kathmandu",
+      "categories": [],
+      "image": null,
+      "id": "649ce8e365c864ca7942001c38e03f35819b3876"
     },
     {
       "title": "Indus Seals as Proto-Bills of Lading: Deciphering Personal Names, Place Names, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks",
@@ -586,6 +607,18 @@
       "id": "f3e99618cfab0854568a86d8728298642c66627e"
     },
     {
+      "title": "The Elements, ST MAN & Royals Nepal Live in Concert at Sallaghari!",
+      "start": "2026-12-19T13:26:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/koNtbO7gaBGi2CxkKkVV",
+      "description": null,
+      "end": null,
+      "location": "Sallaghari Ground",
+      "categories": [],
+      "image": null,
+      "id": "acb5f50148ca9ce157fbad5343b7e1ae4b479b2c"
+    },
+    {
       "title": "Shabdakiri Saajh #29",
       "start": "2026-12-19T16:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -598,6 +631,18 @@
       ],
       "image": null,
       "id": "299dfb8886094eb3fb71f1be068dde196bd30331"
+    },
+    {
+      "title": "AMPM Pub is hosting a free screening of ‘ Perfect Blue ’",
+      "start": "2026-12-20T00:00:00+05:45",
+      "source_name": "Nepali Cinematheque",
+      "source_url": "https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#0",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [],
+      "image": null,
+      "id": "eee308fb84dd81d5a0b64e7cb5fa0f083a8f9832"
     },
     {
       "title": "Mitho Lekhai: Writing Tips in The Age of AI",
