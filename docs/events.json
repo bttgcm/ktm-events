@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:43:48.614785+00:00",
+  "generated_at": "2026-12-10T17:28:33.811103+00:00",
   "events": [
-    {
-      "title": "13th maitidevi street festival",
-      "start": "2026-11-10T15:00:00+05:45",
-      "source_name": "Spotted by Sattya",
-      "source_url": "https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-10-0",
-      "description": "enjoy an afternoon of live rock music, traditional dance, and cultural performances, with cobweb and shree 3 band taking the stage for a lively neighborhood celebration.",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Festival"
-      ],
-      "image": null,
-      "id": "58b3677e0d277c2982b245207b8eec4d14765793"
-    },
     {
       "title": "conversation with srijan thapa and prawin adhikari",
       "start": "2026-11-13T17:00:00+05:45",
@@ -424,7 +410,7 @@
       "start": "2026-12-08T00:00:00+05:45",
       "source_name": "photo.circle",
       "source_url": "https://photocircle.com.np/presentations/jal-jungle-jameen-common-futures-forum-2026/",
-      "description": "जल, जङ्गल, जमिन – साझा भविष्य फोरम २०८३ पुष २-५, २०८३पाटन बहुमुखी क्याम्पस, पाटन ढोका, ललितपुर पुष २ देखि ५ सम्म फोटो.सर्कल, इन्डिजिनस विदवाउट बोडर्स (आईडब्लुबी) र साझेदार संस्थाहरूले नेपालको ‘विकास’ र ‘समृद्धि’ सम्बन्धी अवधारणा पुनर्कल्पना गर्ने उद्देश्यका साथ चारदिने सार्वजनिक मञ्च आयोजना गर्दैछन्। पाटन बहुमुखी क्याम्पसमा आयोजना हुने यस मञ्चमा दृश्य कथाकथन र संवादलाई",
+      "description": "जल, जङ्गल, जमिन – साझा भविष्य फोरम २०८३ पुष २-५, २०८३पाटन संयुक्त क्याम्पस, पाटन ढोका, ललितपुर पुष २ देखि ५ सम्म फोटो.सर्कल, इन्डिजिनस विदवाउट बोडर्स (आईडब्लुबी) र साझेदार संस्थाहरूले नेपालको ‘विकास’ र ‘समृद्धि’ सम्बन्धी अवधारणा पुनर्कल्पना गर्ने उद्देश्यका साथ चारदिने सार्वजनिक फोरम आयोजना गर्दैछन्। पाटन बहुमुखी क्याम्पसमा आयोजना हुने यस फोरममा दृश्य कथाकथन र संवादलाई",
       "end": "2026-12-08T23:59:59+05:45",
       "location": null,
       "categories": [
@@ -488,6 +474,20 @@
       "id": "db720fb6277113696d17620cda033da3a3a34b5d"
     },
     {
+      "title": "game night",
+      "start": "2026-12-11T16:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-11-0",
+      "description": "team up for drawing games, music challenges, a locked-box mystery, and makerspace feud rounds. limited to 30 participants.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Social"
+      ],
+      "image": null,
+      "id": "b92465f1ee8a565a1d72ce7acf03e97b6822e9f1"
+    },
+    {
       "title": "Dispatches from Asia Now Paris: In conversation with Priyanka Singh Maharjan and Shivangi Bansal.",
       "start": "2026-12-11T17:00:00+05:45",
       "source_name": "Alliance Française de Katmandou",
@@ -524,6 +524,20 @@
       "id": "c49cf41295a52581bc0f35e9ab64e9f013c3bd83"
     },
     {
+      "title": "run for a cause",
+      "start": "2026-12-12T06:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-12-0",
+      "description": "start your morning with a community run bringing people together for a shared cause. organized by architecture students at pulchowk campus as part of the 18th national asa exhibition.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Sport"
+      ],
+      "image": null,
+      "id": "5a9e311181d71bd5aa61aa0d3a1c1101a683d202"
+    },
+    {
       "title": "Yellow House Night Market",
       "start": "2026-12-12T16:00:00+05:45",
       "source_name": "Community Suggestions",
@@ -534,6 +548,20 @@
       "categories": [],
       "image": null,
       "id": "bfe4ff9931c16eccf024ba4b56836dbcf28af73a"
+    },
+    {
+      "title": "a swaa psych hike",
+      "start": "2026-12-13T07:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-13-0",
+      "description": "take a mindful hike to nagi gumba, with time to connect with nature, share meaningful conversations, and make art together. no hiking or artistic experience needed. bring your own lunch, water, and comfortable hiking shoes.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Wellness"
+      ],
+      "image": null,
+      "id": "3e3e10d5041e4b1c806413aea93838043ecf5091"
     },
     {
       "title": "WOW – Women of the World Festival Nepal 2026",
@@ -578,6 +606,34 @@
       "id": "da5af4b98168c4d8293369e8e4e223f691f59a64"
     },
     {
+      "title": "book launch: sculptures by thakur prasad mainali",
+      "start": "2026-12-15T16:30:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-15-0",
+      "description": "explore the sculptural works of thakur prasad mainali and his contribution to modern nepali art through the launch of a book dedicated to his practice. the afternoon features a conversation with madan chitrakar, dr. yam prasad sharma, and agam shrestha, moderated by sangeeta thapa.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Literature"
+      ],
+      "image": null,
+      "id": "16e846a90574c43d1b6547c3e62741c6b319db07"
+    },
+    {
+      "title": "new foundations for economics in the 21st ce",
+      "start": "2026-12-16T13:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-16-0",
+      "description": "what might an economy built around people, communities, and the planet look like? join a reading circle exploring ecological balance, community resilience, and the role of crafts in shaping more sustainable futures. part of the jal, jungle, jameen common futures forum 2026, with only 20 spots available.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Literature"
+      ],
+      "image": null,
+      "id": "c4147dc7a59ec1b659a09a2283583ccb5f837fd3"
+    },
+    {
       "title": "Exploring Pathways to Community Participation in Biodiversity Conservation",
       "start": "2026-12-17T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -605,6 +661,20 @@
       ],
       "image": null,
       "id": "f3e99618cfab0854568a86d8728298642c66627e"
+    },
+    {
+      "title": "writing circle",
+      "start": "2026-12-17T15:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-17-0",
+      "description": "make time for your words in a relaxed gathering with fellow writing enthusiasts. bring your ideas, spend some time writing, and connect with others who enjoy putting thoughts onto paper.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Literature"
+      ],
+      "image": null,
+      "id": "f2329050e10a1da0437b89ca002b1d14cbc89637"
     },
     {
       "title": "The Elements, ST MAN & Royals Nepal Live in Concert at Sallaghari!",
