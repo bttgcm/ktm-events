@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:53:24.005659+00:00",
+  "generated_at": "2026-12-12T17:31:14.119555+00:00",
   "events": [
     {
       "title": "conversation with srijan thapa and prawin adhikari",
@@ -192,6 +192,18 @@
       ],
       "image": null,
       "id": "b07b975351cda9637e94fdd535a95db18b802058"
+    },
+    {
+      "title": "Nilo Sindur",
+      "start": "2026-11-27T17:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/nilo-sindur",
+      "description": "Nilo Sindur is a powerful social drama portraying the devastating consequences of poverty, greed, social inequality, and moral decline on family relationsh...",
+      "end": "2026-12-13T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/nilo-sindur-poster.jpg",
+      "id": "9cb59bc8be074322dd641718ab55a4c4d1634ff4"
     },
     {
       "title": "book swap",
@@ -436,28 +448,16 @@
       "id": "72e2fe895d1c5c03bdaf34ecec3cad48fbdbb598"
     },
     {
-      "title": "WOW Nepal 2026: Women of the World Festival at Rastriya Sabha Griha",
-      "start": "2026-12-11T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/ki0UVFFxiuya7sKRh2gU",
+      "title": "Naurangi Danphe",
+      "start": "2026-12-11T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/naurangi-danphe",
       "description": null,
-      "end": null,
-      "location": "Rastriya Sabha Griha (City Hall)",
+      "end": "2026-12-13T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
       "categories": [],
-      "image": null,
-      "id": "6c8d2c882981015324e559ebd34e4187fd7a0c8b"
-    },
-    {
-      "title": "HunterHood",
-      "start": "2026-12-11T14:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/khalti_ET26FYHVHNBK",
-      "description": null,
-      "end": null,
-      "location": "Bhrikuti Mandap",
-      "categories": [],
-      "image": null,
-      "id": "cea627510f4cc114e4d3ae8e6024020be2ceb5ff"
+      "image": "https://www.mandalatheatre.com/storage/shows/naurangi-danphe-poster.jpg",
+      "id": "db720fb6277113696d17620cda033da3a3a34b5d"
     },
     {
       "title": "game night",
@@ -484,6 +484,18 @@
       "categories": [],
       "image": null,
       "id": "be8798de2d2b958a7668460f61484e82a2459360"
+    },
+    {
+      "title": "WOW Nepal 2026: Women of the World Festival at Rastriya Sabha Griha",
+      "start": "2026-12-12T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/ki0UVFFxiuya7sKRh2gU",
+      "description": null,
+      "end": null,
+      "location": "Rastriya Sabha Griha (City Hall)",
+      "categories": [],
+      "image": null,
+      "id": "6c8d2c882981015324e559ebd34e4187fd7a0c8b"
     },
     {
       "title": "WalaWala is hosting a screening of ‘ Kabi Khusi Kabi Gam’",
@@ -522,6 +534,18 @@
       ],
       "image": null,
       "id": "5a9e311181d71bd5aa61aa0d3a1c1101a683d202"
+    },
+    {
+      "title": "HunterHood",
+      "start": "2026-12-12T14:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/khalti_ET26FYHVHNBK",
+      "description": null,
+      "end": null,
+      "location": "Bhrikuti Mandap",
+      "categories": [],
+      "image": null,
+      "id": "cea627510f4cc114e4d3ae8e6024020be2ceb5ff"
     },
     {
       "title": "Yellow House Night Market",
