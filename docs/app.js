@@ -100,9 +100,15 @@
     return new Intl.DateTimeFormat(undefined, { month: "long", year: "numeric" }).format(d);
   }
 
+  // An event stays "upcoming" for the whole day it happens on: it only
+  // moves to Past once the local calendar day of its end (or start, when
+  // no end is known) is over - i.e. that day is strictly before today.
   function isPast(event) {
     var end = new Date(event.end || event.start);
-    return end.getTime() < Date.now();
+    var eventDay = new Date(end.getFullYear(), end.getMonth(), end.getDate());
+    var today = new Date();
+    var todayDay = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    return eventDay.getTime() < todayDay.getTime();
   }
 
   function formatDateRange(event) {

@@ -4,7 +4,7 @@
    - Data (events.json / weather.json): network-first so visitors get
      fresh events whenever online, falling back to the last cached copy
      when offline. */
-var CACHE_NAME = "ktm-events-v1";
+var CACHE_NAME = "ktm-events-v2";
 
 var APP_SHELL = [
   "./",
