@@ -4,136 +4,8 @@ PRODID:-//Kathmandu Cultural Events//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Kathmandu Cultural Events
 BEGIN:VEVENT
-UID:10664bba7f7978cf1b8c60fd51c6dedb406d6251@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261028T113000Z
-DTEND:20261107T181459Z
-SUMMARY:Bhag Bheda Bhag
-DESCRIPTION:https://www.mandalatheatre.com/shows/bhag-bheda-bhag
-URL:https://www.mandalatheatre.com/shows/bhag-bheda-bhag
-LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
-END:VEVENT
-BEGIN:VEVENT
-UID:3ad75931f5d6828cc5315bf121a6e15b24d6b732@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261031T181500Z
-DTEND:20261103T181459Z
-SUMMARY:‘Palestine Cinema Days Around the World’ will take place
-DESCRIPTION:→ Please DM @aajacafe on Instagram to register for seats!\nhttps://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#1
-URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#1
-LOCATION:Aaja Cafe\, Chabahil
-END:VEVENT
-BEGIN:VEVENT
-UID:79a81ea67a1b9701e90ef2cf0095f1d460598a5d@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261102T113000Z
-DTEND:20261102T123000Z
-SUMMARY:AMPM Pub is hosting a free double header screening of the final episode of Bleach Thousand- Year Blood War (2022) and Akira (1988) by Katsuhiro Otomo on
-DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#2
-URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#2
-END:VEVENT
-BEGIN:VEVENT
-UID:4858c3705a2f1bfba5889076f5b2b6f9377d252e@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261103T121500Z
-DTEND:20261103T131500Z
-SUMMARY:what remains unseen
-DESCRIPTION:a new exhibition presented by dot line space art foundation and gallery mcube\, opening november 3 and on view until november 20.\nhttps://spottedbysattya.substack.com/p/october-30-november-5#2026-11-03-0
-URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-11-03-0
-END:VEVENT
-BEGIN:VEVENT
-UID:148e81aafd55d831f8fc79fbf802b76c4eab958b@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261104T101500Z
-DTEND:20261104T111500Z
-SUMMARY:The European Union Film Festival is putting on a screening of student films at KCAL\, Kupondole on
-DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#3
-URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#3
-END:VEVENT
-BEGIN:VEVENT
-UID:b8ffe1a2a8ee493c3a8ee87815d2e9aec7d4876f@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261104T134500Z
-DTEND:20261104T144500Z
-SUMMARY:Solar Cyborg by Amble Skuse\, in conversation with Nirvik Maskey
-DESCRIPTION:https://taragaonnext.com/events/solar-cyborg-by-amble-skuse-in-conversation-with-nirvik-maskey/
-URL:https://taragaonnext.com/events/solar-cyborg-by-amble-skuse-in-conversation-with-nirvik-maskey/
-END:VEVENT
-BEGIN:VEVENT
-UID:285040114970695d5f77042265dcc83969d3f610@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261104T134500Z
-DTEND:20261104T144500Z
-SUMMARY:solar cyborg: amble skuse in conversation with nirvik maskey
-DESCRIPTION:explore an experimental art project featuring a cyborg with solar-powered wings and a mirrored helmet equipped with cameras and microphones.\nhttps://spottedbysattya.substack.com/p/october-30-november-5#2026-11-04-0
-URL:https://spottedbysattya.substack.com/p/october-30-november-5#2026-11-04-0
-END:VEVENT
-BEGIN:VEVENT
-UID:74d06dc28cb5b2b3b2bb99f1f24b20a523da54ed@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261106T051500Z
-DTEND:20261106T061500Z
-SUMMARY:tihar mela
-DESCRIPTION:browse food\, crafts\, and local products at a two-day festive market celebrating tihar. runs november 6–7.\nhttps://spottedbysattya.substack.com/p/november-6-november-12#2026-11-06-0
-URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-06-0
-END:VEVENT
-BEGIN:VEVENT
-UID:3bd7530f3c0ac49c4f441f8afcf773cfb7920e40@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261106T101500Z
-DTEND:20261106T111500Z
-SUMMARY:Deusi Bhailo Fundraiser by Maitrī Music Therapy Nepal
-DESCRIPTION:https://taragaonnext.com/events/deusi-bhailo-fundraiser-by-maitri-music-therapy-nepal/
-URL:https://taragaonnext.com/events/deusi-bhailo-fundraiser-by-maitri-music-therapy-nepal/
-END:VEVENT
-BEGIN:VEVENT
-UID:8620e992fbf0118ae3f15e9ce1bc4a6e4f6073db@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261106T111500Z
-DTEND:20261106T121500Z
-SUMMARY:AMPM Pub is hosting a free Nosfertatu (2024) by Robert Eggers on
-DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#7
-URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#7
-END:VEVENT
-BEGIN:VEVENT
-UID:9d24154538cb213e8818b83fd21b382d002402a7@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261107T003000Z
-DTEND:20261107T013000Z
-SUMMARY:पही run
-DESCRIPTION:ditch your usual running gear and join a playful 5 km community run where anything goes\, except running clothes! show up in something unexpected and enjoy a fun morning on the move.\nhttps://spottedbysattya.substack.com/p/november-6-november-12#2026-11-07-0
-URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-07-0
-END:VEVENT
-BEGIN:VEVENT
-UID:86174f7b9be02dbcc10c88e9ff4fa0d52aa57fe0@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261108T004500Z
-DTEND:20261108T014500Z
-SUMMARY:lalitpur metropolis-wide running competition
-DESCRIPTION:lace up and join runners from across lalitpur for a city-wide race\, with a 10 km men’s run and 5 km women’s run. prizes\, medals\, and trophies await\, with limited spots available.\nhttps://spottedbysattya.substack.com/p/november-6-november-12#2026-11-08-0
-URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-08-0
-END:VEVENT
-BEGIN:VEVENT
-UID:78192b2fb26e2e9df7f91cdde75dbd0eedd05f78@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261109T113000Z
-DTEND:20261109T123000Z
-SUMMARY:AMPM Pub is hosting a free Princess Mononoke by Robert Eggers on
-DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#6
-URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#6
-END:VEVENT
-BEGIN:VEVENT
-UID:58b3677e0d277c2982b245207b8eec4d14765793@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261110T091500Z
-DTEND:20261110T101500Z
-SUMMARY:13th maitidevi street festival
-DESCRIPTION:enjoy an afternoon of live rock music\, traditional dance\, and cultural performances\, with cobweb and shree 3 band taking the stage for a lively neighborhood celebration.\nhttps://spottedbysattya.substack.com/p/november-6-november-12#2026-11-10-0
-URL:https://spottedbysattya.substack.com/p/november-6-november-12#2026-11-10-0
-END:VEVENT
-BEGIN:VEVENT
 UID:f3059d0ad49966fbebce69e21338724cd2ff8337@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261113T111500Z
 DTEND:20261113T121500Z
 SUMMARY:conversation with srijan thapa and prawin adhikari
@@ -142,7 +14,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-13-0
 END:VEVENT
 BEGIN:VEVENT
 UID:87bc9b04dc86f7e6d64f05811386e2812cc85c87@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261114T014500Z
 DTEND:20261114T024500Z
 SUMMARY:astra temple quest 2083
@@ -151,7 +23,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-14-0
 END:VEVENT
 BEGIN:VEVENT
 UID:d73c4527033c720d98bcd26e4fec5337d01ee786@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261115T041500Z
 DTEND:20261115T051500Z
 SUMMARY:abhyāsa: tradition in the making
@@ -160,7 +32,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-15-0
 END:VEVENT
 BEGIN:VEVENT
 UID:c16e50b01e40251aaaa122afbd3faceb0ca0fca6@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261118T071500Z
 DTEND:20261118T081500Z
 SUMMARY:astitwa
@@ -169,7 +41,7 @@ URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-18-0
 END:VEVENT
 BEGIN:VEVENT
 UID:bd9502238e647ba9b38676e643f7ad0437b0a723@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261119T091500Z
 DTEND:20261119T101500Z
 SUMMARY:Writing Circle – A Space for Writing Enthusiasts to Find a Community
@@ -178,7 +50,7 @@ URL:https://taragaonnext.com/events/5471/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff8e783b0cd78014052db228b220d98993d2d035@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261119T091500Z
 DTEND:20261119T101500Z
 SUMMARY:writing circle at taragaon next
@@ -186,8 +58,17 @@ DESCRIPTION:bring your ideas and spend an afternoon writing alongside others\, s
 URL:https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-19-0
 END:VEVENT
 BEGIN:VEVENT
+UID:384c7ef883afdebb34a2f244c84c2f15cff4cca0@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261119T181500Z
+DTEND:20261119T191500Z
+SUMMARY:Call for Submissions by WOW Festival : Open for films under 5 mins exploring the intersection of climate change and gender. Selected works will be screened during this year's Women of the World (WOW) Festival Nepal by the British Council in December
+DESCRIPTION:→ 📅 Submission Deadline -  20 November 2026 →Link to form: https://forms.gle/xahTSAvA9SVEEdvV9\nhttps://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#8
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#8
+END:VEVENT
+BEGIN:VEVENT
 UID:10093adc6be1dad54a50a2bc4294d6a747604bc5@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261120T051500Z
 DTEND:20261120T061500Z
 SUMMARY:the confluence
@@ -196,7 +77,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-20-0
 END:VEVENT
 BEGIN:VEVENT
 UID:d433aa7f42f7b737ca38eae6ad0219774c8204fe@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261120T181500Z
 DTEND:20261122T181459Z
 SUMMARY:The European Union Film Festival -Kathmandu will take place
@@ -206,7 +87,7 @@ LOCATION:QFX Chhaya Center\, Thamel
 END:VEVENT
 BEGIN:VEVENT
 UID:fa65fdf025c786b77fe8435577216cd14b64153b@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261121T001500Z
 DTEND:20261121T011500Z
 SUMMARY:baddies run 2026
@@ -215,7 +96,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-21-0
 END:VEVENT
 BEGIN:VEVENT
 UID:7d140e253f625601f3e0af2a39ecf1489f45cda8@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261121T234500Z
 DTEND:20261122T004500Z
 SUMMARY:pacelab volume 01.12
@@ -224,7 +105,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-22-0
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261123T101500Z
 DTEND:20261123T111500Z
 SUMMARY:a measure of civilisation: the making of Newar Architecture History
@@ -234,7 +115,7 @@ LOCATION:YalaMal\, Patan Dhoka\, Kathmandu
 END:VEVENT
 BEGIN:VEVENT
 UID:bf2a16706a35eaae7b5c421ad189a61850da8e28@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261124T051500Z
 DTEND:20261124T061500Z
 SUMMARY:kangchenjunga through the lens
@@ -243,7 +124,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-24-0
 END:VEVENT
 BEGIN:VEVENT
 UID:6b5bb79a9aecd18fde7f7a3cc4820367f6e5fd31@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261125T081500Z
 DTEND:20261125T091500Z
 SUMMARY:tintin in nepal
@@ -252,7 +133,7 @@ URL:https://spottedbysattya.substack.com/p/november-20-november-26#2026-11-25-0
 END:VEVENT
 BEGIN:VEVENT
 UID:b07b975351cda9637e94fdd535a95db18b802058@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261127T111500Z
 DTEND:20261127T121500Z
 SUMMARY:Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers
@@ -261,7 +142,7 @@ URL:https://taragaonnext.com/events/free-film-screening-himalayan-dreams-tales-o
 END:VEVENT
 BEGIN:VEVENT
 UID:9cb59bc8be074322dd641718ab55a4c4d1634ff4@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261127T111500Z
 DTEND:20261213T181459Z
 SUMMARY:Nilo Sindur
@@ -271,7 +152,7 @@ LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
 END:VEVENT
 BEGIN:VEVENT
 UID:932cee60cdb7a51447f1a6e669deafb95455a339@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261128T021500Z
 DTEND:20261128T031500Z
 SUMMARY:book swap
@@ -280,7 +161,7 @@ URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-11-28-0
 END:VEVENT
 BEGIN:VEVENT
 UID:3c789b22af893d15028d8e0e696660a219851115@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261129T041500Z
 DTEND:20261129T051500Z
 SUMMARY:Doodling at Taragaon
@@ -289,7 +170,7 @@ URL:https://taragaonnext.com/events/doodling-at-taragaon-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d5326c52567523e7d7c8a9166ddef90432fbf38@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261129T091500Z
 DTEND:20261129T101500Z
 SUMMARY:galli run 2026
@@ -298,7 +179,7 @@ URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-11-29-0
 END:VEVENT
 BEGIN:VEVENT
 UID:e2fad9549fdcf5147945cfafc9b66352c3de75a0@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261201T041500Z
 DTEND:20261201T051500Z
 SUMMARY:black & white 1.0
@@ -307,7 +188,7 @@ URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:0b25bc15d6575dcf2081a00d960ad7b486d82d06@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261201T101500Z
 DTEND:20261201T111500Z
 SUMMARY:As part of Digital November\, discover
@@ -317,7 +198,7 @@ LOCATION:Alliance Française Kathmandu
 END:VEVENT
 BEGIN:VEVENT
 UID:c8a5edc106ced7dcfe5dd5ef9f84dcfc918f42fe@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261202T071500Z
 DTEND:20261202T081500Z
 SUMMARY:dhoka kholnus
@@ -326,7 +207,7 @@ URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-02-0
 END:VEVENT
 BEGIN:VEVENT
 UID:0cd527a9c530c9d2b55db986c486eeb1435f78b3@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261202T121500Z
 DTEND:20261202T131500Z
 SUMMARY:In collaboration with Kathmandu Metropolitan City and the French Embassy in Nepal\, and as part of…
@@ -336,7 +217,7 @@ LOCATION:Gaddi Baithak\, Kathmandu Durbar Square
 END:VEVENT
 BEGIN:VEVENT
 UID:2b91764f96256a5397f1c2042719fbcbce4b2d8e@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261203T071500Z
 DTEND:20261203T081500Z
 SUMMARY:dhoka kholnus
@@ -345,7 +226,7 @@ URL:https://spottedbysattya.substack.com/p/november-27-december-3#2026-12-03-0
 END:VEVENT
 BEGIN:VEVENT
 UID:a75e99d17223a166755eeadac48290aecc2ac063@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261203T111500Z
 DTEND:20261203T121500Z
 SUMMARY:Discover the tempera painting art 🎨
@@ -354,8 +235,17 @@ URL:https://edzdh.r.a.d.sendibm1.com/mk/mr/sh/SMJz09SDriOHTBr4znYRZktEKnCi/emgUT
 LOCATION:Alliance Française's Auditorium
 END:VEVENT
 BEGIN:VEVENT
+UID:711076865555a838dab01d6bb2ec35abeddac98b@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261204T091500Z
+DTEND:20261204T101500Z
+SUMMARY:the second mini print art fair 2026
+DESCRIPTION:discover printmaking works by emerging and established artists from across nepal\, alongside the launch of a publication exploring the history and development of printmaking in nepali art.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-04-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-04-0
+END:VEVENT
+BEGIN:VEVENT
 UID:d28d180b340465de246b4ec59296f257667032c7@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261204T124500Z
 DTEND:20261204T134500Z
 SUMMARY:Gipsy Jazz Music
@@ -364,8 +254,17 @@ URL:https://maps.app.goo.gl/hqnP5vbRruUNPVDT9
 LOCATION:Yalamul Garden\, Patan
 END:VEVENT
 BEGIN:VEVENT
+UID:4a091b5d7ffd8a26a40f663a0bbac038fdfda78a@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261205T004500Z
+DTEND:20261205T014500Z
+SUMMARY:run for her
+DESCRIPTION:join a 5k run or 3k walk to raise awareness and stand against violence toward women and girls. open to all ages and genders\, with a t-shirt and finisher medal for registered participants.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-05-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-05-0
+END:VEVENT
+BEGIN:VEVENT
 UID:36e9531555e680209a2bcbadd2dd6e5e51e4a3d1@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261205T041500Z
 DTEND:20261205T101500Z
 SUMMARY:EFiK & AFK’s Christmas Market 2026!
@@ -374,17 +273,80 @@ URL:https://edzdh.r.a.d.sendibm1.com/mk/mr/sh/SMJz09SDriOHTBr4znYRZktEKnCi/emgUT
 LOCATION:EFIK International School
 END:VEVENT
 BEGIN:VEVENT
-UID:97245b8b9326d409a591dc724e30195af71742dc@ktm-events
-DTSTAMP:20261202T005707Z
-DTSTART:20261206T091500Z
-DTEND:20261206T101500Z
-SUMMARY:ग्रामीण अस्पताल सेवाको गुणस्तरमा अस्पतालको अभिशासन र व्यवस्थापनका ढाँचाको प्रभाव: नेपालभित्रको एक तुलनात्मक अध्ययन
-DESCRIPTION:6 December 2026/२० मङ्सिर २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nग्रामीण अस्पताल सेवाको गुणस्तरमा अस्पतालको अभिशासन र व्यवस्थापनका ढाँचाको प्रभाव: नेपालभित्रको एक तुलनात्मक अध्ययन\nडा अनूप सुवेदी\, सिनियर कन्सल्ट्यान्ट\, कीर्तिपुर अस्पताल र मेधर्म क्लिनिक\n\n\n\nसारांश\nस्रोतहरू सीमित रहेका नेपालका जस्ता परिवेशहरूमा ग्रामीण अस्पताल सेवाको गुणस्तर सुधार गर्नका निम्ति अस्पतालको व्यवस्थापन र अभिशासन (गभर्नेन्स) संरचनाहरू र अस्पालभित्रका कामकारवाहीका प्रक्रिया र सेवा वितरणका नतीजाहरूका बिचको सम्बन्ध बुझ्नु महत्त्वपूर्ण छ। यस अध्ययनमा एउटै भौगोलिक क्षेत्र र समान सामाजिक-सांस्कृतिक परिवेशमा अवस्थित तर फरक अभिशासन र व्यवस्थापनका ढाँचा भएका दुई दुईवटा अस्पतालका दुईवटा जोडीहरूभित्र तुलनात्मक मूल्याङ्कन गरिएको थियो। प्रत्येक जोडीमा सरकारी स्वामित्व र सञ्चालन भएका अस्पताल र गैर-सरकारी संस्थाको स्वामित्व र सञ्चालन भएका अस्पताल समावेश थिए। यो मिश्रित-विधि (मिक्स्ड-मेथड्स) अध्ययनमा बिरामीका सर्वेक्षणहरू\, प्रत्येक अस्पतालको संरचना\, प्रक्रियाहरू र परिणामहरूको मूल्याङ्कन गर्ने मानकीकृत प्रश्नावलीहरू\, अस्पतालका संरचना र सञ्चालनलाई निर्देशित गर्ने कानुनी कागजातहरू\, अस्पतालका लेखा परीक्षण प्रतिवेदनहरू र विशेष जानकार व्यक्तिसँगका अन्तरवार्ताहरुको प्रयोग गरेर साङ्ख्यिक र गुणात्मक आँकडा र सूचना सङ्कलन गरिएको थियो।\n\nतुलनात्मक अध्ययनमा गैरसरकारी संस्थाका अस्पतालहरूले सरकारी अस्पतालले भन्दा धेरै बढी संख्यामा ग्राहकहरूलाई सेवा प्रदान गर्ने\, र सरकारी अस्पतालको तुलनामा धेरै उच्च वित्तीय दक्षताका साथ बढी विविधतापूर्ण र विशेषज्ञतापूर्ण आपतकालीन र गैर-आपतकालीन सेवाहरू प्रदान गरेको देखियो। दुई थरी अस्पतालका अभिशासन र व्यवस्थापन संरचनाहरूमा भिन्नता र अस्पताल सेवाका नतीजाहरूमा देखिएका भिन्नताहरू बिच अन्योन्याश्रयी सम्बन्ध (कोरिलेशन) हुन सक्ने देखियो। ग्रामीण अस्पतालहरूका सेवा प्रवाहका परिणामहरुको ती अस्पतालका प्रशासन र व्यवस्थापनका संरचनाहरू र प्रक्रियाहरूसँग गहिरो सम्बन्ध हुन सक्छ। त्यस्ता अस्पतालका अभिशासनका ढाँचाले तिनीहरूका सेवाप्रवाहका परिणामहरूलाई कसरी प्रभावित गरेका छन्\, र अभिशासन र व्यवस्थापनको ढाँचामा कस्तो पुनर्गठन गर्दा अस्पतालसेवालाई बढी गुणस्तरीय बनाउन सकिन्छ भनेर राम्रोसँग स्पष्ट पार्न थप अध्ययनहरू आवश्यक छन्।\n&amp\;nbsp\;\n\n\nवक्ता परिचय\nडा अनूप सुवेदीले संयुक्त राज्य अमेरिकामा रेडिङ अस्पतालको रेजिडेन्सी कार्यक्रमबाट इन्टर्नल मेडिसिनमा रेजिडेन्सी\, टुलेन विश्वविद्यालयको फेलोशिप कार्यक्रमबाट सङ्क्रमणरोगमा फेलोशिप र टुलेन विश्वविद्यालयकै वैश्विक स्वास्थ्य कार्यक्रमबाट जनस्वास्थ्य र ट्रपिकल चिकित्सामा स्नातकोत्तर तहको अध्ययन पुरा गर्नुभएको छ। उहाँ हाल कीर्तिपुर अस्पताल र मेधर्म क्लिनिक्स मा कार्यरत् हुनुहुन्छ। चिकित्सकीय काम बाहेक उहाँका प्राज्ञिक र अनुसन्धानमूलक काम नवोदीयमान रोग\, प्रतिजैविक-प्रतिरोध\, अस्पतालमा सङ्क्रमण नियन्त्रण र विपन्न राष्ट्रको स्वास्थ्य प्रणालीको सुधारमा केन्द्रित छन्।&amp\;nbsp\;\nhttps://martinchautari.org.np/events/The-impact-of-hospital-governance-and-management-structures-on-the-quality-of-rural-hospital-services
-URL:https://martinchautari.org.np/events/The-impact-of-hospital-governance-and-management-structures-on-the-quality-of-rural-hospital-services
+UID:71755f1e81026f8aac6ff1c392969739ad8be2f2@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261206T121500Z
+DTEND:20261206T131500Z
+SUMMARY:dhoka kholnus
+DESCRIPTION:join an intimate evening of live music with suski\, alongside a sharing session celebrating participants of the dhoka kholnus lyric writing workshop. presented as part of echoes in the valley.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-06-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-06-0
+END:VEVENT
+BEGIN:VEVENT
+UID:5666c94c466f905710f9d58a9531ef187871f660@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261207T061500Z
+DTEND:20261207T071500Z
+SUMMARY:breaking barriers: film screening & dialogue on child marriage & gender equality
+DESCRIPTION:join an afternoon of short films\, poetry\, personal stories\, and conversations about child marriage and gender equality. part of the 16 days of activism against gender-based violence\, the event explores how young people and communities can work toward meaningful change.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-07-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-07-0
+END:VEVENT
+BEGIN:VEVENT
+UID:eee308fb84dd81d5a0b64e7cb5fa0f083a8f9832@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261207T113000Z
+DTEND:20261207T123000Z
+SUMMARY:AMPM Pub is hosting a free screening of ‘ Perfect Blue ’
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#0
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#0
+END:VEVENT
+BEGIN:VEVENT
+UID:4bef8911d4587f7e467f97e44f97d31708690891@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261208T081500Z
+DTEND:20261208T091500Z
+SUMMARY:you don’t have to have your whole life figured out at 20
+DESCRIPTION:feeling pressured to have everything figured out? join an open\, non-judgmental conversation about the uncertainties of growing up\, sharing experiences\, and finding your own pace. part of manko chautari and the 16 days of activism.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-08-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-08-0
+END:VEVENT
+BEGIN:VEVENT
+UID:0b570a2725275eb36afbff98677bab96c882d652@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261209T051500Z
+DTEND:20261209T061500Z
+SUMMARY:mantra: art for relief\, hope & healing
+DESCRIPTION:explore fine art prints by lok chitrakar\, samundra man singh shrestha\, and tenzing norbu at a fundraising exhibition bringing art and community together. the event also features a one-day paubha painting workshop with rabi shrestha\, sujit maharjan\, and narendra malla.\nhttps://spottedbysattya.substack.com/p/december-4-december-10#2026-12-09-0
+URL:https://spottedbysattya.substack.com/p/december-4-december-10#2026-12-09-0
+END:VEVENT
+BEGIN:VEVENT
+UID:72e2fe895d1c5c03bdaf34ecec3cad48fbdbb598@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261209T091500Z
+DTEND:20261209T101500Z
+SUMMARY:Wednesday Dec 9 | Crochet Circle
+DESCRIPTION:https://taragaonnext.com/events/april-8-crochet-circle/
+URL:https://taragaonnext.com/events/april-8-crochet-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:e36efc2064ea00e929a259a442b3440c6ad7e48a@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261209T181500Z
+DTEND:20261212T181459Z
+SUMMARY:Airavat Picture House will be screening 5 documentary features from December 10-12 for free
+DESCRIPTION:☎️ RSVP at 9818966569 to book your seats.\nhttps://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#1
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#1
+END:VEVENT
+BEGIN:VEVENT
+UID:302ea0aa893811e2f99a5eb1eb6abd40d36c94d2@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261210T114500Z
+DTEND:20261212T181459Z
+SUMMARY:Alliance Française\, Pulchowk is hosting screenings of
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#2
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#2
 END:VEVENT
 BEGIN:VEVENT
 UID:db720fb6277113696d17620cda033da3a3a34b5d@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261211T101500Z
 DTEND:20261213T181459Z
 SUMMARY:Naurangi Danphe
@@ -393,8 +355,17 @@ URL:https://www.mandalatheatre.com/shows/naurangi-danphe
 LOCATION:Lakhechaur Marga\, Thapagaun\, Kathmandu\, Nepal
 END:VEVENT
 BEGIN:VEVENT
+UID:b92465f1ee8a565a1d72ce7acf03e97b6822e9f1@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261211T101500Z
+DTEND:20261211T111500Z
+SUMMARY:game night
+DESCRIPTION:team up for drawing games\, music challenges\, a locked-box mystery\, and makerspace feud rounds. limited to 30 participants.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-11-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-11-0
+END:VEVENT
+BEGIN:VEVENT
 UID:be8798de2d2b958a7668460f61484e82a2459360@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261211T111500Z
 DTEND:20261211T121500Z
 SUMMARY:Dispatches from Asia Now Paris: In conversation with Priyanka Singh Maharjan and Shivangi Bansal.
@@ -404,7 +375,7 @@ LOCATION:Alliance Française's Auditorium
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8d2c882981015324e559ebd34e4187fd7a0c8b@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261211T181500Z
 DTEND:20261211T191500Z
 SUMMARY:WOW Nepal 2026: Women of the World Festival at Rastriya Sabha Griha
@@ -413,8 +384,26 @@ URL:https://katajaam.com/events/ki0UVFFxiuya7sKRh2gU
 LOCATION:Rastriya Sabha Griha (City Hall)
 END:VEVENT
 BEGIN:VEVENT
+UID:5a9e311181d71bd5aa61aa0d3a1c1101a683d202@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261212T001500Z
+DTEND:20261212T011500Z
+SUMMARY:run for a cause
+DESCRIPTION:start your morning with a community run bringing people together for a shared cause. organized by architecture students at pulchowk campus as part of the 18th national asa exhibition.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-12-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-12-0
+END:VEVENT
+BEGIN:VEVENT
+UID:867a8a2e702021a09de9074f277e0f04a8afd027@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261212T051500Z
+DTEND:20261213T181459Z
+SUMMARY:The WOW festival will take place on 12th and 13th December\, 2026 Saturday and Sunday from 11:00-1:30 pm at Rastriya Sabha Griha (City Hall) Pradashani Marg \, Kathmandu. Includes screenings and discussions
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#3
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#3
+END:VEVENT
+BEGIN:VEVENT
 UID:cea627510f4cc114e4d3ae8e6024020be2ceb5ff@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261212T081500Z
 DTEND:20261212T091500Z
 SUMMARY:HunterHood
@@ -423,21 +412,218 @@ URL:https://katajaam.com/events/khalti_ET26FYHVHNBK
 LOCATION:Bhrikuti Mandap
 END:VEVENT
 BEGIN:VEVENT
+UID:c49cf41295a52581bc0f35e9ab64e9f013c3bd83@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261212T081500Z
+DTEND:20261213T181459Z
+SUMMARY:SWARIT in collaboration with photo.circle is presenting ‘Frames of Palestine’\, two days of film screenings that aims to raise proceeds that will go towards humanitarian aid for Palestine
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#5
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#5
+LOCATION:photo.circle Library\, The Yellow House\, Jhamsikhel
+END:VEVENT
+BEGIN:VEVENT
+UID:bfe4ff9931c16eccf024ba4b56836dbcf28af73a@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261212T101500Z
+DTEND:20261212T111500Z
+SUMMARY:Yellow House Night Market
+DESCRIPTION:https://m.facebook.com/
+URL:https://m.facebook.com/
+LOCATION:Yellow House
+END:VEVENT
+BEGIN:VEVENT
+UID:7e4319c780230897bdda8eedcc7990d1a0bacb4d@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261212T113000Z
+DTEND:20261212T123000Z
+SUMMARY:WalaWala is hosting a screening of ‘ Kabi Khusi Kabi Gam’
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#4
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#4
+LOCATION:Charlie’s Cafe Bar Restro\, Durbarmarg
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3e10d5041e4b1c806413aea93838043ecf5091@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261213T011500Z
+DTEND:20261213T021500Z
+SUMMARY:a swaa psych hike
+DESCRIPTION:take a mindful hike to nagi gumba\, with time to connect with nature\, share meaningful conversations\, and make art together. no hiking or artistic experience needed. bring your own lunch\, water\, and comfortable hiking shoes.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-13-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-13-0
+END:VEVENT
+BEGIN:VEVENT
+UID:649ce8e365c864ca7942001c38e03f35819b3876@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261213T041500Z
+DTEND:20261213T051500Z
+SUMMARY:WOW – Women of the World Festival Nepal 2026
+DESCRIPTION:https://www.britishcouncil.org.np/wow-festival-nepal-2026
+URL:https://www.britishcouncil.org.np/wow-festival-nepal-2026
+LOCATION:Rastriya Sabha Griha (City Hall)\, Exhibition Road (Pradarshani Marg)\, Kathmandu
+END:VEVENT
+BEGIN:VEVENT
 UID:be090be326ad789f7f4eeef23b7bbe216bfdcd5e@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261213T091500Z
 DTEND:20261213T101500Z
 SUMMARY:Indus Seals as Proto-Bills of Lading: Deciphering Personal Names\, Place Names\, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks
-DESCRIPTION:13 December 2026/२७ मङ्सिर २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nIndus Seals as Proto-Bills of Lading: Deciphering Personal Names\, Place Names\, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks\nRupa Bhaty\, Assistant Professor\, Institute of Advanced Sciences\,&amp\;nbsp\;Massachusetts\, USA\n\nAbstract\nThis study presents a contextual decipherment of Indus Valley Civilization seals and sealings by applying Yajnadevam’s phonetic reading of the Indus script. The resulting readings consistently yield personal names\, place names\, and commodity designations. These elements function together as a proto-bill of lading: a compact administrative record that identified the consignor or owner\, the geographic origin or destination\, and the nature of the goods being sealed for transport or storage.\n\nThe interpretation is strengthened by systematic comparison with more than sixty inventory lists and commercial documents preserved on Sumerian and Akkadian cuneiform tablets. Parallel formulae—naming parties\, locations\, and items—demonstrate that Indus seals operated within the same broader West-Asian administrative and mercantile culture of the third millennium BCE. Archaeological distribution of Indus seals at Mesopotamian sites\, together with the well-attested presence of Indus goods in the Gulf and beyond\, further supports this functional reading.\n\nPort cities of the Indus system emerge as classic entrepôts. They served as nodal points that collected commodities from the agricultural and craft-producing hinterland\, consolidated them under sealed authority\, and redistributed them along maritime and overland routes. By recovering both the linguistic content and the economic purpose of the seals\, the present work clarifies the organizational sophistication of Indus trade networks and their integration into the wider Bronze-Age world system.\nhttps://martinchautari.org.np/events/indus-seals-as-proto-bills-of-lading-deciphering-personal-names-place-names-and-commodities-through-yajnadevam-s-script-in-the-context-of-bronze-age-trade-networks
+DESCRIPTION:13 December 2026/२७ मङ्सिर २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nIndus Seals as Proto-Bills of Lading: Deciphering Personal Names\, Place Names\, and Commodities through Yajnadevam’s Script in the Context of Bronze-Age Trade Networks\nRupa Bhaty\, Assistant Professor\, Institute of Advanced Sciences\,&amp\;nbsp\;Massachusetts\, USA\n\nAbstract\nThis study presents a contextual decipherment of Indus Valley Civilization seals and sealings by applying Yajnadevam’s phonetic reading of the Indus script. The resulting readings consistently yield personal names\, place names\, and commodity designations. These elements function together as a proto-bill of lading: a compact administrative record that identified the consignor or owner\, the geographic origin or destination\, and the nature of the goods being sealed for transport or storage.\n\nThe interpretation is strengthened by systematic comparison with more than sixty inventory lists and commercial documents preserved on Sumerian and Akkadian cuneiform tablets. Parallel formulae—naming parties\, locations\, and items—demonstrate that Indus seals operated within the same broader West-Asian administrative and mercantile culture of the third millennium BCE. Archaeological distribution of Indus seals at Mesopotamian sites\, together with the well-attested presence of Indus goods in the Gulf and beyond\, further supports this functional reading.\n\nPort cities of the Indus system emerge as classic entrepôts. They served as nodal points that collected commodities from the agricultural and craft-producing hinterland\, consolidated them under sealed authority\, and redistributed them along maritime and overland routes. By recovering both the linguistic content and the economic purpose of the seals\, the present work clarifies the organizational sophistication of Indus trade networks and their integration into the wider Bronze-Age world system.\n\nAbout the Speaker:\nRupa Bhaty is an independent researcher specializing in archaeoastronomy and the scientific interpretation of Indic scriptures. Her research explores the intersections of ancient texts\, astronomy\, archaeology\, and other scientific disciplines. She is currently working on three scholarly books: Tale of Three Cities\, The Agastya Code\, and Archaeoastronomy in the Taittiriya Brahmana. Her 2026 publication\, Indus Seals Deciphered: Following the Trails of a Bronze Age Civilization\, advances a distinctive and testable interpretation of Indus seal inscriptions\, proposing connections between Harappan names of places\, people\, commodities\, and institutions and the trade networks and contact zones linking the Indus civilization with ancient Mesopotamian centres\, particularly Sumerian and Akkadian societies. Her work contributes to ongoing interdisciplinary debates on the intellectual\, cultural\, and commercial connections of ancient civilizations.\nhttps://martinchautari.org.np/events/indus-seals-as-proto-bills-of-lading-deciphering-personal-names-place-names-and-commodities-through-yajnadevam-s-script-in-the-context-of-bronze-age-trade-networks
 URL:https://martinchautari.org.np/events/indus-seals-as-proto-bills-of-lading-deciphering-personal-names-place-names-and-commodities-through-yajnadevam-s-script-in-the-context-of-bronze-age-trade-networks
 END:VEVENT
 BEGIN:VEVENT
+UID:9817b1b6bf9292e9b37587b5c6d2ef57b219ad82@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261213T104500Z
+DTEND:20261213T114500Z
+SUMMARY:Screen.IN by Satya is screening with NAZA\,an investigative documentary examining military intelligence\, targeting systems and the human cost of war in Gaza
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#6
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#6
+LOCATION:Loft @ Sattya\, Pulchowk Limited seating\, link for registration
+END:VEVENT
+BEGIN:VEVENT
+UID:da5af4b98168c4d8293369e8e4e223f691f59a64@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261215T091500Z
+DTEND:20261215T101500Z
+SUMMARY:प्रदेश र स्थानीय तहको निर्वाचन : एकैपटक कि फरक-फरक ?
+DESCRIPTION:15 December 2026/२९ मङ्सिर २०८३ (मङ्गलबार\, दिउँसो ३ बजे)\nडेमोक्रेसी डायलग\n(डेमोक्रेसी रिसोर्स सेन्टर नेपाल र मार्टिन चौतारीको संयुक्त आयोजना)&amp\;nbsp\;\nप्रदेश र स्थानीय तहको निर्वाचन : एकैपटक कि फरक-फरक ?\nरेनु चन्द\, राष्ट्रियसभा सदस्य/नेपाली कम्युनिष्ट पार्टी र डम्बर खतिवडा\, अभियन्ता\, नागरिक पहिलो अभियान\nhttps://martinchautari.org.np/events/Provincial-and-Local-Level-Elections-Simultaneous-or-Separate
+URL:https://martinchautari.org.np/events/Provincial-and-Local-Level-Elections-Simultaneous-or-Separate
+END:VEVENT
+BEGIN:VEVENT
+UID:16e846a90574c43d1b6547c3e62741c6b319db07@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261215T104500Z
+DTEND:20261215T114500Z
+SUMMARY:book launch: sculptures by thakur prasad mainali
+DESCRIPTION:explore the sculptural works of thakur prasad mainali and his contribution to modern nepali art through the launch of a book dedicated to his practice. the afternoon features a conversation with madan chitrakar\, dr. yam prasad sharma\, and agam shrestha\, moderated by sangeeta thapa.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-15-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-15-0
+END:VEVENT
+BEGIN:VEVENT
+UID:c4147dc7a59ec1b659a09a2283583ccb5f837fd3@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261216T071500Z
+DTEND:20261216T081500Z
+SUMMARY:new foundations for economics in the 21st ce
+DESCRIPTION:what might an economy built around people\, communities\, and the planet look like? join a reading circle exploring ecological balance\, community resilience\, and the role of crafts in shaping more sustainable futures. part of the jal\, jungle\, jameen common futures forum 2026\, with only 20 spots available.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-16-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-16-0
+END:VEVENT
+BEGIN:VEVENT
+UID:1c630a80cae8ded63a7ed8f47ab0545a0ad8c2d8@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261216T111500Z
+DTEND:20261216T121500Z
+SUMMARY:Film Southasia is also hosting a special screening of NAZA\, on a later date
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#7
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#7
+LOCATION:YalaMaya Kendra\, Patan Dhoka
+END:VEVENT
+BEGIN:VEVENT
+UID:438f4f403e713d5d23b0752a10403d2cf8c14f1e@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261216T181500Z
+DTEND:20261220T181459Z
+SUMMARY:Jal\, Jungle\, Jameen – Common Futures Forum 2026
+DESCRIPTION:जल\, जङ्गल\, जमिन – साझा भविष्य फोरम २०८३ पुष २-५\, २०८३पाटन संयुक्त क्याम्पस\, पाटन ढोका\, ललितपुर पुष २ देखि ५ सम्म फोटो.सर्कल\, इन्डिजिनस विदवाउट बोडर्स (आईडब्लुबी) र साझेदार संस्थाहरूले नेपालको ‘विकास’ र ‘समृद्धि’ सम्बन्धी अवधारणा पुनर्कल्पना गर्ने उद्देश्यका साथ चारदिने सार्वजनिक फोरम आयोजना गर्दैछन्। पाटन संयुक्त क्याम्पसमा आयोजना हुने यस फोरममा दृश्य कथाकथन र संवादलाई\nhttps://photocircle.com.np/presentations/jal-jungle-jameen-common-futures-forum-2026/
+URL:https://photocircle.com.np/presentations/jal-jungle-jameen-common-futures-forum-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:757a4b2e1f481b481702770e727a0fe51eb87ed1@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261217T091500Z
+DTEND:20261217T101500Z
+SUMMARY:Exploring Pathways to Community Participation in Biodiversity Conservation
+DESCRIPTION:17 December 2026/२ पुस २०८३ (बिहीबार\, दिउँसो ३ बजे)\nAdditional Discussion\n(Jointly Organized by Association for Nepal and Himalayan Studies-Kathmandu Center (ANHS-KC) and Martin Chautari)\nExploring Pathways to Community Participation in Biodiversity Conservation\nTeri Allendorf\, Executive Director\, Community Conservation\, Viroqua\, USA\n\nAbstract:\nConservation works best when local communities lead\, as in Nepal&#039\;s community forests and Namibia&#039\;s communal conservancies\, where legal recognition of local authority helped restore forests and wildlife. But how do people come to participate in the first place? In this talk\, I describe the origin stories of conservation projects and the pathways that bring people in using examples from around the world.\nI then use my &quot\;theory of conservation\,&quot\; built on five categories of conservation activities\, and show how it intersects with the theory of planned behavior and collective action to identify ways to maximize participation within a community. This is a work in progress\, and the talk is designed as a brainstorm. I invite the audience to contribute their own examples of pathways into participation\, including from other sectors\, such as Nepal&#039\;s Female Community Health Volunteers\, so that together we can build on them to broaden and deepen people&#039\;s involvement in conservation around the world.\n\nAbout the Speaker:\nDr Teri Allendorf is the Executive Director of Community Conservation in Viroqua\, Wisconsin\, and a fellow at UW-Madison’s Department of Forest and Wildlife Ecology. She is a conservation biologist who has worked on issues of local communities and conservation since 1994. She was a member of USAID’s Biodiversity Team\, a Peace Corps Volunteer in Nepal\, and has partnered with NGOs and communities on conservation issues in many countries\, including Peru\, Cameroon\, Myanmar\, Nepal\, and Malaysia. She has published numerous peer-reviewed articles in journals and taught courses at the University of Minnesota\, University of Wisconsin-Madison\, and Future Generations University\, as well as short courses in India and Namibia. She has also consulted on biodiversity and forestry projects for USAID in Tanzania\, Mozambique\, Uganda\, Nepal\, Indonesia\, Bangladesh\, Guatemala\, and Guyana.\n&amp\;nbsp\;\nhttps://martinchautari.org.np/events/exploring-pathways-to-community-participation-in-biodiversity-conservation
+URL:https://martinchautari.org.np/events/exploring-pathways-to-community-participation-in-biodiversity-conservation
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e99618cfab0854568a86d8728298642c66627e@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261217T091500Z
+DTEND:20261217T101500Z
+SUMMARY:Writing Circle – A Space for Writing Enthusiasts to Find a Community
+DESCRIPTION:https://taragaonnext.com/events/writing-circle-a-space-for-writing-enthusiasts-to-find-a-community-2/
+URL:https://taragaonnext.com/events/writing-circle-a-space-for-writing-enthusiasts-to-find-a-community-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:f2329050e10a1da0437b89ca002b1d14cbc89637@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261217T091500Z
+DTEND:20261217T101500Z
+SUMMARY:writing circle
+DESCRIPTION:make time for your words in a relaxed gathering with fellow writing enthusiasts. bring your ideas\, spend some time writing\, and connect with others who enjoy putting thoughts onto paper.\nhttps://spottedbysattya.substack.com/p/december-11-december-17#2026-12-17-0
+URL:https://spottedbysattya.substack.com/p/december-11-december-17#2026-12-17-0
+END:VEVENT
+BEGIN:VEVENT
+UID:d8260a5dfc2320a833488d6c4e0624dc1e869db8@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261217T181500Z
+DTEND:20261221T181459Z
+SUMMARY:The 14th Human Rights International Film Festival will take place from 18- 21 December at Film Development Board\, Chabahil\, Kathmandu
+DESCRIPTION:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#9
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-december-2026#9
+END:VEVENT
+BEGIN:VEVENT
+UID:acb5f50148ca9ce157fbad5343b7e1ae4b479b2c@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261219T074100Z
+DTEND:20261219T084100Z
+SUMMARY:The Elements\, ST MAN & Royals Nepal Live in Concert at Sallaghari!
+DESCRIPTION:https://katajaam.com/events/koNtbO7gaBGi2CxkKkVV
+URL:https://katajaam.com/events/koNtbO7gaBGi2CxkKkVV
+LOCATION:Sallaghari Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:299dfb8886094eb3fb71f1be068dde196bd30331@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261219T101500Z
+DTEND:20261219T111500Z
+SUMMARY:Shabdakiri Saajh #29
+DESCRIPTION:https://taragaonnext.com/events/shabdakiri-saajh-29/
+URL:https://taragaonnext.com/events/shabdakiri-saajh-29/
+END:VEVENT
+BEGIN:VEVENT
 UID:0c3a8a77a2f4a75c90e096029f7edc2fdaa8b1c9@ktm-events
-DTSTAMP:20261202T005707Z
+DTSTAMP:20261212T103625Z
 DTSTART:20261220T091500Z
 DTEND:20261220T101500Z
 SUMMARY:Mitho Lekhai: Writing Tips in The Age of AI
 DESCRIPTION:20 December 2026/५ पुस २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nMitho Lekhai: Writing Tips in The Age of AI\nThomas (Tom) Robertson\, Environmental Historian\n\nAbout the Talk\nThe editor of the Mitho Lekhai youtube series and the Writing Journeys series in&amp\;nbsp\;The Record Nepal\, Professor Tom Robertson will discuss his own writing journey\, his favorite writing tips for general nonfiction\, common flaws in academic writing\, and writing in the age of AI.\n\nAbout the Speaker\nProf Thomas (Tom) Robertson\, former director of Fulbright/Nepal\, is an environmental historian who focuses on the environmental dimensions of U.S. expansion\, particularly international development in South Asia during the Cold War. He currently teaches environmental history at Macalester College\, Minnesota USA. His recent writings include “Backwards Development”: Malaria Control\, Land Reform\, and the Dangaura Tharu in Nepal&#039\;s Dang Valley in the 1960s\, Studies in Nepali History and Society 30:1\, June 2025\; Environmental Justice in Nepal: Origins\, Struggles and Prospects (2024)\; and “DDT and the Cold War Jungle: American Environmental and Social Engineering in the Rapti Valley of Nepal\,” Journal of American History\, 2018. He often published in Nepali Times and The Kathmandu Post.\nhttps://martinchautari.org.np/events/mitho-lekhai-writing-tips-in-the-age-of-ai
 URL:https://martinchautari.org.np/events/mitho-lekhai-writing-tips-in-the-age-of-ai
+END:VEVENT
+BEGIN:VEVENT
+UID:c2b34a2c914fd5db5d61c73262fe67bbd2ef30e7@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261226T091500Z
+DTEND:20261226T101500Z
+SUMMARY:Squirrels & Foxes V: Open Stage
+DESCRIPTION:https://taragaonnext.com/events/squirrels-foxes-v-open-stage-2/
+URL:https://taragaonnext.com/events/squirrels-foxes-v-open-stage-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e47c62f2bc96b4c32ae0967ef2ae5719e702db8c@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20261231T105500Z
+DTEND:20261231T115500Z
+SUMMARY:BHAJAN EVE
+DESCRIPTION:https://katajaam.com/events/xTXxFVmFVIqsTWPPXIY7
+URL:https://katajaam.com/events/xTXxFVmFVIqsTWPPXIY7
+LOCATION:Saskar Fine Dine ️& Events
+END:VEVENT
+BEGIN:VEVENT
+UID:ad522fb2906bd9638993d67f768f6ea9190f86c9@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20270110T091500Z
+DTEND:20270110T101500Z
+SUMMARY:Information Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhes Andolan
+DESCRIPTION:10 January 2027/२६ पुस २०८३ (आइतबार\, दिउँसो ३ बजे)\nResearch Seminar Series\nInformation Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhes Andolan&amp\;nbsp\;\nKristin Cain\, Lecturer\, the University of Amsterdam\, Netherlands\n\nAbstract:\nParticularly in the years since the Comprehensive Peace Agreement\, a plethora of organizations have produced reports that aim to inform policy and practice to constructively address conflict and promote peace in Nepal. These peace and conflict organizations\, which are distinct from closely-related human rights organizations\, focused on providing information and analysis about conflict and incidents of political violence. Yet this type of reporting is far from straightforward. Contexts of conflict and political violence function as political economies of information or ‘information economies’: ambiguities and unknowns surround incidents of violence and contention places information under pressure. In addition\, organizational incentives mean that these organizations align their reporting with the needs of policy-makers who they aim to reach. This talk asks how the information economy in which these organizations reported\, together with organizational incentives\, shaped their reporting. It examines reporting on the 2015-16 Madhes Andolan\, which peace and conflict organizations widely saw as one of the main ‘conflicts’ to arise in the aftermath of the Maoist insurgency. Uncertainties and ambiguities in information coming from the ground as well as organizational incentives to reach policy makers and navigate sensitivities shaped this reporting. Although both the peacebuilding era and this particular chapter of Madhesi contentious politics have largely closed\, information economies and organizational incentives continue to shape reporting on events of violence\, also outside of Nepal. The talk concludes with reflections on reporting that aims to constructively address conflict and promote peace.\n\nAbout the Speaker:\nDr&amp\;nbsp\;Kristin Cain is a Lecturer at the University of Amsterdam\, The Netherlands. She holds a PhD in Political Science from the University of Amsterdam and a Masters in Conflict Studies and Human Rights from Utrecht University. Her research interests include understanding how conflict and political violence generate non-knowledge\, NGO agency in responding to restrictions on civil society\, and contentious politics in Nepal. From 2010 until 2017\, she worked for human rights and peacebuilding organizations in Nepal.&amp\;nbsp\;\nhttps://martinchautari.org.np/events/information-economies-and-peace-and-conflict-organizations-reporting-on-the-2015-16-madhes-andolan
+URL:https://martinchautari.org.np/events/information-economies-and-peace-and-conflict-organizations-reporting-on-the-2015-16-madhes-andolan
+END:VEVENT
+BEGIN:VEVENT
+UID:b43f0545a2b8d75eabcb6612abffc2169f8cc14d@ktm-events
+DTSTAMP:20261212T103625Z
+DTSTART:20270210T181500Z
+DTEND:20270210T191500Z
+SUMMARY:Call for Submissions by the 2nd edition of Bhaktapur Film Festival: Open for shorts\, documentaries\, experimental work\, and animations
+DESCRIPTION:→ 📅 Submission Deadline -  February 11\, 2027 →Link to form: forms.gle/sgAerEifexHPNBf57\nhttps://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#9
+URL:https://nepalicinematheque.substack.com/p/events-and-screenings-november-2026#9
 END:VEVENT
 END:VCALENDAR
