@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:50:46.367226+00:00",
+  "generated_at": "2026-12-17T09:02:34.459684+00:00",
   "events": [
     {
       "title": "astitwa",
@@ -430,6 +430,30 @@
       "id": "e36efc2064ea00e929a259a442b3440c6ad7e48a"
     },
     {
+      "title": "Testing the Show",
+      "start": "2026-12-10T17:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/testing-the-show",
+      "description": "I am just testing the show here",
+      "end": "2026-12-20T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": null,
+      "id": "b8ff87fe3dabe898835766d2d5ee1b1e8c6e4b0b"
+    },
+    {
+      "title": "Testing the Show",
+      "start": "2026-12-10T17:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/testing-the-show#book",
+      "description": "I am just testing the show here",
+      "end": "2026-12-20T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": null,
+      "id": "261c9814532ceca97bf04e92bcdfeac76ea5b50a"
+    },
+    {
       "title": "Alliance Française, Pulchowk is hosting screenings of",
       "start": "2026-12-10T17:30:00+05:45",
       "source_name": "Nepali Cinematheque",
@@ -608,21 +632,6 @@
       "id": "c4147dc7a59ec1b659a09a2283583ccb5f837fd3"
     },
     {
-      "title": "Building Santali Digital Archives in India and Bangladesh: Reclaiming Our Past",
-      "start": "2026-12-16T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/building-santali-digital-archives-in-india-and-bangladesh-reclaiming-our-past",
-      "description": "16 December 2026/१ पुस २०८३ (बुधबार, दिउँसो ३ बजे)\r\nAdditional Discussion\r\nBuilding Santali Digital Archives in India and Bangladesh: Reclaiming Our Past\r\nRahi Soren, Assistant Professor, School of Oceanographic Studies, Jadavpur University, India\r\n\r\nAbout the Speaker\r\nRahi Soren is currently an Assistant Professor at the School of Oceanographic Studies, Jadavpur University, India. She is interested in understanding the effective use of scientific information for conserving culture, habitat and biodiversity in the face of the growing threats of extinction.\r\n\r\nAlongside her scientific work, she engages with indigenous culture and actively participates in the documentation and preservation of the endangered cultural heritage. Her works include Mapping Traditional Santali Songs (funded by RUSA 2.0) as well as Locating and Digitizing early Santali periodicals in India and Bangladesh (funded by Endangered Archives programme, British Library.&amp;nbsp; EAP1300 and EAP 1745) at the School of Cultural Texts and Records, Jadavpur University.\r\n\r\nShe also engages in projects as ‘Building Connections to Decolonise the Curriculum’ - a Collaborative Project between Jadavpur University and the University of Exeter (https://introductiontodecolonisation.com/website/) and Redefining Cultural Heritage in collaboration with University of Liverpool. She is also an executive member of the Oral History Association of India since 2019.",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Additional Discussions"
-      ],
-      "image": null,
-      "id": "86fd230419eda3ce435015e3ba28a38cb1ed3f53"
-    },
-    {
       "title": "Film Southasia is also hosting a special screening of NAZA, on a later date",
       "start": "2026-12-16T17:00:00+05:45",
       "source_name": "Nepali Cinematheque",
@@ -690,6 +699,18 @@
       ],
       "image": null,
       "id": "f2329050e10a1da0437b89ca002b1d14cbc89637"
+    },
+    {
+      "title": "Rastriya Aaudhyogik Byapar Mela - 2083",
+      "start": "2026-12-18T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/khalti_ET269HWL98S9",
+      "description": null,
+      "end": null,
+      "location": "BICC",
+      "categories": [],
+      "image": null,
+      "id": "3278c0cb76bfb4a12d2d5b5c736f3dc4294b771f"
     },
     {
       "title": "The 14th Human Rights International Film Festival will take place from 18- 21 December at Film Development Board, Chabahil, Kathmandu",
@@ -826,6 +847,20 @@
       "categories": [],
       "image": null,
       "id": "b43f0545a2b8d75eabcb6612abffc2169f8cc14d"
+    },
+    {
+      "title": "In Tandem: Shared Spaces and Individual Journeys",
+      "start": "2027-02-14T15:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/in-tandem/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Exhibitions"
+      ],
+      "image": null,
+      "id": "16b1d7c6ccd79cbabd9512b035670afdc0bc2cb2"
     }
   ]
 }
