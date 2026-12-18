@@ -1,20 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:02:34.459684+00:00",
+  "generated_at": "2026-12-18T08:59:13.945517+00:00",
   "events": [
-    {
-      "title": "astitwa",
-      "start": "2026-11-18T13:00:00+05:45",
-      "source_name": "Spotted by Sattya",
-      "source_url": "https://spottedbysattya.substack.com/p/november-13-november-19#2026-11-18-0",
-      "description": "explore works by 25 artists bringing together diverse creative practices and perspectives on individuality and artistic expression. on view until november 21.",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Exhibition"
-      ],
-      "image": null,
-      "id": "c16e50b01e40251aaaa122afbd3faceb0ca0fca6"
-    },
     {
       "title": "Writing Circle – A Space for Writing Enthusiasts to Find a Community",
       "start": "2026-11-19T15:00:00+05:45",
@@ -430,30 +416,6 @@
       "id": "e36efc2064ea00e929a259a442b3440c6ad7e48a"
     },
     {
-      "title": "Testing the Show",
-      "start": "2026-12-10T17:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/testing-the-show",
-      "description": "I am just testing the show here",
-      "end": "2026-12-20T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": null,
-      "id": "b8ff87fe3dabe898835766d2d5ee1b1e8c6e4b0b"
-    },
-    {
-      "title": "Testing the Show",
-      "start": "2026-12-10T17:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/testing-the-show#book",
-      "description": "I am just testing the show here",
-      "end": "2026-12-20T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": null,
-      "id": "261c9814532ceca97bf04e92bcdfeac76ea5b50a"
-    },
-    {
       "title": "Alliance Française, Pulchowk is hosting screenings of",
       "start": "2026-12-10T17:30:00+05:45",
       "source_name": "Nepali Cinematheque",
@@ -658,21 +620,6 @@
       "id": "438f4f403e713d5d23b0752a10403d2cf8c14f1e"
     },
     {
-      "title": "Exploring Pathways to Community Participation in Biodiversity Conservation",
-      "start": "2026-12-17T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/exploring-pathways-to-community-participation-in-biodiversity-conservation",
-      "description": "17 December 2026/२ पुस २०८३ (बिहीबार, दिउँसो ३ बजे)\r\nAdditional Discussion\r\n(Jointly Organized by Association for Nepal and Himalayan Studies-Kathmandu Center (ANHS-KC) and Martin Chautari)\r\nExploring Pathways to Community Participation in Biodiversity Conservation\r\nTeri Allendorf, Executive Director, Community Conservation, Viroqua, USA\r\n\r\nAbstract:\r\nConservation works best when local communities lead, as in Nepal&#039;s community forests and Namibia&#039;s communal conservancies, where legal recognition of local authority helped restore forests and wildlife. But how do people come to participate in the first place? In this talk, I describe the origin stories of conservation projects and the pathways that bring people in using examples from around the world.\r\nI then use my &quot;theory of conservation,&quot; built on five categories of conservation activities, and show how it intersects with the theory of planned behavior and collective action to identify ways to maximize participation within a community. This is a work in progress, and the talk is designed as a brainstorm. I invite the audience to contribute their own examples of pathways into participation, including from other sectors, such as Nepal&#039;s Female Community Health Volunteers, so that together we can build on them to broaden and deepen people&#039;s involvement in conservation around the world.\r\n\r\nAbout the Speaker:\r\nDr Teri Allendorf is the Executive Director of Community Conservation in Viroqua, Wisconsin, and a fellow at UW-Madison’s Department of Forest and Wildlife Ecology. She is a conservation biologist who has worked on issues of local communities and conservation since 1994. She was a member of USAID’s Biodiversity Team, a Peace Corps Volunteer in Nepal, and has partnered with NGOs and communities on conservation issues in many countries, including Peru, Cameroon, Myanmar, Nepal, and Malaysia. She has published numerous peer-reviewed articles in journals and taught courses at the University of Minnesota, University of Wisconsin-Madison, and Future Generations University, as well as short courses in India and Namibia. She has also consulted on biodiversity and forestry projects for USAID in Tanzania, Mozambique, Uganda, Nepal, Indonesia, Bangladesh, Guatemala, and Guyana.\r\n&amp;nbsp;",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Additional Discussions"
-      ],
-      "image": null,
-      "id": "757a4b2e1f481b481702770e727a0fe51eb87ed1"
-    },
-    {
       "title": "Writing Circle – A Space for Writing Enthusiasts to Find a Community",
       "start": "2026-12-17T15:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -713,6 +660,18 @@
       "id": "3278c0cb76bfb4a12d2d5b5c736f3dc4294b771f"
     },
     {
+      "title": "Saptakhel Mahotsav 2083 at Saptakhel Tourist Bus Park, Lalitpur",
+      "start": "2026-12-18T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/Q1vlGKEopUGJ8pdAgiSl",
+      "description": null,
+      "end": null,
+      "location": "Saptakhel Tourist Bus Park",
+      "categories": [],
+      "image": null,
+      "id": "c2ed8f4626e31b3dd3635159a33145995923e652"
+    },
+    {
       "title": "The 14th Human Rights International Film Festival will take place from 18- 21 December at Film Development Board, Chabahil, Kathmandu",
       "start": "2026-12-18T00:00:00+05:45",
       "source_name": "Nepali Cinematheque",
@@ -723,6 +682,58 @@
       "categories": [],
       "image": null,
       "id": "d8260a5dfc2320a833488d6c4e0624dc1e869db8"
+    },
+    {
+      "title": "na yata, na uta (neither here nor there) + isn’t it all?",
+      "start": "2026-12-18T17:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-18-0",
+      "description": "two solo exhibitions by spandan pyakurel (keki) and saijal sthapit, presented as part of the fourth edition of mcube’s annual young artists’ fellowship residency program. runs through january 17.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Exhibition"
+      ],
+      "image": null,
+      "id": "739eb237dbd8b3639e34013b7260cc63a5dd35d6"
+    },
+    {
+      "title": "Yomari Making Session and Cultural Experiences",
+      "start": "2026-12-19T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/WdRMlMqVqHIuHgHxsltO",
+      "description": null,
+      "end": null,
+      "location": "Kipoo House",
+      "categories": [],
+      "image": null,
+      "id": "fe1a1f9de7a17ceba1814a9ef8732b71d142e4de"
+    },
+    {
+      "title": "run for the hope of it all",
+      "start": "2026-12-19T06:30:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-19-0",
+      "description": "a 6k fundraising run supporting project loud’s thousand reasons to stay campaign, raising funds for the hope kit, a suicide prevention resource rooted in art and creativity. gathering starts at 6:30am.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Sport"
+      ],
+      "image": null,
+      "id": "db053cca9d6d03372418503262785cb0eb5ca373"
+    },
+    {
+      "title": "The Elements, ST MAN & Royals Nepal Live in Concert at Sallaghari!",
+      "start": "2026-12-19T13:26:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/koNtbO7gaBGi2CxkKkVV",
+      "description": null,
+      "end": null,
+      "location": "Sallaghari Ground",
+      "categories": [],
+      "image": null,
+      "id": "acb5f50148ca9ce157fbad5343b7e1ae4b479b2c"
     },
     {
       "title": "Shabdakiri Saajh #29",
@@ -751,6 +762,20 @@
       "id": "eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5"
     },
     {
+      "title": "circles of connection: a walk through yala",
+      "start": "2026-12-20T07:30:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-20-0",
+      "description": "a guided walk led by aashish mishra exploring agricultural stories, food sovereignty, local ecological knowledge, and changing relationships with the land through conversations with residents. part of the jal, jungle, jameen common futures forum 2026.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Community"
+      ],
+      "image": null,
+      "id": "79a7c9ab1cf181576a7a43fc5f173d9cc811c71e"
+    },
+    {
       "title": "Mitho Lekhai: Writing Tips in The Age of AI",
       "start": "2026-12-20T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -764,6 +789,20 @@
       ],
       "image": null,
       "id": "0c3a8a77a2f4a75c90e096029f7edc2fdaa8b1c9"
+    },
+    {
+      "title": "rewrite her story",
+      "start": "2026-12-21T12:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-21-0",
+      "description": "a screening of six short films exploring stories of resilience as part of the 14th nepal human rights international film festival. featuring beyond the herd, through the current, stitching dreams, the roads taken, searching for the sky, and cost of a mirror.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Film"
+      ],
+      "image": null,
+      "id": "8356c6d9550338b2fdc8231e8b5121fbf11f8248"
     },
     {
       "title": "त्रिशुली/भोटेकोशी (ल्हेन्दे खोला) बाढीपछिको पुन: स्थापना र पुनर्निर्माण",
@@ -781,6 +820,58 @@
       "id": "09121b5e623016b1e6b9f9c43b289aae44e76b30"
     },
     {
+      "title": "dear santa, bring me a book!",
+      "start": "2026-12-22T17:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-22-0",
+      "description": "a festive secret santa book exchange and social mixer for readers to meet new people and connect over books. registration for the gift exchange has closed, but the social mixer is open to everyone.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Literature"
+      ],
+      "image": null,
+      "id": "a3abfeb07afc5cced762b8721b9b9b541ca6a441"
+    },
+    {
+      "title": "jingle & mingle christmas market",
+      "start": "2026-12-24T10:00:00+05:45",
+      "source_name": "Spotted by Sattya",
+      "source_url": "https://spottedbysattya.substack.com/p/december-18-december-24#2026-12-24-0",
+      "description": "a festive market bringing together local brands, food and drink vendors, holiday shopping, and live band performances. the market continues on december 25.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Market"
+      ],
+      "image": null,
+      "id": "6f7349f80c50f69edc7ce8e774ed2c59bc849dfa"
+    },
+    {
+      "title": "Tin, Dui, Ek",
+      "start": "2026-12-25T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek",
+      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
+      "end": "2027-01-03T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
+      "id": "8827e1afecb51306381efee62f34a52439b72e9c"
+    },
+    {
+      "title": "Tin, Dui, Ek",
+      "start": "2026-12-25T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek#book",
+      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
+      "end": "2027-01-03T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
+      "id": "ec0db40f8f0cefe8136c5d665b812704ab0f40cc"
+    },
+    {
       "title": "Squirrels & Foxes VI: Open Stage",
       "start": "2026-12-26T15:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -793,6 +884,30 @@
       ],
       "image": null,
       "id": "019bf4a43063652b52ac96113c1120b57ddd1e16"
+    },
+    {
+      "title": "JIUDO MANCHHE",
+      "start": "2026-12-26T17:15:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/jiudo-manchhe",
+      "description": "A comic satire on power, authority, and the pursuit of justice",
+      "end": "2027-01-17T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/xYM69spCvx0OrEpKV6eD1ksFFHmBzyyRCq0yRw0u.jpg",
+      "id": "ca919c2c68e30f9c6cee21ee9e8932ef794e53e1"
+    },
+    {
+      "title": "JIUDO MANCHHE",
+      "start": "2026-12-26T17:15:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/jiudo-manchhe#book",
+      "description": "A comic satire on power, authority, and the pursuit of justice",
+      "end": "2027-01-17T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/xYM69spCvx0OrEpKV6eD1ksFFHmBzyyRCq0yRw0u.jpg",
+      "id": "f9a6cfa01db32fc2939dff2421f84bbe5f0b7cd7"
     },
     {
       "title": "परिवर्तित कानुनी व्यवस्थाले पूर्वाधार विकासमा पारेको प्रभाव",
@@ -820,6 +935,21 @@
       "categories": [],
       "image": null,
       "id": "e47c62f2bc96b4c32ae0967ef2ae5719e702db8c"
+    },
+    {
+      "title": "From Aid to Markets: What Nepal Can Learn from Sri Lanka",
+      "start": "2027-01-05T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/from-aid-to-markets-what-nepal-can-learn-from-sri-lanka",
+      "description": "5 January 2027/२१ पुस २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nFrom Aid to Markets: What Nepal Can Learn from Sri Lanka\r\nSubhash Nepali, Resident Economist, United Nations in Sri Lanka\r\n\r\nAbout the Talk\r\nIn this talk, I will share how Sri Lanka moved from aid and concessional finance to borrowing on international markets, and how that path led to its 2022 debt default and restructuring. Drawing on my work in both countries, I will discuss what this means for Nepal as it graduates from the Least Developed Country (LDC) category and starts to borrow more from markets. I will cover the benefits and risks of market borrowing, the early warning signs of debt trouble, and practical steps Nepal can take to borrow and manage debt wisely.\r\n\r\nAbout the Speaker\r\nSubhash Nepali is the Resident Economist for the United Nations in Sri Lanka, where he advises on economic policy, sustainable development, development finance, market access and debt management. He previously worked with the United Nations in Nepal, UN Women Nepal, the World Bank in Washington, D.C., and a multi-donor governance programme, as an Economist, Tax Specialist and Research and Policy Manager. His work combines economic analysis with foresight to shape policy. He holds a master&#039;s degree in International Economics from Georgetown University, where he was a Fulbright Scholar.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Mangalbaarey"
+      ],
+      "image": null,
+      "id": "50aff110ecef34fa79d1e606060603f6ad8fea30"
     },
     {
       "title": "Information Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhes Andolan",
