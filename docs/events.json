@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:54:10.602762+00:00",
+  "generated_at": "2026-12-21T09:55:13.734579+00:00",
   "events": [
     {
       "title": "Nilo Sindur",
@@ -206,6 +206,18 @@
       "categories": [],
       "image": null,
       "id": "e47c62f2bc96b4c32ae0967ef2ae5719e702db8c"
+    },
+    {
+      "title": "Color Splash 2027 at Baneshwor Hills, Thapagaun",
+      "start": "2027-03-21T10:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/5JDgIRG74YPBN95Sgqij",
+      "description": null,
+      "end": null,
+      "location": "Baneshwor Hills",
+      "categories": [],
+      "image": null,
+      "id": "1f5b1290f696d25566055eaf11d466aad1e1ab29"
     }
   ]
 }
