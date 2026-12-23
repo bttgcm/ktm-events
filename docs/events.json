@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:44:13.312018+00:00",
+  "generated_at": "2026-12-23T09:23:58.562537+00:00",
   "events": [
     {
       "title": "Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers",
@@ -218,21 +218,6 @@
       "id": "eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5"
     },
     {
-      "title": "त्रिशुली/भोटेकोशी (ल्हेन्दे खोला) बाढीपछिको पुन:स्थापना र पुनर्निर्माण",
-      "start": "2026-12-22T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/Rehabilitation-and-Reconstruction-at-the-Trishuli-Bhotekoshi-Lhende-Khola-after-Floods",
-      "description": "22 December 2026/७ पुस २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nत्रिशुली/भोटेकोशी (ल्हेन्दे खोला) बाढीपछिको पुन:स्थापना र पुनर्निर्माण\r\n\r\nघ्युर्मी तामाङ, स्याफ्रु बेशी बाढी पीडित कल्याणकारी समाज\r\nदोर्जे तामाङ र&amp;nbsp;सोनाम तेन्जिङ लामा; टिमुरे बाढीपीडित पुनःउत्थान समाज",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Mangalbaarey"
-      ],
-      "image": null,
-      "id": "09121b5e623016b1e6b9f9c43b289aae44e76b30"
-    },
-    {
       "title": "Xmas Wonderland 2026: Christmas Market at Eyeplex Mall, New Baneshwor",
       "start": "2026-12-23T00:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -243,6 +228,66 @@
       "categories": [],
       "image": null,
       "id": "8e59f6f33e2494e00f9bddb5fee7e2ac05b39e6b"
+    },
+    {
+      "title": "Nayabazar Yomari Fest 2083 at Khusibu, Kathmandu",
+      "start": "2026-12-24T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/jFsIVKDaLS50ZIYMs95e",
+      "description": null,
+      "end": null,
+      "location": "Khusibu (near Classic Buffet)",
+      "categories": [],
+      "image": null,
+      "id": "a12d68c1ace61a0eef2382d3e9ea26be5d104fea"
+    },
+    {
+      "title": "Jala Pyakha Mask Dance at Harisiddhi: Yomari Punhi Special",
+      "start": "2026-12-24T05:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/q2rr4ugshTRcfWDwu3QE",
+      "description": null,
+      "end": null,
+      "location": "Harisiddhi Bhawani Mandir",
+      "categories": [],
+      "image": null,
+      "id": "49f3badf2b5629f1aa87972b6bcf58da6f413240"
+    },
+    {
+      "title": "4th Chunikhel Tupek Yomari Festival ft. Ekaya, Budhanilkantha",
+      "start": "2026-12-24T10:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/e9qm86wsM1E8zZPOYGmY",
+      "description": null,
+      "end": null,
+      "location": "Tupek Nanichowk",
+      "categories": [],
+      "image": null,
+      "id": "aff6ed3ca4e7f3af66f6a31d69cd96dab70b4fc7"
+    },
+    {
+      "title": "Comic Con and Wonderland Snow Fest at The Wonderland, Bungamati",
+      "start": "2026-12-24T11:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/ticketsanjal_334",
+      "description": null,
+      "end": null,
+      "location": "The Wonderland",
+      "categories": [],
+      "image": null,
+      "id": "8fd19b2c237b4af83bca0112cdece6728695014a"
+    },
+    {
+      "title": "Yomari Utsav 2083: Kutumba and Edwardian Live at Sundhara",
+      "start": "2026-12-24T15:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/a4CDCqZ32RXw6AaLUOLI",
+      "description": null,
+      "end": null,
+      "location": "Sundhara",
+      "categories": [],
+      "image": null,
+      "id": "43084a33b32027a432361f6c8bfdbc1710aa7c5a"
     },
     {
       "title": "Tin, Dui, Ek",
