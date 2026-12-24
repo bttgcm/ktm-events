@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:23:58.562537+00:00",
+  "generated_at": "2026-12-24T09:39:54.324034+00:00",
   "events": [
     {
       "title": "Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers",
@@ -218,18 +218,6 @@
       "id": "eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5"
     },
     {
-      "title": "Xmas Wonderland 2026: Christmas Market at Eyeplex Mall, New Baneshwor",
-      "start": "2026-12-23T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/GgvNYdPOI76dueCIdPSY",
-      "description": null,
-      "end": null,
-      "location": "Eyeplex Mall",
-      "categories": [],
-      "image": null,
-      "id": "8e59f6f33e2494e00f9bddb5fee7e2ac05b39e6b"
-    },
-    {
       "title": "Nayabazar Yomari Fest 2083 at Khusibu, Kathmandu",
       "start": "2026-12-24T00:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -290,6 +278,30 @@
       "id": "43084a33b32027a432361f6c8bfdbc1710aa7c5a"
     },
     {
+      "title": "Octave Christmas Carnival: Christmas Day and Saturday at Octave Beer Garden, Durbar Marg",
+      "start": "2026-12-25T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/VCvqB9kKoRPItNZY9xLV",
+      "description": null,
+      "end": null,
+      "location": "Octave Beer Garden",
+      "categories": [],
+      "image": null,
+      "id": "b7b29a2ddadb80e13bfa5b87defb2c6c039d9a25"
+    },
+    {
+      "title": "Matina Paru: Nepal Tunes & The Dreams at Gokarneshwor Dabali",
+      "start": "2026-12-25T11:30:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/dFph18VYm8bxKHhDec4x",
+      "description": null,
+      "end": null,
+      "location": "Gokarneshwor Dehse Dabali",
+      "categories": [],
+      "image": null,
+      "id": "3d5fd05e6df8f59f6e823642ae6eb6bc20d7bbf6"
+    },
+    {
       "title": "Tin, Dui, Ek",
       "start": "2026-12-25T16:00:00+05:45",
       "source_name": "Mandala Theatre",
@@ -314,6 +326,18 @@
       "id": "ec0db40f8f0cefe8136c5d665b812704ab0f40cc"
     },
     {
+      "title": "The Courtyard of Poetry (Kavitako Aangan) at Bahakha Restaurant, Thimi",
+      "start": "2026-12-25T16:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/vDXvBWJIplbJG3SYtGUE",
+      "description": null,
+      "end": null,
+      "location": "Bahakha Restaurant",
+      "categories": [],
+      "image": null,
+      "id": "1f27568f6a90428b47a40117f67a118d9477d6c0"
+    },
+    {
       "title": "Squirrels & Foxes VI: Open Stage",
       "start": "2026-12-26T15:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -336,7 +360,7 @@
       "end": "2027-01-17T23:59:59+05:45",
       "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
       "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/xYM69spCvx0OrEpKV6eD1ksFFHmBzyyRCq0yRw0u.jpg",
+      "image": "https://www.mandalatheatre.com/storage/shows/hI5BAooxdeHp5ksZwPh3ALBwa07Gmf2afuSohG9S.jpg",
       "id": "ca919c2c68e30f9c6cee21ee9e8932ef794e53e1"
     },
     {
@@ -348,7 +372,7 @@
       "end": "2027-01-17T23:59:59+05:45",
       "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
       "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/xYM69spCvx0OrEpKV6eD1ksFFHmBzyyRCq0yRw0u.jpg",
+      "image": "https://www.mandalatheatre.com/storage/shows/hI5BAooxdeHp5ksZwPh3ALBwa07Gmf2afuSohG9S.jpg",
       "id": "f9a6cfa01db32fc2939dff2421f84bbe5f0b7cd7"
     },
     {
@@ -382,18 +406,6 @@
       "id": "1f789af759aba7ed2380edfe1e2cd92c4f0a0058"
     },
     {
-      "title": "Tamu Lhosar with Kusum Gurung and The Brothers Band at The Muglan, Pokhara",
-      "start": "2026-12-30T18:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/YAstipvKigsZD0xxA1Ay",
-      "description": null,
-      "end": null,
-      "location": "The Muglan Restaurant & Bar",
-      "categories": [],
-      "image": null,
-      "id": "c4a1216aba6693f864e77c4aeb3b4c708963a2aa"
-    },
-    {
       "title": "BHAJAN EVE",
       "start": "2026-12-31T16:40:00+05:45",
       "source_name": "Kata Jaam",
@@ -416,6 +428,33 @@
       "categories": [],
       "image": null,
       "id": "d64a5ab5e734d395e3ebd55e0c2b451a0aa251d5"
+    },
+    {
+      "title": "Ancient Market: Ason Heritage Walk with The Precious Arts (2 January)",
+      "start": "2027-01-02T08:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/R9k0EtJajzHnffcgFvsN",
+      "description": null,
+      "end": null,
+      "location": "Ason",
+      "categories": [],
+      "image": null,
+      "id": "14a38324d8409d2a24547af94dde7b1fe6fd0a6e"
+    },
+    {
+      "title": "The Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation",
+      "start": "2027-01-03T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/the-royal-palace-architecture-of-the-kingdom-of-lho-upper-mustang-research-insights-from-architectural-documentation-and-building-investigation",
+      "description": "3 January 2027/१९ पुस २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nThe Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation\r\nBipul Rawal, PhD Candidate, Technische Universität Berlin, Germany\r\n\r\nAbstract:\r\nThis presentation introduces the doctoral research undertaken on five royal palaces of the former Kingdom of Lo (Mustang), Nepal, dating from the 15th and 16th centuries: Tashi Gephel Phodrang, Samdrub Gephel Phodrang, Ghami Phodrang, Dhagmar Phodrang, and Thingkhar Phodrang. Constructed primarily of rammed earth, traditional mudbrick, stone aggregates, and timber, these palaces reflect a distinctive Himalayan architectural tradition, drawing on generations of knowledge of local materials, construction techniques, and spatial organisation. The research applies Bauforschung (A German terminology - historical building research and building archaeology) in combination with photogrammetry to investigate and document the architectural characteristics of these structures. Through measured surveys, photographic documentation, digital modelling, and the examination of their existing architectural fabric, the study explores their spatial configurations, construction systems, material characteristics, building phases, and physical transformations. This evidence provides a basis for understanding their historical development, architectural significance, and state of preservation. Beyond presenting the research findings, the talk will share the process, challenges, and insights gained through successive field investigations and architectural documentation. It will also reflect on how scientific documentation and building investigation can inform conservation approaches and support the continuity of traditional construction knowledge. The presentation aims to encourage discussion among students, researchers, and academics on the value of historical building research in understanding and safeguarding the living architectural heritage of the Himalayan region.\r\n\r\nAbout the Speaker:\r\nBipul Rawal is a Nepalese architect (since 2009), infrastructure planner (since 2016), and architectural researcher (2018–present), with professional experience in historical building research (Bauforschung), architectural documentation, and cultural heritage conservation. His research focuses on the architectural documentation and investigation of the royal palaces of the former Kingdom of Lo (Upper Mustang), Nepal, dating from the 15th and 16th centuries. He has recently completed his doctoral research and dissertation writing at Technische Universität Berlin (TU Berlin) and is currently awaiting his PhD defence. His research investigates five royal palaces through systematic architectural documentation, building surveys, construction analysis, and digital heritage methodologies. Combining historical building research with photogrammetry, his work examines architectural organisation, construction systems, material characteristics, building phases, and physical transformations. He currently serves as a Visiting Faculty member at Madan Bhandari University of Science and Technology (MBUST), Chitlang, under the Sustainable and Resilient Infrastructure (SRI) programme, contributing to teaching and academic engagement in the field of Documentation and Digital Recording of Heritage Structures.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Research Seminar Series"
+      ],
+      "image": null,
+      "id": "d65868729f2aafee0d2f2d5fd05265b1417fce53"
     },
     {
       "title": "From Aid to Markets: What Nepal Can Learn from Sri Lanka",
@@ -463,6 +502,21 @@
       "id": "8d8af595f7709d4ab1e9e91604f5b369efd5b052"
     },
     {
+      "title": "What is Environmental History? Chitwan and Tarai Examples",
+      "start": "2027-01-17T15:00:00+05:45",
+      "source_name": "Martin Chautari",
+      "source_url": "https://martinchautari.org.np/events/what-is-environmental-history-chitwan-and-tarai-examples",
+      "description": "17 January 2027/ ३ माघ २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nWhat is Environmental History? Chitwan and Tarai Examples\r\nThomas (Tom) Robertson, Environmental Historian\r\n\r\nAbstract\r\nEnvironmental history looks at the relations between nature and society over time. It assumes change as a baseline, not fixity. How has nature shaped society, and how has society shaped nature? Ecology, economics, and culture all matter. Nature and culture are wrapped in such a long and complicated dance that sometimes it’s hard to tell them apart.\r\n\r\nIn this talk, using examples from over a decade of research in Chitwan&amp;nbsp; and the Tarai, I will explain how environmental historians look at the world, what questions they ask, and what evidence they use.\r\n\r\nRecommended Readings\r\nRobertson, Tom. 2018. The Insect That Changed Nepal’s History. Nepali Times. Available at: https://nepalitimes.com/the-insect-that-changed-nepal-s-history; accessed December 24, 2026.\r\nRobertson, Thomas B. 2018. DDT and the Cold War Jungle: American Environmental and Social Engineering in the Rapti Valley of Nepal. Journal of American History 104(4): 904—930.\r\nRobertson, Tom . 2021. The Monsoon, and Nature’s Arithmetic. Nepali Times. Available at: https://nepalitimes.com/the-monsoon-and-nature-s-arithmetic; accessed December 24, 2026.\r\nAmrith, Sunil. 2025. The Burning Earth: An Environmental History of the Last 500 Years, reviewed by Paul Sutter. 2026. Environmental History 31(4): 870—878.\r\n\r\nAbout the Speaker\r\nProf Thomas (Tom) Robertson, former director of Fulbright/Nepal, is an environmental historian who focuses on the environmental dimensions of U.S. expansion, particularly international development in South Asia during the Cold War. He currently teaches environmental history at Macalester College, Minnesota USA. His recent writings include “Backwards Development”: Malaria Control, Land Reform, and the Dangaura Tharu in Nepal&#039;s Dang Valley in the 1960s, Studies in Nepali History and Society 30:1, June 2025; Environmental Justice in Nepal: Origins, Struggles and Prospects (2024); and “DDT and the Cold War Jungle: American Environmental and Social Engineering in the Rapti Valley of Nepal,” Journal of American History, 2018. He often published in Nepali Times and The Kathmandu Post.",
+      "end": null,
+      "location": null,
+      "categories": [
+        "Discussion",
+        "Research Seminar Series"
+      ],
+      "image": null,
+      "id": "a87428aeb6c4b70d4404e289268c0cf85b51b450"
+    },
+    {
       "title": "Cultural Carnival 2027 by Rotaract Patan Heritage at Patan Durbar Square",
       "start": "2027-01-23T09:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -487,18 +541,6 @@
       ],
       "image": null,
       "id": "16b1d7c6ccd79cbabd9512b035670afdc0bc2cb2"
-    },
-    {
-      "title": "Color Splash 2027 at Baneshwor Hills, Thapagaun",
-      "start": "2027-03-21T10:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/5JDgIRG74YPBN95Sgqij",
-      "description": null,
-      "end": null,
-      "location": "Baneshwor Hills",
-      "categories": [],
-      "image": null,
-      "id": "1f5b1290f696d25566055eaf11d466aad1e1ab29"
     }
   ]
 }
