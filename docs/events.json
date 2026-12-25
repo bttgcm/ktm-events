@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:39:54.324034+00:00",
+  "generated_at": "2026-12-25T09:43:15.744507+00:00",
   "events": [
     {
       "title": "Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers",
@@ -76,18 +76,6 @@
       "categories": [],
       "image": null,
       "id": "a75e99d17223a166755eeadac48290aecc2ac063"
-    },
-    {
-      "title": "Gipsy Jazz Music",
-      "start": "2026-12-04T18:30:00+05:45",
-      "source_name": "Community Suggestions",
-      "source_url": "https://maps.app.goo.gl/hqnP5vbRruUNPVDT9",
-      "description": "Gipsy jazz live music inside yalamul garden. from 18:30",
-      "end": null,
-      "location": "Yalamul Garden, Patan",
-      "categories": [],
-      "image": null,
-      "id": "d28d180b340465de246b4ec59296f257667032c7"
     },
     {
       "title": "EFiK & AFK’s Christmas Market 2026!",
@@ -218,66 +206,6 @@
       "id": "eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5"
     },
     {
-      "title": "Nayabazar Yomari Fest 2083 at Khusibu, Kathmandu",
-      "start": "2026-12-24T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/jFsIVKDaLS50ZIYMs95e",
-      "description": null,
-      "end": null,
-      "location": "Khusibu (near Classic Buffet)",
-      "categories": [],
-      "image": null,
-      "id": "a12d68c1ace61a0eef2382d3e9ea26be5d104fea"
-    },
-    {
-      "title": "Jala Pyakha Mask Dance at Harisiddhi: Yomari Punhi Special",
-      "start": "2026-12-24T05:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/q2rr4ugshTRcfWDwu3QE",
-      "description": null,
-      "end": null,
-      "location": "Harisiddhi Bhawani Mandir",
-      "categories": [],
-      "image": null,
-      "id": "49f3badf2b5629f1aa87972b6bcf58da6f413240"
-    },
-    {
-      "title": "4th Chunikhel Tupek Yomari Festival ft. Ekaya, Budhanilkantha",
-      "start": "2026-12-24T10:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/e9qm86wsM1E8zZPOYGmY",
-      "description": null,
-      "end": null,
-      "location": "Tupek Nanichowk",
-      "categories": [],
-      "image": null,
-      "id": "aff6ed3ca4e7f3af66f6a31d69cd96dab70b4fc7"
-    },
-    {
-      "title": "Comic Con and Wonderland Snow Fest at The Wonderland, Bungamati",
-      "start": "2026-12-24T11:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/ticketsanjal_334",
-      "description": null,
-      "end": null,
-      "location": "The Wonderland",
-      "categories": [],
-      "image": null,
-      "id": "8fd19b2c237b4af83bca0112cdece6728695014a"
-    },
-    {
-      "title": "Yomari Utsav 2083: Kutumba and Edwardian Live at Sundhara",
-      "start": "2026-12-24T15:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/a4CDCqZ32RXw6AaLUOLI",
-      "description": null,
-      "end": null,
-      "location": "Sundhara",
-      "categories": [],
-      "image": null,
-      "id": "43084a33b32027a432361f6c8bfdbc1710aa7c5a"
-    },
-    {
       "title": "Octave Christmas Carnival: Christmas Day and Saturday at Octave Beer Garden, Durbar Marg",
       "start": "2026-12-25T00:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -302,30 +230,6 @@
       "id": "3d5fd05e6df8f59f6e823642ae6eb6bc20d7bbf6"
     },
     {
-      "title": "Tin, Dui, Ek",
-      "start": "2026-12-25T16:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek",
-      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
-      "end": "2027-01-03T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
-      "id": "8827e1afecb51306381efee62f34a52439b72e9c"
-    },
-    {
-      "title": "Tin, Dui, Ek",
-      "start": "2026-12-25T16:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek#book",
-      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
-      "end": "2027-01-03T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
-      "id": "ec0db40f8f0cefe8136c5d665b812704ab0f40cc"
-    },
-    {
       "title": "The Courtyard of Poetry (Kavitako Aangan) at Bahakha Restaurant, Thimi",
       "start": "2026-12-25T16:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -336,6 +240,42 @@
       "categories": [],
       "image": null,
       "id": "1f27568f6a90428b47a40117f67a118d9477d6c0"
+    },
+    {
+      "title": "Tamu Lhochhar Mahotsav 2083 at Purano Tundikhel, Pokhara",
+      "start": "2026-12-26T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/3XyAxBHsccrB2CdmJdWZ",
+      "description": null,
+      "end": null,
+      "location": "Purano Tundikhel",
+      "categories": [],
+      "image": null,
+      "id": "3153ea38774ab5c8e0ddf3e84c343191f6e3c256"
+    },
+    {
+      "title": "Ancient Market: Ason Heritage Walk with The Precious Arts",
+      "start": "2026-12-26T08:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/vkkOiFx1POsN3pmZOkDP",
+      "description": null,
+      "end": null,
+      "location": "Ason",
+      "categories": [],
+      "image": null,
+      "id": "8540b0dc3435d2b649bc9b45ede7125a629c6e32"
+    },
+    {
+      "title": "Kirtipur Street Fest 2083 at Nagaun Dobato",
+      "start": "2026-12-26T11:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/NfMEom59HnfdWCAaCSeR",
+      "description": null,
+      "end": null,
+      "location": "Nagaun Dobato",
+      "categories": [],
+      "image": null,
+      "id": "9fa87c1ba4753209e72f93613d57f0fc5bb97f0d"
     },
     {
       "title": "Squirrels & Foxes VI: Open Stage",
@@ -350,6 +290,30 @@
       ],
       "image": null,
       "id": "019bf4a43063652b52ac96113c1120b57ddd1e16"
+    },
+    {
+      "title": "Tin, Dui, Ek",
+      "start": "2026-12-26T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek",
+      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
+      "end": "2027-01-03T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
+      "id": "8827e1afecb51306381efee62f34a52439b72e9c"
+    },
+    {
+      "title": "Tin, Dui, Ek",
+      "start": "2026-12-26T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek#book",
+      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
+      "end": "2027-01-03T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
+      "id": "ec0db40f8f0cefe8136c5d665b812704ab0f40cc"
     },
     {
       "title": "JIUDO MANCHHE",
@@ -404,18 +368,6 @@
       ],
       "image": null,
       "id": "1f789af759aba7ed2380edfe1e2cd92c4f0a0058"
-    },
-    {
-      "title": "BHAJAN EVE",
-      "start": "2026-12-31T16:40:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/xTXxFVmFVIqsTWPPXIY7",
-      "description": null,
-      "end": null,
-      "location": "Saskar Fine Dine ️& Events",
-      "categories": [],
-      "image": null,
-      "id": "e47c62f2bc96b4c32ae0967ef2ae5719e702db8c"
     },
     {
       "title": "Panbati: Newa Film, Theatre, Music and Dance at Arunodaya School",
@@ -487,6 +439,18 @@
       "id": "61217856809deadd828bc3299c4f68f29c0749b3"
     },
     {
+      "title": "Patan gipsy hot club",
+      "start": "2027-01-08T18:30:00+05:45",
+      "source_name": "Community Suggestions",
+      "source_url": "https://maps.app.goo.gl/hqnP5vbRruUNPVDT9",
+      "description": "Gipsy jazz music",
+      "end": null,
+      "location": "Yalamul garden patan",
+      "categories": [],
+      "image": null,
+      "id": "d28d180b340465de246b4ec59296f257667032c7"
+    },
+    {
       "title": "Information Economies and Peace and Conflict Organizations’ Reporting on the 2015-16 Madhesh Andolan",
       "start": "2027-01-10T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -541,6 +505,30 @@
       ],
       "image": null,
       "id": "16b1d7c6ccd79cbabd9512b035670afdc0bc2cb2"
+    },
+    {
+      "title": "Ekam 2027: Mahashivaratri Bhajan Evening by Bhajan Sanjh, Bhaisepati",
+      "start": "2027-03-05T16:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/tVqJnyUt64Hkc5yzyqjx",
+      "description": null,
+      "end": null,
+      "location": "Bhaisepati Playground",
+      "categories": [],
+      "image": null,
+      "id": "bf8e335331b8e7a9eccf7c22fd908a4778d5aa89"
+    },
+    {
+      "title": "Color Splash 2027 at Baneshwor Hills, Thapagaun",
+      "start": "2027-03-21T10:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/5JDgIRG74YPBN95Sgqij",
+      "description": null,
+      "end": null,
+      "location": "Baneshwor Hills",
+      "categories": [],
+      "image": null,
+      "id": "1f5b1290f696d25566055eaf11d466aad1e1ab29"
     }
   ]
 }
