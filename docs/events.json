@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:16:27.328558+00:00",
+  "generated_at": "2026-12-27T09:41:32.113226+00:00",
   "events": [
     {
       "title": "Free Film Screening: Himalayan Dreams: Tales of Lhasa Newar Traders + Q&A with the Filmmakers",
@@ -206,54 +206,6 @@
       "id": "eb5d5fd3f5b59152cd339bedcaa09d9d3218c3c5"
     },
     {
-      "title": "Tamu Lhochhar Mahotsav 2083 at Purano Tundikhel, Pokhara",
-      "start": "2026-12-26T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/3XyAxBHsccrB2CdmJdWZ",
-      "description": null,
-      "end": null,
-      "location": "Purano Tundikhel",
-      "categories": [],
-      "image": null,
-      "id": "3153ea38774ab5c8e0ddf3e84c343191f6e3c256"
-    },
-    {
-      "title": "20th Chitwan Elephant and Tourism Festival at Baghmara Ground, Sauraha",
-      "start": "2026-12-26T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/OEL9vQNxY0wEi5StGhbm",
-      "description": null,
-      "end": null,
-      "location": "Baghmara Ground",
-      "categories": [],
-      "image": null,
-      "id": "5726b1f39aaefa97b9a7d07007d2e810117ab5b2"
-    },
-    {
-      "title": "Ancient Market: Ason Heritage Walk with The Precious Arts",
-      "start": "2026-12-26T08:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/vkkOiFx1POsN3pmZOkDP",
-      "description": null,
-      "end": null,
-      "location": "Ason",
-      "categories": [],
-      "image": null,
-      "id": "8540b0dc3435d2b649bc9b45ede7125a629c6e32"
-    },
-    {
-      "title": "Kirtipur Street Fest 2083 at Nagaun Dobato",
-      "start": "2026-12-26T11:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/NfMEom59HnfdWCAaCSeR",
-      "description": null,
-      "end": null,
-      "location": "Nagaun Dobato",
-      "categories": [],
-      "image": null,
-      "id": "9fa87c1ba4753209e72f93613d57f0fc5bb97f0d"
-    },
-    {
       "title": "Squirrels & Foxes VI: Open Stage",
       "start": "2026-12-26T15:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -266,18 +218,6 @@
       ],
       "image": null,
       "id": "019bf4a43063652b52ac96113c1120b57ddd1e16"
-    },
-    {
-      "title": "Yomari Punhi Cultural Programme at Dupat Tole, Patan",
-      "start": "2026-12-26T16:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/j4TvHk9RM1FuEPQlI6JQ",
-      "description": null,
-      "end": null,
-      "location": "Dupat Lachhi",
-      "categories": [],
-      "image": null,
-      "id": "98530d2b797efe9a5c4f8038fa42a97adc012b9e"
     },
     {
       "title": "JIUDO MANCHHE",
@@ -355,6 +295,18 @@
       "id": "d3dafce7b086a5442bfb5ff25ce2b182c3137499"
     },
     {
+      "title": "Kathmandu Tamu Lhosar 2083 at Khula Manch, Ratna Park",
+      "start": "2026-12-28T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/DpKQHXrbzdPNafpukTyM",
+      "description": null,
+      "end": null,
+      "location": "Khula Manch (Open Air Theatre)",
+      "categories": [],
+      "image": null,
+      "id": "794a4d3c87fe1e775f36a9e509ff4b8965a78d14"
+    },
+    {
       "title": "परिवर्तित कानुनी व्यवस्थाले पूर्वाधार विकासमा पारेको प्रभाव",
       "start": "2026-12-29T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -370,59 +322,11 @@
       "id": "1f789af759aba7ed2380edfe1e2cd92c4f0a0058"
     },
     {
-      "title": "Tin, Dui, Ek",
-      "start": "2026-12-29T16:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek",
-      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
-      "end": "2027-01-03T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
-      "id": "8827e1afecb51306381efee62f34a52439b72e9c"
-    },
-    {
-      "title": "Tin, Dui, Ek",
-      "start": "2026-12-29T16:00:00+05:45",
-      "source_name": "Mandala Theatre",
-      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek#book",
-      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
-      "end": "2027-01-03T23:59:59+05:45",
-      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
-      "categories": [],
-      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
-      "id": "ec0db40f8f0cefe8136c5d665b812704ab0f40cc"
-    },
-    {
-      "title": "Panbati: Newa Film, Theatre, Music and Dance at Arunodaya School",
-      "start": "2027-01-02T00:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/WZTguVG7y13i8JabXPjO",
-      "description": null,
-      "end": null,
-      "location": "Arunodaya School",
-      "categories": [],
-      "image": null,
-      "id": "d64a5ab5e734d395e3ebd55e0c2b451a0aa251d5"
-    },
-    {
-      "title": "Ancient Market: Ason Heritage Walk with The Precious Arts (2 January)",
-      "start": "2027-01-02T08:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/R9k0EtJajzHnffcgFvsN",
-      "description": null,
-      "end": null,
-      "location": "Ason",
-      "categories": [],
-      "image": null,
-      "id": "14a38324d8409d2a24547af94dde7b1fe6fd0a6e"
-    },
-    {
       "title": "The Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation",
       "start": "2027-01-03T15:00:00+05:45",
       "source_name": "Martin Chautari",
       "source_url": "https://martinchautari.org.np/events/the-royal-palace-architecture-of-the-kingdom-of-lho-upper-mustang-research-insights-from-architectural-documentation-and-building-investigation",
-      "description": "3 January 2027/१९ पुस २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nThe Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation\r\nBipul Rawal, PhD Candidate, Technische Universität Berlin, Germany\r\n\r\nAbstract:\r\nThis presentation introduces the doctoral research undertaken on five royal palaces of the former Kingdom of Lo (Mustang), Nepal, dating from the 15th and 16th centuries: Tashi Gephel Phodrang, Samdrub Gephel Phodrang, Ghami Phodrang, Dhagmar Phodrang, and Thingkhar Phodrang. Constructed primarily of rammed earth, traditional mudbrick, stone aggregates, and timber, these palaces reflect a distinctive Himalayan architectural tradition, drawing on generations of knowledge of local materials, construction techniques, and spatial organisation. The research applies Bauforschung (A German terminology - historical building research and building archaeology) in combination with photogrammetry to investigate and document the architectural characteristics of these structures. Through measured surveys, photographic documentation, digital modelling, and the examination of their existing architectural fabric, the study explores their spatial configurations, construction systems, material characteristics, building phases, and physical transformations. This evidence provides a basis for understanding their historical development, architectural significance, and state of preservation. Beyond presenting the research findings, the talk will share the process, challenges, and insights gained through successive field investigations and architectural documentation. It will also reflect on how scientific documentation and building investigation can inform conservation approaches and support the continuity of traditional construction knowledge. The presentation aims to encourage discussion among students, researchers, and academics on the value of historical building research in understanding and safeguarding the living architectural heritage of the Himalayan region.\r\n\r\nAbout the Speaker:\r\nBipul Rawal is a Nepalese architect (since 2009), infrastructure planner (since 2016), and architectural researcher (2018–present), with professional experience in historical building research (Bauforschung), architectural documentation, and cultural heritage conservation. His research focuses on the architectural documentation and investigation of the royal palaces of the former Kingdom of Lo (Upper Mustang), Nepal, dating from the 15th and 16th centuries. He has recently completed his doctoral research and dissertation writing at Technische Universität Berlin (TU Berlin) and is currently awaiting his PhD defence. His research investigates five royal palaces through systematic architectural documentation, building surveys, construction analysis, and digital heritage methodologies. Combining historical building research with photogrammetry, his work examines architectural organisation, construction systems, material characteristics, building phases, and physical transformations. He currently serves as a Visiting Faculty member at Madan Bhandari University of Science and Technology (MBUST), Chitlang, under the Sustainable and Resilient Infrastructure (SRI) programme, contributing to teaching and academic engagement in the field of Documentation and Digital Recording of Heritage Structures.",
+      "description": "3 January 2027/१९ पुस २०८३ (आइतबार, दिउँसो ३ बजे)\r\nResearch Seminar Series\r\nThe Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation\r\nBipul Rawal, PhD Candidate, Technische Universität Berlin, Germany\r\n\r\nAbstract:\r\nThis presentation introduces the doctoral research undertaken on five royal palaces of the former Kingdom of Lo (Mustang), Nepal, dating from the 15th and 16th centuries: Tashi Gephel Phodrang, Samdrub Gephel Phodrang, Ghami Phodrang, Dhagmar Phodrang, and Thingkhar Phodrang. Constructed primarily of rammed earth, traditional mudbrick, stone aggregates, and timber, these palaces reflect a distinctive Himalayan architectural tradition, drawing on generations of knowledge of local materials, construction techniques, and spatial organisation. The research applies Bauforschung (A German terminology - historical building research and building archaeology) in combination with photogrammetry to investigate and document the architectural characteristics of these structures. Through measured surveys, photographic documentation, digital modelling, and the examination of their existing architectural fabric, the study explores their spatial configurations, construction systems, material characteristics, building phases, and physical transformations. This evidence provides a basis for understanding their historical development, architectural significance, and state of preservation. Beyond presenting the research findings, the talk will share the process, challenges, and insights gained through successive field investigations and architectural documentation. It will also reflect on how scientific documentation and building investigation can inform conservation approaches and support the continuity of traditional construction knowledge. The presentation aims to encourage discussion among students, researchers, and academics on the value of historical building research in understanding and safeguarding the living architectural heritage of the Himalayan region.\r\n\r\nAbout the Speaker:\r\nBipul Rawal is a Nepali architect (since 2009), infrastructure planner&amp;nbsp;(since 2016), and architectural researcher (2018–present). His research focuses on the architectural documentation and investigation of the royal palaces of the former Kingdom of Lo (Upper Mustang), Nepal, dating from the 15th and 16th centuries. He has recently completed his doctoral research and dissertation writing at Technische Universität Berlin (TU Berlin) and is currently awaiting his PhD defence. His research investigates five royal palaces through systematic architectural documentation, building surveys, construction analysis, and digital heritage methodologies. Combining historical building research with photogrammetry, his work examines architectural organisation, construction systems, material characteristics, building phases, and physical transformations. He currently serves as a Visiting Faculty member at Madan Bhandari University of Science and Technology (MBUST), Chitlang, under the Sustainable and Resilient Infrastructure (SRI) programme, contributing to teaching and academic engagement in the field of Documentation and Digital Recording of Heritage Structures.",
       "end": null,
       "location": null,
       "categories": [
@@ -431,6 +335,18 @@
       ],
       "image": null,
       "id": "d65868729f2aafee0d2f2d5fd05265b1417fce53"
+    },
+    {
+      "title": "Tin, Dui, Ek",
+      "start": "2027-01-03T16:00:00+05:45",
+      "source_name": "Mandala Theatre",
+      "source_url": "https://www.mandalatheatre.com/shows/tin-dui-ek",
+      "description": "नाटक तीन दुई एक एक्लिएका तीन पुरुषहरूको कथा हो, जो अप्रत्याशित परिस्थितिका कारण एकअर्काको जीवनमा जोडिन पुग्छन्। उनीहरू सबैका आ-आफ्नै पीडा, असुरक्षा र कतै आ...",
+      "end": "2027-01-03T23:59:59+05:45",
+      "location": "Lakhechaur Marga, Thapagaun, Kathmandu, Nepal",
+      "categories": [],
+      "image": "https://www.mandalatheatre.com/storage/shows/tjkvtniD54yyUEP24UrmEf6XiWRGZE4ZejMPs9pe.jpg",
+      "id": "8827e1afecb51306381efee62f34a52439b72e9c"
     },
     {
       "title": "From Aid to Markets: What Nepal Can Learn from Sri Lanka",
@@ -502,6 +418,20 @@
       "id": "8d8af595f7709d4ab1e9e91604f5b369efd5b052"
     },
     {
+      "title": "With Utmost Disregard by Nachahine",
+      "start": "2027-01-11T17:00:00+05:45",
+      "source_name": "Taragaon Next",
+      "source_url": "https://taragaonnext.com/events/with-utmost-disregard-by-nachahine/",
+      "description": null,
+      "end": null,
+      "location": null,
+      "categories": [
+        "Exhibitions"
+      ],
+      "image": null,
+      "id": "21ae6ec039f98285d34c0ca0e5f8f9773e23b01c"
+    },
+    {
       "title": "Ja Mana Gubhaju: Newa Film, Theatre, Music and Dance at Yatkha Bahal",
       "start": "2027-01-16T00:00:00+05:45",
       "source_name": "Kata Jaam",
@@ -529,6 +459,18 @@
       "id": "a87428aeb6c4b70d4404e289268c0cf85b51b450"
     },
     {
+      "title": "Cultural Carnival 2027 by Rotaract Patan Heritage at Patan Durbar Square",
+      "start": "2027-01-23T09:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/1OwLcrdhQ2FkBlzZmMYO",
+      "description": null,
+      "end": null,
+      "location": "Patan Durbar Square",
+      "categories": [],
+      "image": null,
+      "id": "8f15a336c085f064b5071cbdb35abc4e67436fa1"
+    },
+    {
       "title": "In Tandem: Shared Spaces and Individual Journeys",
       "start": "2027-02-14T15:00:00+05:45",
       "source_name": "Taragaon Next",
@@ -541,6 +483,30 @@
       ],
       "image": null,
       "id": "16b1d7c6ccd79cbabd9512b035670afdc0bc2cb2"
+    },
+    {
+      "title": "Ekam 2027: Mahashivaratri Bhajan Evening by Bhajan Sanjh, Bhaisepati",
+      "start": "2027-03-05T16:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/tVqJnyUt64Hkc5yzyqjx",
+      "description": null,
+      "end": null,
+      "location": "Bhaisepati Playground",
+      "categories": [],
+      "image": null,
+      "id": "bf8e335331b8e7a9eccf7c22fd908a4778d5aa89"
+    },
+    {
+      "title": "Color Splash 2027 at Baneshwor Hills, Thapagaun",
+      "start": "2027-03-21T10:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/5JDgIRG74YPBN95Sgqij",
+      "description": null,
+      "end": null,
+      "location": "Baneshwor Hills",
+      "categories": [],
+      "image": null,
+      "id": "1f5b1290f696d25566055eaf11d466aad1e1ab29"
     }
   ]
 }
