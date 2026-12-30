@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:16:43.442008+00:00",
+  "generated_at": "2026-12-30T10:07:13.960683+00:00",
   "events": [
     {
       "title": "Nilo Sindur",
@@ -216,31 +216,16 @@
       "id": "f9a6cfa01db32fc2939dff2421f84bbe5f0b7cd7"
     },
     {
-      "title": "Chitwan Tamu Lhosar 2083 at Birendra Multiple Campus, Bharatpur",
-      "start": "2026-12-29T00:00:00+05:45",
+      "title": "Tamu Lhosar Cultural Dance at Meerkat Park, Lakeside, Pokhara",
+      "start": "2026-12-30T17:00:00+05:45",
       "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/NjlWcNroxOyhOnR6jaP1",
+      "source_url": "https://katajaam.com/events/ppqQCYvOrMvjUwptFCmd",
       "description": null,
       "end": null,
-      "location": "Birendra Multiple Campus",
+      "location": "Meerkat Park",
       "categories": [],
       "image": null,
-      "id": "70946fb14636bfffbbd3741deaebd75b29176104"
-    },
-    {
-      "title": "परिवर्तित कानुनी व्यवस्थाले पूर्वाधार विकासमा पारेको प्रभाव",
-      "start": "2026-12-29T15:00:00+05:45",
-      "source_name": "Martin Chautari",
-      "source_url": "https://martinchautari.org.np/events/Impact-of-changed-legal-system-on-infrastructure-development",
-      "description": "29 December 2026/१४ पुस २०८३ (मङ्गलबार, दिउँसो ३ बजे)\r\nऊर्जा नीति संवाद – ३१\r\n(ऊर्जा खबर र मार्टिन चौतारीको संयुक्त आयोजना)\r\nपरिवर्तित कानुनी व्यवस्थाले पूर्वाधार विकासमा पारेको प्रभाव\r\nअरुणकुमार सुवेदी, लेखक तथा पूर्वाधार उद्यमी",
-      "end": null,
-      "location": null,
-      "categories": [
-        "Discussion",
-        "Mangalbaarey"
-      ],
-      "image": null,
-      "id": "1f789af759aba7ed2380edfe1e2cd92c4f0a0058"
+      "id": "686380b070e358c282d654ba7aa11d0d6f1ec489"
     },
     {
       "title": "Tamu Lhosar with Kusum Gurung and The Brothers Band at The Muglan, Pokhara",
@@ -253,6 +238,54 @@
       "categories": [],
       "image": null,
       "id": "c4a1216aba6693f864e77c4aeb3b4c708963a2aa"
+    },
+    {
+      "title": "New Year's Eve Rooftop BBQ, Live Music and Cultural Dance at Wellness Organic Club, Uttar Dhoka",
+      "start": "2026-12-31T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/YgqYpqimZvAWfeMBeVLf",
+      "description": null,
+      "end": null,
+      "location": "Wellness Organic Club",
+      "categories": [],
+      "image": null,
+      "id": "fc2032b4ce512d7b4ac8cbc5b0641b9acf8cae51"
+    },
+    {
+      "title": "New Year Royal Dinner with Cultural Performance at Baithak, Baber Mahal Revisited",
+      "start": "2026-12-31T00:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/XLbvTS5pqTnpF5jbANE3",
+      "description": null,
+      "end": null,
+      "location": "Baithak Restaurant",
+      "categories": [],
+      "image": null,
+      "id": "00d726e114515dd50a6dc1d6f118a04845bcddf7"
+    },
+    {
+      "title": "BHAJAN EVE",
+      "start": "2026-12-31T16:40:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/xTXxFVmFVIqsTWPPXIY7",
+      "description": null,
+      "end": null,
+      "location": "Saskar Fine Dine ️& Events",
+      "categories": [],
+      "image": null,
+      "id": "e47c62f2bc96b4c32ae0967ef2ae5719e702db8c"
+    },
+    {
+      "title": "3rd Cultural Program and Street Food Festival, Taulihawa: New Year's Eve",
+      "start": "2026-12-31T18:00:00+05:45",
+      "source_name": "Kata Jaam",
+      "source_url": "https://katajaam.com/events/BqJE8BCNxuYGh4jcNJMv",
+      "description": null,
+      "end": null,
+      "location": "Naya Tole",
+      "categories": [],
+      "image": null,
+      "id": "ae42e0368d5fa2d791a0ddbb58d9b5acfbc668d0"
     },
     {
       "title": "The Royal Palace Architecture of the Kingdom of Lho (Upper Mustang): Research Insights from Architectural Documentation and Building Investigation",
@@ -282,18 +315,6 @@
       "id": "8827e1afecb51306381efee62f34a52439b72e9c"
     },
     {
-      "title": "ECON Export Expo: Nepali Handicrafts and Export Products at Chhaya Center, Thamel",
-      "start": "2027-01-05T11:00:00+05:45",
-      "source_name": "Kata Jaam",
-      "source_url": "https://katajaam.com/events/5tvdsuinLl3e02AKyLMk",
-      "description": null,
-      "end": null,
-      "location": "Chhaya Center",
-      "categories": [],
-      "image": null,
-      "id": "33b0068c211aeee3bb22e7d2f6ac890c4d76599e"
-    },
-    {
       "title": "From Aid to Markets: What Nepal Can Learn from Sri Lanka",
       "start": "2027-01-05T15:00:00+05:45",
       "source_name": "Martin Chautari",
@@ -313,7 +334,7 @@
       "start": "2027-01-07T15:00:00+05:45",
       "source_name": "Martin Chautari",
       "source_url": "https://martinchautari.org.np/events/the-raw-and-the-cooked-alternative-construction-materials-in-nepal",
-      "description": "7 January 2027/२३ पुस २०८३ (बिहीबार, दिउँसो ३ बजे)\r\nThe Raw and the Cooked: Alternative Construction Materials in Nepal\r\nTyler Survant, AIA; Architect, cofounder of Building Bureau; Assistant Teaching Professor, Montana State University School of Architecture",
+      "description": "7 January 2027/२३ पुस २०८३ (बिहीबार, दिउँसो ३ बजे)\r\nThe Raw and the Cooked: Alternative Construction Materials in Nepal\r\nTyler Survant, AIA; Architect, cofounder of Building Bureau; Assistant Teaching Professor, Montana State University School of Architecture\r\n\r\nAbout the Speaker\r\nTyler Survant is an architect and instructor at the Montana State University School of Architecture and the cofounder with Anna Leshnick of Building Bureau, a non-profit design organization. Tyler’s architectural experience has focused on projects in the “global South.” With SHoP Architects he relocated to Gaborone, Botswana for on-site construction administration of the Botswana Innovation Hub, an $85 million USD tech incubator for the country’s Ministry of Tertiary Education, Research, Science and Technology. With Sharon Davis Design, he project managed the Bayalpata Hospital, a rammed earth medical campus in the Himalayas for Nepal’s Ministry of Health and Population.\r\n\r\nConcerned with the social impact of the built environment and architecture’s political potential, Tyler’s research has ranged from zoopolitics in the work of the Sixties-era countercultural practice Ant Farm to the synthesis of parametric design processes and vernacular building practices. A 2015 symposium at the Goethe Institut in Kigali, Rwanda, organized with Yutaka Sho of Syracuse University, addressed land politics in Rwanda with an emphasis on affordable housing. His essays have appeared in Project Journal, ArchDaily, Horizonte, and Log.\r\n\r\n&amp;nbsp;",
       "end": null,
       "location": null,
       "categories": [
